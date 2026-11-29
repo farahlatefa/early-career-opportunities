@@ -1,6 +1,6 @@
 {
   "meta": {
-    "lastUpdated": "2026-11-29T01:18:07.532012+00:00",
+    "lastUpdated": "2026-11-29T10:26:05.526059+00:00",
     "sources": [
       "Arbeitnow",
       "Remotive",
@@ -8,6 +8,788 @@
     ]
   },
   "jobs": [
+    {
+      "id": "d941aab9d816980d",
+      "title": "Analytics - Future Leaders Graduate Program",
+      "company": "Teampicnic",
+      "employmentType": "Internship",
+      "location": {
+        "city": "Düsseldorf",
+        "region": null,
+        "country": "North Rhine-Westphalia",
+        "workMode": "On-site"
+      },
+      "sectors": [
+        "Consulting",
+        "Data & Analytics",
+        "Sales / Business Development",
+        "Supply Chain"
+      ],
+      "deadline": null,
+      "postedDate": "2026-11-29",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "Real ownership. Real impact. Builder from day one. Are you an ambitious graduate ready to tackle complex , real-world challenges at the intersection of data, business strategy and tech? The Analytics - Future Leaders Graduate role at Picnic is your launchpad f…",
+      "applicationUrl": "https://www.arbeitnow.com/jobs/companies/teampicnic/analytics-future-leaders-graduate-program-dusseldorf-north-rhine-westphalia-24341",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "bfeeb51bbb781412",
+      "title": "International Expansion - Germany",
+      "company": "Axle Careers",
+      "employmentType": "Internship",
+      "location": {
+        "city": "Germany",
+        "region": null,
+        "country": null,
+        "workMode": "On-site"
+      },
+      "sectors": [
+        "Operations",
+        "Sales / Business Development",
+        "Technology / IT"
+      ],
+      "deadline": null,
+      "postedDate": "2026-11-29",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "At Axle Energy, we’re building the infrastructure that will underpin the decarbonised energy system. Our software moves energy usage to times when electricity is cheap and green, by controlling vehicle charging, heating systems, and home batteries. We control …",
+      "applicationUrl": "https://www.arbeitnow.com/jobs/companies/axle-careers/international-expansion-germany-127083",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "778197bcb3244a82",
+      "title": "Senior ATE Test Engineer (f/m/d)",
+      "company": "Black Semiconductor GmbH",
+      "employmentType": "Full-Time",
+      "location": {
+        "city": "Aachen",
+        "region": null,
+        "country": "Germany",
+        "workMode": "On-site"
+      },
+      "sectors": [
+        "Biology & Life Sciences",
+        "Data & Analytics",
+        "Policy / Government",
+        "Sales / Business Development",
+        "Technology / IT"
+      ],
+      "deadline": null,
+      "postedDate": "2026-11-29",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "About us We see the semiconductor industry as a realm of possibility. We see opportunity. We see the profound impact that our graphene solutions will have in transforming the industry. We invite you to join us in driving change with our fundamentally human-cen…",
+      "applicationUrl": "https://www.arbeitnow.com/jobs/companies/black-semiconductor-gmbh/senior-ate-test-engineer-aachen-260796",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "2749da512ffdb2e0",
+      "title": "Senior Product Engineer, IMS (all genders)",
+      "company": "Distribusion Technologies",
+      "employmentType": "Internship",
+      "location": {
+        "city": "Remote job",
+        "region": null,
+        "country": null,
+        "workMode": "Hybrid"
+      },
+      "sectors": [
+        "Operations",
+        "Sports",
+        "Technology / IT"
+      ],
+      "deadline": null,
+      "postedDate": "2026-11-29",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "About us Distribusion is the world’s leading ground transportation marketplace and gives travellers seamless access to ground transportation online, from search to ticket purchase. We have built a cutting-edge B2B technology platform that connects bus, rail, a…",
+      "applicationUrl": "https://www.arbeitnow.com/jobs/companies/distribusion-technologies/remote-senior-product-engineer-ims-all-genders-berlin-209908",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "41b3f9a66b0f09bb",
+      "title": "Projektleiter / Teamleiter (m/w/d)",
+      "company": "Tabel GmbH",
+      "employmentType": "Internship",
+      "location": {
+        "city": "Donnersdorf",
+        "region": null,
+        "country": "Deutschland",
+        "workMode": "On-site"
+      },
+      "sectors": [
+        "Operations"
+      ],
+      "deadline": null,
+      "postedDate": "2026-11-29",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "VOLLZEIT | DONNERSDORF | 4.000 € BIS 5.000 € BRUTTO PRO MONAT DAS BIETEN WIR DIR 4.000 € bis 5.000 € brutto monatlich abhängig von Erfahrung und Qualifikation Eine verantwortungsvolle Führungsrolle mit echtem Gestaltungsspielraum Direkte Zusammenarbeit mit der…",
+      "applicationUrl": "https://www.arbeitnow.com/jobs/companies/tabel-gmbh/projektleiter-teamleiter-donnersdorf-206708",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "b41ce7072e9d5387",
+      "title": "Projektleiter / Teamleiter (m/w/d)",
+      "company": "Tabel GmbH",
+      "employmentType": "Internship",
+      "location": {
+        "city": "Donnersdorf",
+        "region": null,
+        "country": "Deutschland",
+        "workMode": "On-site"
+      },
+      "sectors": [
+        "Operations"
+      ],
+      "deadline": null,
+      "postedDate": "2026-11-29",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "VOLLZEIT | DONNERSDORF | 4.000 € BIS 5.000 € BRUTTO PRO MONAT DAS BIETEN WIR DIR 4.000 € bis 5.000 € brutto monatlich abhängig von Erfahrung und Qualifikation Eine verantwortungsvolle Führungsrolle mit echtem Gestaltungsspielraum Direkte Zusammenarbeit mit der…",
+      "applicationUrl": "https://www.arbeitnow.com/jobs/companies/tabel-gmbh/projektleiter-teamleiter-donnersdorf-403887",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "400ab5a07f6e2a60",
+      "title": "Lead Product Manager, AI (m/f/d)",
+      "company": "autoscout24",
+      "employmentType": "Internship",
+      "location": {
+        "city": null,
+        "region": null,
+        "country": null,
+        "workMode": "On-site"
+      },
+      "sectors": [
+        "Procurement",
+        "Sales / Business Development",
+        "Technology / IT"
+      ],
+      "deadline": null,
+      "postedDate": "2026-11-29",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "A career driven by you. Join AutoScout24 Group and experience life in the fast lane. We’re not just leading the market; we’re creating it. We’re constantly innovating, evolving and transforming things for our customers. We’re driven, ambitious and determined t…",
+      "applicationUrl": "https://www.arbeitnow.com/jobs/companies/autoscout24/lead-product-manager-ai-110183",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "96075725d9703ed5",
+      "title": "Intern Credit Operations & Automation (f/m/x)",
+      "company": "Enpal",
+      "employmentType": "Internship",
+      "location": {
+        "city": "Berlin",
+        "region": null,
+        "country": null,
+        "workMode": "Hybrid"
+      },
+      "sectors": [
+        "Finance",
+        "Operations",
+        "Procurement",
+        "Sustainability / ESG",
+        "Technology / IT"
+      ],
+      "deadline": null,
+      "postedDate": "2026-11-29",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "Our goal is to have a solar system on every roof, a storage unit in every house, and an electric car in every garage. Enpal makes this possible with an integrated total solution for decentralized energy—from solar systems and battery storage to wall boxes, sma…",
+      "applicationUrl": "https://www.arbeitnow.com/jobs/companies/enpal/intern-credit-operations-automation-berlin-462991",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "5a3c801bdd7724c6",
+      "title": "Werkstudent:in Booking Manager:in (w/m/d)",
+      "company": "Enpal",
+      "employmentType": "Internship",
+      "location": {
+        "city": "Berlin",
+        "region": null,
+        "country": null,
+        "workMode": "Hybrid"
+      },
+      "sectors": [
+        "Operations"
+      ],
+      "deadline": null,
+      "postedDate": "2026-11-29",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "Unser Ziel ist eine Solaranlage auf jedem Dach, ein Speicher in jedem Haus und ein E-Auto in jeder Garage. Enpal macht das möglich mit einer integrierten Gesamtlösung für dezentrale Energie – von Solaranlage und Batteriespeicher über Wallbox, Smart Meter bis z…",
+      "applicationUrl": "https://www.arbeitnow.com/jobs/companies/enpal/werkstudentin-booking-managerin-berlin-89290",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "41eb756302416bb0",
+      "title": "Senior Backend Engineer, Core DevOps",
+      "company": "gitlab",
+      "employmentType": "Full-Time",
+      "location": {
+        "city": "Remote",
+        "region": null,
+        "country": null,
+        "workMode": "Remote"
+      },
+      "sectors": [
+        "Finance",
+        "Operations",
+        "Policy / Government",
+        "Sales / Business Development",
+        "Technology / IT"
+      ],
+      "deadline": null,
+      "postedDate": "2026-11-29",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million re…",
+      "applicationUrl": "https://www.arbeitnow.co.uk/jobs/companies/gitlab/remote-senior-backend-engineer-core-devops-434401",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "070891a32438bc1d",
+      "title": "Data Scientist, Enterprise Analytics",
+      "company": "gitlab",
+      "employmentType": "Internship",
+      "location": {
+        "city": "Remote",
+        "region": null,
+        "country": null,
+        "workMode": "Remote"
+      },
+      "sectors": [
+        "Data & Analytics",
+        "Finance",
+        "Operations",
+        "Policy / Government",
+        "Sales / Business Development",
+        "Supply Chain",
+        "Technology / IT"
+      ],
+      "deadline": null,
+      "postedDate": "2026-11-29",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million re…",
+      "applicationUrl": "https://www.arbeitnow.co.uk/jobs/companies/gitlab/remote-data-scientist-enterprise-analytics-492606",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "8237f2fab1166f7a",
+      "title": "Senior Backend Engineer(Go), Storage Platform",
+      "company": "wolt",
+      "employmentType": "Internship",
+      "location": {
+        "city": "London",
+        "region": null,
+        "country": null,
+        "workMode": "On-site"
+      },
+      "sectors": [
+        "Humanitarian / NGO",
+        "Operations",
+        "Technology / IT"
+      ],
+      "deadline": null,
+      "postedDate": "2026-11-29",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "About Wolt At Wolt, we create technology that brings joy, simplicity and earnings to the neighborhoods of the world. In 2014 we started with delivery of restaurant food. Now we’re building the delivery of (almost) everything and you’ll find us in over 500 citi…",
+      "applicationUrl": "https://www.arbeitnow.co.uk/jobs/companies/wolt/senior-backend-engineergo-storage-platform-london-405761",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "deaff42f1f9f4b89",
+      "title": "International Expansion",
+      "company": "Axle Careers",
+      "employmentType": "Internship",
+      "location": {
+        "city": "London",
+        "region": null,
+        "country": null,
+        "workMode": "Hybrid"
+      },
+      "sectors": [
+        "Operations",
+        "Policy / Government",
+        "Sales / Business Development",
+        "Technology / IT"
+      ],
+      "deadline": null,
+      "postedDate": "2026-11-29",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "At Axle Energy, we’re building the infrastructure that will underpin the decarbonised energy system. Our software moves energy usage to times when electricity is cheap and green, by controlling vehicle charging, heating systems, and home batteries. We control …",
+      "applicationUrl": "https://www.arbeitnow.co.uk/jobs/companies/axle-careers/international-expansion-london-407534",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "9de079d5f2c653f5",
+      "title": "Commercial",
+      "company": "Axle Careers",
+      "employmentType": "Internship",
+      "location": {
+        "city": "London",
+        "region": null,
+        "country": null,
+        "workMode": "Hybrid"
+      },
+      "sectors": [
+        "Humanitarian / NGO",
+        "Sales / Business Development",
+        "Technology / IT"
+      ],
+      "deadline": null,
+      "postedDate": "2026-11-29",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "At Axle Energy, we’re building the infrastructure that will underpin the decarbonised energy system. Our software moves energy usage to times when electricity is cheap and green, by controlling vehicle charging, heating systems, and home batteries. We control …",
+      "applicationUrl": "https://www.arbeitnow.co.uk/jobs/companies/axle-careers/commercial-london-174317",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "f824b720264fe69f",
+      "title": "Forward Deployed Engineer",
+      "company": "Frontier Health",
+      "employmentType": "Internship",
+      "location": {
+        "city": "London",
+        "region": null,
+        "country": null,
+        "workMode": "On-site"
+      },
+      "sectors": [
+        "Healthcare",
+        "Technology / IT"
+      ],
+      "deadline": null,
+      "postedDate": "2026-11-29",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "About Frontier Health Frontier Health is building the system of action for healthcare: end-to-end AI co-workers that perform administrative jobs. Healthcare has an administrative crisis breaking patient care — the WHO predicts a 10 million person workforce sho…",
+      "applicationUrl": "https://www.arbeitnow.co.uk/jobs/companies/frontier-health/forward-deployed-engineer-london-24133",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "7f508ffd57e11ea6",
+      "title": "Founder's Associate – Italy",
+      "company": "Spruce",
+      "employmentType": "Full-Time",
+      "location": {
+        "city": "London",
+        "region": null,
+        "country": null,
+        "workMode": "Hybrid"
+      },
+      "sectors": [
+        "Marketing & Communications",
+        "Operations",
+        "Sales / Business Development",
+        "Supply Chain",
+        "Technology / IT"
+      ],
+      "deadline": null,
+      "postedDate": "2026-11-29",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "Getting homes off fossil fuels means fitting millions of heat pumps, solar panels and batteries, and every one has to be designed, sold and fitted by an installer. The assets themselves already work brilliantly, but getting them into homes is still slow, compl…",
+      "applicationUrl": "https://www.arbeitnow.co.uk/jobs/companies/spruce/founders-associate-italy-london-446639",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "fffc9e489d8de1b0",
+      "title": "Founder's Associate – Netherlands",
+      "company": "Spruce",
+      "employmentType": "Full-Time",
+      "location": {
+        "city": "London",
+        "region": null,
+        "country": null,
+        "workMode": "Hybrid"
+      },
+      "sectors": [
+        "Marketing & Communications",
+        "Operations",
+        "Sales / Business Development",
+        "Supply Chain",
+        "Technology / IT"
+      ],
+      "deadline": null,
+      "postedDate": "2026-11-29",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "Getting homes off fossil fuels means fitting millions of heat pumps, solar panels and batteries, and every one has to be designed, sold and fitted by an installer. The assets themselves already work brilliantly, but getting them into homes is still slow, compl…",
+      "applicationUrl": "https://www.arbeitnow.co.uk/jobs/companies/spruce/founders-associate-netherlands-london-48524",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "ffb31cd00801c69e",
+      "title": "Founder's Associate – France",
+      "company": "Spruce",
+      "employmentType": "Full-Time",
+      "location": {
+        "city": "London",
+        "region": null,
+        "country": null,
+        "workMode": "Hybrid"
+      },
+      "sectors": [
+        "Marketing & Communications",
+        "Operations",
+        "Sales / Business Development",
+        "Supply Chain",
+        "Technology / IT"
+      ],
+      "deadline": null,
+      "postedDate": "2026-11-29",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "Getting homes off fossil fuels means fitting millions of heat pumps, solar panels and batteries, and every one has to be designed, sold and fitted by an installer. The assets themselves already work brilliantly, but getting them into homes is still slow, compl…",
+      "applicationUrl": "https://www.arbeitnow.co.uk/jobs/companies/spruce/founders-associate-france-london-485387",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "be6b0ed4dd6ac996",
+      "title": "Founder's Associate – Germany",
+      "company": "Spruce",
+      "employmentType": "Full-Time",
+      "location": {
+        "city": "London",
+        "region": null,
+        "country": null,
+        "workMode": "Hybrid"
+      },
+      "sectors": [
+        "Marketing & Communications",
+        "Operations",
+        "Sales / Business Development",
+        "Supply Chain",
+        "Technology / IT"
+      ],
+      "deadline": null,
+      "postedDate": "2026-11-29",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "Getting homes off fossil fuels means fitting millions of heat pumps, solar panels and batteries, and every one has to be designed, sold and fitted by an installer. The assets themselves already work brilliantly, but getting them into homes is still slow, compl…",
+      "applicationUrl": "https://www.arbeitnow.co.uk/jobs/companies/spruce/founders-associate-germany-london-364647",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "8a3880a5b951e0ad",
+      "title": "Financial Crimes Framework & Innovations Manager",
+      "company": "Pleo",
+      "employmentType": "Internship",
+      "location": {
+        "city": "London",
+        "region": null,
+        "country": null,
+        "workMode": "Hybrid"
+      },
+      "sectors": [
+        "Finance",
+        "Healthcare",
+        "Marketing & Communications",
+        "Operations",
+        "Policy / Government",
+        "Sales / Business Development",
+        "Technology / IT"
+      ],
+      "deadline": null,
+      "postedDate": "2026-11-29",
+      "reportsTo": {
+        "name": null,
+        "title": "our DK/EEA MLRO and lead a remote team of five financial crime specialists"
+      },
+      "summary": "About Pleo At Pleo, we believe that finance is the strategic force at the heart of how every business runs. When a finance team leads with its craft, they make better decisions and steer the business with more confidence. In order to do that, the busywork that…",
+      "applicationUrl": "https://www.arbeitnow.co.uk/jobs/companies/pleo/financial-crimes-framework-innovations-manager-london-109781",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "8e7b2f89a19b5472",
+      "title": "Senior Treasury Analyst",
+      "company": "tide",
+      "employmentType": "Internship",
+      "location": {
+        "city": null,
+        "region": null,
+        "country": null,
+        "workMode": "Remote"
+      },
+      "sectors": [
+        "Finance",
+        "Operations",
+        "Policy / Government",
+        "Sales / Business Development"
+      ],
+      "deadline": null,
+      "postedDate": "2026-11-29",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "A BOUT TIDE At Tide, we help SMEs save time and money in the running of their businesses by not only offering business accounts and related banking services, but also a comprehensive set of highly usable and connected administrative solutions, from invoicing t…",
+      "applicationUrl": "https://www.arbeitnow.co.uk/jobs/companies/tide/senior-treasury-analyst-217841",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "3a4160708d125b79",
+      "title": "Senior Data Scientist - Business Operations",
+      "company": "Deliveroo",
+      "employmentType": "Internship",
+      "location": {
+        "city": "London",
+        "region": null,
+        "country": null,
+        "workMode": "Hybrid"
+      },
+      "sectors": [
+        "Data & Analytics",
+        "Finance",
+        "Healthcare",
+        "Marketing & Communications",
+        "Operations",
+        "Policy / Government",
+        "Sales / Business Development",
+        "Supply Chain"
+      ],
+      "deadline": null,
+      "postedDate": "2026-11-29",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "Our Global Structure Deliveroo is now part of DoorDash, bringing together teams with even greater reach, scale, and ambition. Depending on your role, you may collaborate with teammates, systems, and leaders across DoorDash and Wolt. Together, we’re unlocking n…",
+      "applicationUrl": "https://www.arbeitnow.co.uk/jobs/companies/deliveroo/senior-data-scientist-business-operations-london-439463",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "e7e7fd58ed3ad61d",
+      "title": "Consultant / Senior Consultant, VAT, Tax Advisory and Compliance",
+      "company": "Teneo",
+      "employmentType": "Internship",
+      "location": {
+        "city": "London",
+        "region": null,
+        "country": null,
+        "workMode": "On-site"
+      },
+      "sectors": [
+        "Consulting",
+        "Marketing & Communications",
+        "Policy / Government",
+        "Sales / Business Development",
+        "Sustainability / ESG"
+      ],
+      "deadline": null,
+      "postedDate": "2026-11-29",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "The Role Join the UK’s market leading restructuring tax team and make a real difference on a range of high profile and dynamic transactions Our Restructuring Services Tax team specialises in providing tax advice on the restructuring of financially distressed b…",
+      "applicationUrl": "https://www.arbeitnow.co.uk/jobs/companies/teneo/consultant-senior-consultant-vat-tax-advisory-and-compliance-london-161510",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "752b055e4ca5d9dd",
+      "title": "Customer Success Specialist - France",
+      "company": "Nabla",
+      "employmentType": "Internship",
+      "location": {
+        "city": "Paris",
+        "region": null,
+        "country": null,
+        "workMode": "Remote"
+      },
+      "sectors": [
+        "Healthcare",
+        "Humanitarian / NGO",
+        "Marketing & Communications",
+        "Sales / Business Development",
+        "Sports",
+        "Technology / IT"
+      ],
+      "deadline": null,
+      "postedDate": "2026-11-29",
+      "reportsTo": {
+        "name": null,
+        "title": "our France Customer Success Lead"
+      },
+      "summary": "The best of AI at the service of healthcare Nabla’s phenomenal traction is the result of 3 years of diligent product development. Led by former Meta AI Research engineers, our team has consistently anticipated how AI can revolutionize healthcare delivery. We b…",
+      "applicationUrl": "https://www.arbeitnow.fr/jobs/companies/nabla/customer-success-specialist-france-paris-205617",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "700d1a86bfc8d537",
+      "title": "International Expansion - France",
+      "company": "Axle Careers",
+      "employmentType": "Internship",
+      "location": {
+        "city": "France",
+        "region": null,
+        "country": null,
+        "workMode": "On-site"
+      },
+      "sectors": [
+        "Operations",
+        "Sales / Business Development",
+        "Technology / IT"
+      ],
+      "deadline": null,
+      "postedDate": "2026-11-29",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "At Axle Energy, we’re building the infrastructure that will underpin the decarbonised energy system. Our software moves energy usage to times when electricity is cheap and green, by controlling vehicle charging, heating systems, and home batteries. We control …",
+      "applicationUrl": "https://www.arbeitnow.fr/jobs/companies/axle-careers/international-expansion-france-paris-135521",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "468d0a8b2da91adc",
+      "title": "Insurance Risk & Strategy",
+      "company": "Alan",
+      "employmentType": "Internship",
+      "location": {
+        "city": "Anywhere in France",
+        "region": null,
+        "country": null,
+        "workMode": "Remote"
+      },
+      "sectors": [
+        "Finance",
+        "Healthcare",
+        "Policy / Government",
+        "Sales / Business Development",
+        "Sports",
+        "Technology / IT"
+      ],
+      "deadline": null,
+      "postedDate": "2026-11-29",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "Health can’t wait . Not for symptoms to get worse. Not for a six‑month appointment. Not for a system to catch up. But that’s exactly how healthcare works today. You wait, until you can’t. Alan exists to end the wait. Health is a universal right, and we believe…",
+      "applicationUrl": "https://www.arbeitnow.fr/jobs/companies/alan/insurance-risk-strategy-anywhere-in-france-438649",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "dee9be3920e0a23b",
+      "title": "Senior Software Engineer, Understanding",
+      "company": "Algolia",
+      "employmentType": "Full-Time",
+      "location": {
+        "city": "Paris",
+        "region": null,
+        "country": null,
+        "workMode": "Hybrid"
+      },
+      "sectors": [
+        "Marketing & Communications",
+        "Technology / IT"
+      ],
+      "deadline": null,
+      "postedDate": "2026-11-29",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "Algolia is the retrieval intelligence layer that turns intent into trusted, decision-grade outcomes. Powering more than 1.7 trillion queries a year for over 18,000 customers with millisecond latency and 99.999% reliability, we are the recognized leader for Sea…",
+      "applicationUrl": "https://www.arbeitnow.fr/jobs/companies/algolia/senior-software-engineer-understanding-paris-423133",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "71a8d47ecf79eff2",
+      "title": "Senior AI Engineer Kunden-Service",
+      "company": "QuBit Consulting & Solutions AG",
+      "employmentType": "Full-Time",
+      "location": {
+        "city": "Homeoffice",
+        "region": null,
+        "country": null,
+        "workMode": "Remote"
+      },
+      "sectors": [
+        "Technology / IT"
+      ],
+      "deadline": null,
+      "postedDate": "2026-11-29",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "Für ein anspruchsvolles, geschäftskritisches Umfeld bei einem führenden Schweizer Finanzdienstleister suchen wir einen erfahrenen AI Engineer , der moderne Generative-AI-Lösungen nicht nur konzipiert, sondern erfolgreich produktiv entwickelt, integriert, quali…",
+      "applicationUrl": "https://www.arbeitnow.ch/jobs/companies/qubit-consulting-solutions-ag/remote-senior-ai-engineer-kunden-service-bern-487704",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "f0525374f85f2c7a",
+      "title": "International Expansion - Netherlands",
+      "company": "Axle Careers",
+      "employmentType": "Internship",
+      "location": {
+        "city": "Netherlands",
+        "region": null,
+        "country": null,
+        "workMode": "On-site"
+      },
+      "sectors": [
+        "Operations",
+        "Sales / Business Development",
+        "Technology / IT"
+      ],
+      "deadline": null,
+      "postedDate": "2026-11-29",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "At Axle Energy, we’re building the infrastructure that will underpin the decarbonised energy system. Our software moves energy usage to times when electricity is cheap and green, by controlling vehicle charging, heating systems, and home batteries. We control …",
+      "applicationUrl": "https://www.arbeitnow.nl/jobs/companies/axle-careers/international-expansion-netherlands-246214",
+      "source": "Arbeitnow"
+    },
     {
       "id": "3dffb620da879afc",
       "title": "Software Engineer (all genders) DE",
@@ -4144,6 +4926,225 @@
       },
       "summary": "Build a Safer World. TRM Labs provides AI-powered intelligence solutions that help public and private sector agencies investigate and disrupt crime. TRM's platforms enable investigators to trace illicit activity, build cases, and construct operating pictures o…",
       "applicationUrl": "https://remoteOK.com/remote-jobs/remote-lead-product-manager-financial-institutions-trm-labs-1138235",
+      "source": "Remote OK"
+    },
+    {
+      "id": "c8cb8af426d017b4",
+      "title": "Appointment Setter",
+      "company": "Convertros",
+      "employmentType": "Internship",
+      "location": {
+        "city": "Remote",
+        "region": null,
+        "country": null,
+        "workMode": "Remote"
+      },
+      "sectors": [
+        "Humanitarian / NGO",
+        "Sales / Business Development"
+      ],
+      "deadline": null,
+      "postedDate": "2026-11-28",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "Start a career in sales with real earning potential! The Remote Appointment Setter plays a key role in driving growth for Convertrosâ U.S. clients by handling inbound leads, building relationships, and converting interest into action. This position is ideal …",
+      "applicationUrl": "https://remoteOK.com/remote-jobs/remote-appointment-setter-convertros-1138257",
+      "source": "Remote OK"
+    },
+    {
+      "id": "ee6e090168a09b5a",
+      "title": "Specialty Representative - Virology HCV - (Greater Seattle, Tacoma, WA, Alaska)",
+      "company": "AbbVie",
+      "employmentType": "Full-Time",
+      "location": {
+        "city": "US Only",
+        "region": null,
+        "country": null,
+        "workMode": "On-site"
+      },
+      "sectors": [
+        "Healthcare",
+        "Marketing & Communications",
+        "Sales / Business Development",
+        "Sustainability / ESG"
+      ],
+      "deadline": null,
+      "postedDate": "2026-11-28",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "Company Description About AbbVie AbbVie's mission is to discover and deliver innovative medicines and solutions that solve serious health issues today and address the medical challenges of tomorrow. We strive to have a remarkable impact on people's lives acros…",
+      "applicationUrl": "https://remoteOK.com/remote-jobs/remote-specialty-representative-virology-hcv-greater-seattle-tacoma-wa-alaska-abbvie-1138254",
+      "source": "Remote OK"
+    },
+    {
+      "id": "7bc702fc0e3621e5",
+      "title": "Account Manager",
+      "company": "Veremark",
+      "employmentType": "Internship",
+      "location": {
+        "city": "UK Only",
+        "region": null,
+        "country": null,
+        "workMode": "Remote"
+      },
+      "sectors": [
+        "Marketing & Communications",
+        "Operations",
+        "Sales / Business Development"
+      ],
+      "deadline": null,
+      "postedDate": "2026-11-28",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "Company Description Veremark is a remote-first HR tech scale-up on a mission to help the world trust faster. We started with background and reference checking, pioneering an entirely new approach through Verepass - a blockchain solution which facilitates insta…",
+      "applicationUrl": "https://remoteOK.com/remote-jobs/remote-account-manager-veremark-1138253",
+      "source": "Remote OK"
+    },
+    {
+      "id": "cb8b83154a97bfa2",
+      "title": "Endoluminal Sales Representative",
+      "company": "Intuitive",
+      "employmentType": "Internship",
+      "location": {
+        "city": "US Only",
+        "region": null,
+        "country": null,
+        "workMode": "On-site"
+      },
+      "sectors": [
+        "Healthcare",
+        "Humanitarian / NGO",
+        "Policy / Government",
+        "Sales / Business Development",
+        "Technology / IT"
+      ],
+      "deadline": null,
+      "postedDate": "2026-11-28",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "Company Description It started with a simple idea: what if surgery could be less invasive and recovery less painful? Nearly 30 years later, that question still fuels everything we do at Intuitive. As a global leader in robotic-assisted surgery and minimally in…",
+      "applicationUrl": "https://remoteOK.com/remote-jobs/remote-endoluminal-sales-representative-intuitive-1138251",
+      "source": "Remote OK"
+    },
+    {
+      "id": "ff32da9613c207fd",
+      "title": "Virtual Sales Representative - Dermatology - Remote",
+      "company": "EVERSANA",
+      "employmentType": "Internship",
+      "location": {
+        "city": "US Only",
+        "region": null,
+        "country": null,
+        "workMode": "Remote"
+      },
+      "sectors": [
+        "Biology & Life Sciences",
+        "Healthcare",
+        "International Development",
+        "Marketing & Communications",
+        "Operations",
+        "Policy / Government",
+        "Sales / Business Development",
+        "Technology / IT"
+      ],
+      "deadline": null,
+      "postedDate": "2026-11-28",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "Company Description At EVERSANA, we are proud to be certified as a Great Place to Work across the globe. Weâre fueled by our vision to create a healthier world. How? Our global team of more than 7,000 employees is committed to creating and delivering next-ge…",
+      "applicationUrl": "https://remoteOK.com/remote-jobs/remote-virtual-sales-representative-dermatology-remote-eversana-1138248",
+      "source": "Remote OK"
+    },
+    {
+      "id": "3acfc12621483c7d",
+      "title": "Commercial Business Development Manager - Syringes",
+      "company": "Gerresheimer",
+      "employmentType": "Internship",
+      "location": {
+        "city": "US Only",
+        "region": null,
+        "country": null,
+        "workMode": "Remote"
+      },
+      "sectors": [
+        "Biology & Life Sciences",
+        "Operations",
+        "Procurement",
+        "Sales / Business Development",
+        "Supply Chain",
+        "Technology / IT"
+      ],
+      "deadline": null,
+      "postedDate": "2026-11-28",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "Company Description Gerresheimer is an innovative systems and solutions provider for pharmaceutical primary packaging, drug delivery systems, medical devices and associated service, and as such a strategic partner for the global pharma and biotech industry. ww…",
+      "applicationUrl": "https://remoteOK.com/remote-jobs/remote-commercial-business-development-manager-syringes-gerresheimer-1138246",
+      "source": "Remote OK"
+    },
+    {
+      "id": "ce9828fff04102c9",
+      "title": "Senior Solution Engineer",
+      "company": "Snowflake",
+      "employmentType": "Internship",
+      "location": {
+        "city": "UK Only",
+        "region": null,
+        "country": null,
+        "workMode": "On-site"
+      },
+      "sectors": [
+        "Data & Analytics",
+        "Marketing & Communications",
+        "Sales / Business Development",
+        "Technology / IT"
+      ],
+      "deadline": null,
+      "postedDate": "2026-11-28",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "At Snowflake, we are powering the era of the agentic enterprise. To usher in this new era, we seek AI-native thinkers across every function who are energized by the opportunity to reinvent how they work. You donât just use tools; you possess an innate curios…",
+      "applicationUrl": "https://remoteOK.com/remote-jobs/remote-senior-solution-engineer-snowflake-1138244",
+      "source": "Remote OK"
+    },
+    {
+      "id": "cb2f836c24641c64",
+      "title": "Talent Operations Specialist",
+      "company": "TRM Labs",
+      "employmentType": "Internship",
+      "location": {
+        "city": "US Only",
+        "region": null,
+        "country": null,
+        "workMode": "Remote"
+      },
+      "sectors": [
+        "Marketing & Communications",
+        "Operations",
+        "Policy / Government"
+      ],
+      "deadline": null,
+      "postedDate": "2026-11-28",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "Build a Safer World. TRM Labs provides AI-powered intelligence solutions that help public and private sector agencies investigate and disrupt crime. TRM's platforms enable investigators to trace illicit activity, build cases, and construct operating pictures o…",
+      "applicationUrl": "https://remoteOK.com/remote-jobs/remote-talent-operations-specialist-trm-labs-1138242",
       "source": "Remote OK"
     },
     {
