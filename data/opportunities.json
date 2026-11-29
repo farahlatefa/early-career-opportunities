@@ -1,6 +1,6 @@
 {
   "meta": {
-    "lastUpdated": "2026-11-28T20:05:55.251137+00:00",
+    "lastUpdated": "2026-11-29T01:18:07.532012+00:00",
     "sources": [
       "Arbeitnow",
       "Remotive",
@@ -2914,12 +2914,12 @@
       "source": "Arbeitnow"
     },
     {
-      "id": "fa7a09e5b47af42d",
+      "id": "d3dec45858ffe751",
       "title": "Senior Frontend Developer React/TypeScript – Designsystem, Web Components, Barrierefreiheit (m/w/d)",
       "company": "Rockstardevelopers GmbH",
       "employmentType": "Internship",
       "location": {
-        "city": "Stuttgart",
+        "city": "Berlin",
         "region": null,
         "country": null,
         "workMode": "Remote"
@@ -3404,7 +3404,7 @@
         "name": null,
         "title": null
       },
-      "summary": "SaaStorm is a fully remote organic growth agency for B2B SaaS, headquartered in London with a team spread across Europe. Since founding in 2024, we've grown to work with SaaS companies from pre-seed through Series C, and we're approaching €1.5M ARR. In 2026, w…",
+      "summary": "SaaStorm is a fully remote organic growth agency for B2B SaaS, headquartered in London with a team spread across Europe. Since founding in 2024, we've grown to work with SaaS companies from pre-seed through Series C. In 2026, we doubled our revenue and grew ou…",
       "applicationUrl": "https://www.arbeitnow.co.uk/jobs/companies/saastorm/content-writer-b2b-saas-remote-eu-uk-london-134309",
       "source": "Arbeitnow"
     },
@@ -3430,7 +3430,7 @@
         "name": null,
         "title": null
       },
-      "summary": "SaaStorm is a fully remote organic growth agency for B2B SaaS, headquartered in London with a team spread across Europe. Since founding in 2024, we've grown to work with SaaS companies from pre-seed through Series C, and we're approaching €1.5M ARR. In 2026, w…",
+      "summary": "SaaStorm is a fully remote organic growth agency for B2B SaaS, headquartered in London with a team spread across Europe. Since founding in 2024, we've grown to work with SaaS companies from pre-seed through Series C. In 2026, we doubled our revenue and grew ou…",
       "applicationUrl": "https://www.arbeitnow.co.uk/jobs/companies/saastorm/organic-growth-strategist-b2b-saas-remote-eu-uk-london-199648",
       "source": "Arbeitnow"
     },
@@ -3801,6 +3801,350 @@
       "summary": "Nous sommes une équipe d'entrepreneur·e·s, de psychologues et d'ingénieur·e·s qui veut remettre du plaisir dans la thérapie. Chez PlaynVoice, nous réinventons les soins en santé mentale en alliant l'IA à l'expertise clinique et en rendant la documentation simp…",
       "applicationUrl": "https://www.arbeitnow.ch/jobs/companies/playnvoice/business-developer-junior-romandie-healthtech-zurich-456263",
       "source": "Arbeitnow"
+    },
+    {
+      "id": "df7e5e42c75c5d1b",
+      "title": "Qualitätsmanagementbeauftragte/r (QMB) – AZAV, Maßnahmenprüfung & Ausschreibungen (m/w/d)",
+      "company": "EuBiA",
+      "employmentType": "Internship",
+      "location": {
+        "city": "Düsseldorf",
+        "region": null,
+        "country": null,
+        "workMode": "On-site"
+      },
+      "sectors": [
+        "Finance"
+      ],
+      "deadline": null,
+      "postedDate": "2026-11-28",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "Festanstellung · Der Leitung Qualitätsmanagement direkt unterstellt · Eintritt nach Absprache „Jeden Tag einen Menschen in eine sinnstiftende Tätigkeit bringen.“ Über uns Die EuBiA (Europäische Bildungsakademie) ist als operative Tochtergesellschaft der IWQ Ho…",
+      "applicationUrl": "https://www.arbeitnow.com/jobs/companies/eubia/qualitatsmanagementbeauftragte-r-qmb-azav-massnahmenprufung-ausschreibungen-dusseldorf-398447",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "57b43700c9558c54",
+      "title": "Customer Success Internship (f/m/d)",
+      "company": "bunch",
+      "employmentType": "Internship",
+      "location": {
+        "city": "Hamburg",
+        "region": null,
+        "country": null,
+        "workMode": "Remote"
+      },
+      "sectors": [
+        "Consulting",
+        "Finance",
+        "Marketing & Communications",
+        "Operations",
+        "Policy / Government",
+        "Sales / Business Development"
+      ],
+      "deadline": null,
+      "postedDate": "2026-11-28",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "bunch is building the backbone of private markets. We are enabling next-gen fund operations with one integrated system that combines secure data infrastructure, AI-powered workflows and expert fund services. If you value ownership, growth through real responsi…",
+      "applicationUrl": "https://www.arbeitnow.com/jobs/companies/bunch/customer-success-internship-hamburg-292409",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "139837cfa6bbf5bf",
+      "title": "Digital Content Creator (f/m/d)",
+      "company": "Focused",
+      "employmentType": "Internship",
+      "location": {
+        "city": "Berlin",
+        "region": null,
+        "country": "DE",
+        "workMode": "On-site"
+      },
+      "sectors": [
+        "Data & Analytics",
+        "Marketing & Communications",
+        "Sales / Business Development",
+        "Sports",
+        "Sustainability / ESG",
+        "Technology / IT"
+      ],
+      "deadline": null,
+      "postedDate": "2026-11-28",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "About Focused Energy Focused Energy is building the future of clean energy through laser-driven inertial fusion. Backed by our $240M Series A, the largest fully secured Series A in the global fusion industry, we are scaling rapidly across multiple geographies.…",
+      "applicationUrl": "https://www.arbeitnow.com/jobs/companies/focused/digital-content-creator-berlin-93617",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "fcb6bca4d87290a2",
+      "title": "Customer Success Manager - Renewable Supply",
+      "company": "trawa",
+      "employmentType": "Internship",
+      "location": {
+        "city": "Berlin HQ",
+        "region": null,
+        "country": null,
+        "workMode": "On-site"
+      },
+      "sectors": [
+        "Operations",
+        "Sales / Business Development",
+        "Sports",
+        "Technology / IT"
+      ],
+      "deadline": null,
+      "postedDate": "2026-11-28",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "Customer Success Manager - Renewable Supply Festanstellung · Vollzeit · Berlin (HQ) Unsere Mission für dich Du willst nicht „nur“ Accounts betreuen, sondern echte Wirkung erzielen? Bei trawa gestaltest du mit uns die grüne Energieversorgung von morgen – und so…",
+      "applicationUrl": "https://www.arbeitnow.com/jobs/companies/trawa/customer-success-manager-renewable-supply-berlin-138445",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "050fab561e7314bb",
+      "title": "Linux System Administrator (w/m/d) Defense Products",
+      "company": "IONOS SE",
+      "employmentType": "Internship",
+      "location": {
+        "city": "Karlsruhe",
+        "region": null,
+        "country": null,
+        "workMode": "Hybrid"
+      },
+      "sectors": [
+        "Sports",
+        "Technology / IT"
+      ],
+      "deadline": null,
+      "postedDate": "2026-11-28",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "Über IONOS Bei IONOS verwalten wir nicht nur Server, wir prägen mit unseren Lösungen die digitale Zukunft für über 6,2 Millionen Kundinnen und Kunden weltweit. Als Europas führender Hosting-Anbieter und Pionier für unabhängige Cloud-Lösungen bauen wir eine Inf…",
+      "applicationUrl": "https://www.arbeitnow.com/jobs/companies/ionos-se/linux-system-administrator-defense-products-karlsruhe-340416",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "5256ac79c320323e",
+      "title": "Medical Research & Content Marketing (m/w/d) Praktikum",
+      "company": "GETHR",
+      "employmentType": "Internship",
+      "location": {
+        "city": "Berlin",
+        "region": null,
+        "country": null,
+        "workMode": "Hybrid"
+      },
+      "sectors": [
+        "Biology & Life Sciences",
+        "Marketing & Communications",
+        "Sales / Business Development"
+      ],
+      "deadline": null,
+      "postedDate": "2026-11-28",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "The future of health needs better storytelling. Du möchtest nicht einfach nur Texte schreiben, sondern Wissen vermitteln, komplexe Themen verständlich machen und mit deinen Inhalten etwas bewegen? Du interessierst dich für die Zukunft von Gesundheit, Ästhetik …",
+      "applicationUrl": "https://www.arbeitnow.com/jobs/companies/gethr/medical-research-content-marketing-praktikum-berlin-372524",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "3ec315f19d395982",
+      "title": "Creative Content – Ästhetik & Longevity (m/w/d) Pflichtpraktikum",
+      "company": "GETHR",
+      "employmentType": "Internship",
+      "location": {
+        "city": "Berlin",
+        "region": null,
+        "country": null,
+        "workMode": "Hybrid"
+      },
+      "sectors": [
+        "Biology & Life Sciences",
+        "Marketing & Communications",
+        "Sales / Business Development"
+      ],
+      "deadline": null,
+      "postedDate": "2026-11-28",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "Pflichtpraktikum Creative Content – Ästhetik & Longevity (m/w/d) Don't just create content. Help build a brand. Du möchtest später nicht einfach nur Social Media betreuen, sondern verstehen, wie man eine Marke aufbaut, positioniert und sichtbar macht? Du begei…",
+      "applicationUrl": "https://www.arbeitnow.com/jobs/companies/gethr/creative-content-asthetik-longevity-pflichtpraktikum-berlin-266836",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "0382f11bd1270027",
+      "title": "Social Media & Content Creation Pflichtpraktikum",
+      "company": "GETHR",
+      "employmentType": "Internship",
+      "location": {
+        "city": "Berlin",
+        "region": null,
+        "country": null,
+        "workMode": "Hybrid"
+      },
+      "sectors": [
+        "Biology & Life Sciences",
+        "Marketing & Communications",
+        "Sales / Business Development"
+      ],
+      "deadline": null,
+      "postedDate": "2026-11-28",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "Medizin I Pflichtpraktikum Social Media & Content Creation (m/w/d) Don't just create content. Help build a brand. Du möchtest später nicht einfach nur Social Media betreuen, sondern verstehen, wie man eine Marke aufbaut, positioniert und sichtbar macht? Du beg…",
+      "applicationUrl": "https://www.arbeitnow.com/jobs/companies/gethr/social-media-content-creation-pflichtpraktikum-berlin-170386",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "ce119fd2149ba3c3",
+      "title": "Pflichtpraktikum Content Marketing & Medical Writing (m/w/d)",
+      "company": "GETHR",
+      "employmentType": "Internship",
+      "location": {
+        "city": "Berlin",
+        "region": null,
+        "country": null,
+        "workMode": "Hybrid"
+      },
+      "sectors": [
+        "Biology & Life Sciences",
+        "Marketing & Communications",
+        "Sales / Business Development"
+      ],
+      "deadline": null,
+      "postedDate": "2026-11-28",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "The future of health needs better storytelling. Du möchtest nicht einfach nur Texte schreiben, sondern Wissen vermitteln, komplexe Themen verständlich machen und mit deinen Inhalten etwas bewegen? Du interessierst dich für die Zukunft von Gesundheit, Ästhetik …",
+      "applicationUrl": "https://www.arbeitnow.com/jobs/companies/gethr/pflichtpraktikum-content-marketing-medical-writing-berlin-334531",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "5252d5bf331ac2cb",
+      "title": "Executive Assistant",
+      "company": "Ryftpay",
+      "employmentType": "Internship",
+      "location": {
+        "city": "Manchester",
+        "region": null,
+        "country": null,
+        "workMode": "On-site"
+      },
+      "sectors": [
+        "Marketing & Communications",
+        "Operations",
+        "Sales / Business Development",
+        "Supply Chain"
+      ],
+      "deadline": null,
+      "postedDate": "2026-11-28",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "About Ryft Ryft is a regulated payment facilitator and authorised payment institution building the infrastructure layer for modern commerce platforms. We enable marketplaces, SaaS platforms and multi-party ecosystems to embed and monetise payments natively. Ou…",
+      "applicationUrl": "https://www.arbeitnow.co.uk/jobs/companies/ryftpay/executive-assistant-manchester-3581",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "fd148a7b0941fe58",
+      "title": "Graduate Machine Learning Engineer",
+      "company": "Algo1",
+      "employmentType": "Full-Time",
+      "location": {
+        "city": "London",
+        "region": null,
+        "country": null,
+        "workMode": "On-site"
+      },
+      "sectors": [
+        "Data & Analytics",
+        "Technology / IT"
+      ],
+      "deadline": null,
+      "postedDate": "2026-11-28",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "About Us At algo1, we are reinventing one of the world’s most familiar experiences: the in-store grocery trip. We are building an AI-native product that understands each shopper, responds to their context in real time and makes an everyday experience less stre…",
+      "applicationUrl": "https://www.arbeitnow.co.uk/jobs/companies/algo1/graduate-machine-learning-engineer-london-206001",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "fcb619803b89849f",
+      "title": "Founder's Associate (Engineering, Product & Operations) - Internship",
+      "company": "Bitstack",
+      "employmentType": "Internship",
+      "location": {
+        "city": "Paris",
+        "region": null,
+        "country": null,
+        "workMode": "Remote"
+      },
+      "sectors": [
+        "Finance",
+        "Operations",
+        "Technology / IT"
+      ],
+      "deadline": null,
+      "postedDate": "2026-11-28",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "About Bitstack It all started with an idea in 2021. Initially built to democratize Bitcoin in France, Bitstack has gone from a simple product that invests spare change in bitcoin, to a crypto-native bank bringing a better way to save, spend, and grow money to …",
+      "applicationUrl": "https://www.arbeitnow.fr/jobs/companies/bitstack/founders-associate-engineering-product-operations-internship-paris-195525",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "921f4d9b74d421ea",
+      "title": "Lead Product Manager, Financial Institutions",
+      "company": "TRM Labs",
+      "employmentType": "Internship",
+      "location": {
+        "city": "US Only",
+        "region": null,
+        "country": null,
+        "workMode": "On-site"
+      },
+      "sectors": [
+        "Data & Analytics",
+        "Finance",
+        "Policy / Government",
+        "Sales / Business Development",
+        "Technology / IT"
+      ],
+      "deadline": null,
+      "postedDate": "2026-11-28",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "Build a Safer World. TRM Labs provides AI-powered intelligence solutions that help public and private sector agencies investigate and disrupt crime. TRM's platforms enable investigators to trace illicit activity, build cases, and construct operating pictures o…",
+      "applicationUrl": "https://remoteOK.com/remote-jobs/remote-lead-product-manager-financial-institutions-trm-labs-1138235",
+      "source": "Remote OK"
     },
     {
       "id": "a485328ba36b4f76",
@@ -12071,6 +12415,36 @@
       },
       "summary": "Company Description Weâre Sutherland and weâre now seeking enthusiastic and people-oriented individuals to join our dynamic team in supporting customers of one of our customers, a global giant in the streaming media and entertainment industry currently cel…",
       "applicationUrl": "https://remoteOK.com/remote-jobs/remote-bilingual-french-support-representative-streaming-services-sutherland-1138215",
+      "source": "Remote OK"
+    },
+    {
+      "id": "bcebe384a1cc80b1",
+      "title": "Data Scientist, Enterprise Analytics",
+      "company": "GitLab",
+      "employmentType": "Internship",
+      "location": {
+        "city": "UK Only",
+        "region": null,
+        "country": null,
+        "workMode": "Remote"
+      },
+      "sectors": [
+        "Data & Analytics",
+        "Finance",
+        "Operations",
+        "Policy / Government",
+        "Sales / Business Development",
+        "Supply Chain",
+        "Technology / IT"
+      ],
+      "deadline": null,
+      "postedDate": "2026-11-27",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million re…",
+      "applicationUrl": "https://remoteOK.com/remote-jobs/remote-data-scientist-enterprise-analytics-gitlab-1138232",
       "source": "Remote OK"
     },
     {
