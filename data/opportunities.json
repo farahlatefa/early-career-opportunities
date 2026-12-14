@@ -1,6 +1,6 @@
 {
   "meta": {
-    "lastUpdated": "2026-12-13T17:47:37.487409+00:00",
+    "lastUpdated": "2026-12-14T07:56:45.655854+00:00",
     "sources": [
       "Arbeitnow",
       "Remotive",
@@ -8,6 +8,645 @@
     ]
   },
   "jobs": [
+    {
+      "id": "b47c637deb851812",
+      "title": "Werkstudent (m/w/d) – Finance & Beratung (unternehmerisch, leistungsbasiert)",
+      "company": "Kevin Kehr",
+      "employmentType": "Full-Time",
+      "location": {
+        "city": "Hamburg",
+        "region": null,
+        "country": null,
+        "workMode": "Remote"
+      },
+      "sectors": [
+        "Finance",
+        "Sports"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-14",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "Du studierst und willst mehr als einen „Nebenjob“? Du willst Verantwortung, klare Ziele und ein Umfeld, in dem Leistung zählt? Dann ist diese Werkstudentenrolle dein Einstieg in die Finanzberatung, mit strukturiertem Onboarding, Coaching und einem klaren Weg i…",
+      "applicationUrl": "https://www.arbeitnow.com/jobs/companies/kevin-kehr/werkstudent-finance-beratung-unternehmerisch-leistungsbasiert-hamburg-254250",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "764705b023339fae",
+      "title": "Senior Software Engineer (Stream Processing)",
+      "company": "Nebius",
+      "employmentType": "Internship",
+      "location": {
+        "city": null,
+        "region": null,
+        "country": null,
+        "workMode": "On-site"
+      },
+      "sectors": [
+        "Sales / Business Development",
+        "Technology / IT"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-14",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "About Nebius: Nebius is leading a new era in cloud infrastructure for the global AI economy. We are building a full-stack AI cloud platform that supports developers and enterprises from data and model training through to production deployment, without the cost…",
+      "applicationUrl": "https://www.arbeitnow.co.uk/jobs/companies/nebius/senior-software-engineer-stream-processing-178382",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "1aa1034113075cab",
+      "title": "Senior Design Engineer",
+      "company": "Attio",
+      "employmentType": "Internship",
+      "location": {
+        "city": "United Kingdom",
+        "region": null,
+        "country": null,
+        "workMode": "On-site"
+      },
+      "sectors": [
+        "Marketing & Communications",
+        "Sales / Business Development",
+        "Technology / IT"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-14",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "Attio is the CRM for agentic revenue. Designed for the most ambitious go-to-market teams, it gives companies the power to understand every customer, automate at scale, and build their go-to-market motion exactly as they need. We've raised $116M from some of th…",
+      "applicationUrl": "https://www.arbeitnow.co.uk/jobs/companies/attio/senior-design-engineer-united-kingdom-438227",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "02dd30742c382ca5",
+      "title": "Solutions Engineer [Pre and Post-Sales] - SMB",
+      "company": "Attio",
+      "employmentType": "Internship",
+      "location": {
+        "city": "London",
+        "region": null,
+        "country": null,
+        "workMode": "On-site"
+      },
+      "sectors": [
+        "Sales / Business Development",
+        "Technology / IT"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-14",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "Attio is the CRM for agentic revenue. Designed for the most ambitious go-to-market teams, it gives companies the power to understand every customer, automate at scale, and build their go-to-market motion exactly as they need. We've raised $116M from some of th…",
+      "applicationUrl": "https://www.arbeitnow.co.uk/jobs/companies/attio/solutions-engineer-pre-and-post-sales-smb-london-361777",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "607e25ab276f0469",
+      "title": "Event Marketing Associate",
+      "company": "Paddle",
+      "employmentType": "Internship",
+      "location": {
+        "city": "UK",
+        "region": null,
+        "country": null,
+        "workMode": "On-site"
+      },
+      "sectors": [
+        "Healthcare",
+        "Marketing & Communications",
+        "Operations",
+        "Sales / Business Development",
+        "Supply Chain",
+        "Technology / IT"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-14",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "What do we do? Paddle offers digital product companies a completely different approach to their payment infrastructure. Instead of assembling and maintaining a complex stack of payments-related apps and services, we’re a Merchant of Record for our customers. T…",
+      "applicationUrl": "https://www.arbeitnow.co.uk/jobs/companies/paddle/event-marketing-associate-uk-133424",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "7fa81ebbf3633595",
+      "title": "Technical Project Manager / IT Infrastructure Engineer",
+      "company": "Nebius",
+      "employmentType": "Internship",
+      "location": {
+        "city": "Paris",
+        "region": null,
+        "country": null,
+        "workMode": "On-site"
+      },
+      "sectors": [
+        "Operations",
+        "Sales / Business Development",
+        "Technology / IT"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-14",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "About Nebius: Nebius is leading a new era in cloud infrastructure for the global AI economy. We are building a full-stack AI cloud platform that supports developers and enterprises from data and model training through to production deployment, without the cost…",
+      "applicationUrl": "https://www.arbeitnow.fr/jobs/companies/nebius/technical-project-manager-it-infrastructure-engineer-paris-56783",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "f825d4875e9c7b0e",
+      "title": "GTM Engineer - Growth",
+      "company": "Gorgias",
+      "employmentType": "Internship",
+      "location": {
+        "city": "Paris",
+        "region": null,
+        "country": null,
+        "workMode": "On-site"
+      },
+      "sectors": [
+        "Marketing & Communications",
+        "Policy / Government",
+        "Sales / Business Development",
+        "Technology / IT"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-14",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "We believe conversations will become the #1 way to shop. At Gorgias, we’re building the platform that makes this real: a unified AI agent that sells, supports, and re-engages customers across the entire journey. Conversational Commerce is the future of ecommer…",
+      "applicationUrl": "https://www.arbeitnow.fr/jobs/companies/gorgias/gtm-engineer-growth-paris-186850",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "69cc070e5d1cd1be",
+      "title": "Talent Acquisition Manager",
+      "company": "Doctrine",
+      "employmentType": "Internship",
+      "location": {
+        "city": "Paris",
+        "region": null,
+        "country": null,
+        "workMode": "On-site"
+      },
+      "sectors": [
+        "Sports"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-14",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "Notre mission ⚖️ Chez Doctrine, nous construisons le leader de l’IA juridique en Europe. Notre conviction ? Le droit ne doit pas être ralenti par des tâches répétitives. Il doit être augmenté par une IA spécialisée, conçue pour comprendre, analyser et produire…",
+      "applicationUrl": "https://www.arbeitnow.fr/jobs/companies/doctrine/talent-acquisition-manager-paris-262836",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "6173ff82866e08e9",
+      "title": "Experienced / senior Fullstack Engineer (Platform squad)",
+      "company": "Doctrine",
+      "employmentType": "Internship",
+      "location": {
+        "city": "Paris",
+        "region": null,
+        "country": null,
+        "workMode": "On-site"
+      },
+      "sectors": [
+        "Sports",
+        "Technology / IT"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-14",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "Notre mission ⚖️ Chez Doctrine, nous construisons le leader de l’IA juridique en Europe. Notre conviction ? Le droit ne doit pas être ralenti par des tâches répétitives. Il doit être augmenté par une IA spécialisée, conçue pour comprendre, analyser et produire…",
+      "applicationUrl": "https://www.arbeitnow.fr/jobs/companies/doctrine/experienced-senior-fullstack-engineer-platform-squad-paris-316595",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "8b9926600bff3d2d",
+      "title": "Confirmed Machine Learning Engineer (Productivity)",
+      "company": "Doctrine",
+      "employmentType": "Internship",
+      "location": {
+        "city": "Paris",
+        "region": null,
+        "country": null,
+        "workMode": "On-site"
+      },
+      "sectors": [
+        "Data & Analytics",
+        "Marketing & Communications",
+        "Sports",
+        "Technology / IT"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-14",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "Notre mission ⚖️ Chez Doctrine, nous construisons le leader de l’IA juridique en Europe. Notre conviction ? Le droit ne doit pas être ralenti par des tâches répétitives. Il doit être augmenté par une IA spécialisée, conçue pour comprendre, analyser et produire…",
+      "applicationUrl": "https://www.arbeitnow.fr/jobs/companies/doctrine/confirmed-machine-learning-engineer-productivity-paris-217228",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "2ab1e09029d2130d",
+      "title": "Account Executive Italy  🇮🇹",
+      "company": "Doctrine",
+      "employmentType": "Internship",
+      "location": {
+        "city": "Paris",
+        "region": null,
+        "country": null,
+        "workMode": "On-site"
+      },
+      "sectors": [
+        "Marketing & Communications",
+        "Sales / Business Development",
+        "Sports"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-14",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "Notre mission ⚖️ Chez Doctrine, nous construisons le leader de l’IA juridique en Europe. Notre conviction ? Le droit ne doit pas être ralenti par des tâches répétitives. Il doit être augmenté par une IA spécialisée, conçue pour comprendre, analyser et produire…",
+      "applicationUrl": "https://www.arbeitnow.fr/jobs/companies/doctrine/account-executive-italy-paris-250382",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "4650c1ca03cfd7cf",
+      "title": "Account Executive - Avocats individuels",
+      "company": "Doctrine",
+      "employmentType": "Internship",
+      "location": {
+        "city": "Paris",
+        "region": null,
+        "country": null,
+        "workMode": "On-site"
+      },
+      "sectors": [
+        "Marketing & Communications",
+        "Sales / Business Development",
+        "Sports"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-14",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "Notre mission ⚖️ Chez Doctrine, nous construisons le leader de l’IA juridique en Europe. Notre conviction ? Le droit ne doit pas être ralenti par des tâches répétitives. Il doit être augmenté par une IA spécialisée, conçue pour comprendre, analyser et produire…",
+      "applicationUrl": "https://www.arbeitnow.fr/jobs/companies/doctrine/account-executive-avocats-individuels-paris-169605",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "2c5f2a2c30bc8bdb",
+      "title": "Stage- Chargé(e) de campagne publicitaire H/F/X - Janvier 2027",
+      "company": "Veepee",
+      "employmentType": "Internship",
+      "location": {
+        "city": "Saint-Denis",
+        "region": null,
+        "country": null,
+        "workMode": "On-site"
+      },
+      "sectors": [
+        "Policy / Government",
+        "Sports"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-14",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "Pionnier des ventes événementielles en ligne depuis 2001 et acteur incontournable du e-commerce en Europe, Veepee collabore avec plus de 7 000 marques pour proposer des produits à forte décote, disponibles sur une durée limitée. Présent dans de nombreux univer…",
+      "applicationUrl": "https://www.arbeitnow.fr/jobs/companies/veepee/stage-chargee-de-campagne-publicitaire-janvier-2027-saint-denis-15844",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "636ec9103305cf93",
+      "title": "Senior iOS Engineer - Product Team - Freelance (W/M/X)",
+      "company": "Veepee",
+      "employmentType": "Internship",
+      "location": {
+        "city": "Paris",
+        "region": null,
+        "country": null,
+        "workMode": "On-site"
+      },
+      "sectors": [
+        "Marketing & Communications",
+        "Policy / Government",
+        "Sales / Business Development",
+        "Technology / IT"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-14",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "Pioneer of online flash sales since 2001 and key player in European e-commerce, Veepee collaborates with over 7,000 brands to offer highly discounted products available for a limited time. Operating across various sectors, including fashion, home, wine, travel…",
+      "applicationUrl": "https://www.arbeitnow.fr/jobs/companies/veepee/senior-ios-engineer-product-team-freelance-paris-280031",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "b967a2a668a96f07",
+      "title": "Senior Consultant - Risque de marché et de contrepartie H/F",
+      "company": "capco",
+      "employmentType": "Internship",
+      "location": {
+        "city": null,
+        "region": null,
+        "country": null,
+        "workMode": "Hybrid"
+      },
+      "sectors": [
+        "Consulting",
+        "Finance",
+        "Sports"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-14",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "Avec une stratégie de croissance, le groupe Capco renforce le développement de son pôle FRC (Finance, Risques & Conformité) et tout particulièrement son offre Risque, et recherche pour son bureau parisien des Senior consultant(e)s pour accompagner ses clients …",
+      "applicationUrl": "https://www.arbeitnow.fr/jobs/companies/capco/senior-consultant-risque-de-marche-et-de-contrepartie-h-f-151229",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "d520eec409ae202f",
+      "title": "(Stage) Assistant PM Design d’Expérience Hackathons & Innovation - F/H",
+      "company": "Artefactjobs",
+      "employmentType": "Internship",
+      "location": {
+        "city": "9th arrondissement of Paris",
+        "region": null,
+        "country": "Paris",
+        "workMode": "On-site"
+      },
+      "sectors": [
+        "Operations"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-14",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "(Stage) Assistant PM Design d’Expérience Hackathons & Innovation - F/H Stage fin d'études (6 mois) Début : Janiver 2027 Lieu : Paris 9e 📌 Qui sommes-nous ? Chez Artefact Adopt AI , nous propulsons l’innovation à travers des événements d’envergure : Ateliers d'…",
+      "applicationUrl": "https://www.arbeitnow.fr/jobs/companies/artefactjobs/stage-assistant-pm-design-dexperience-hackathons-innovation-f-h-9th-arrondissement-of-paris-75009-paris-140461",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "2b2b6ba8341a1cb9",
+      "title": "Responsable marketing",
+      "company": "SproClub",
+      "employmentType": "Internship",
+      "location": {
+        "city": "Paris",
+        "region": null,
+        "country": null,
+        "workMode": "On-site"
+      },
+      "sectors": [
+        "Consulting",
+        "Marketing & Communications",
+        "Sales / Business Development",
+        "Sports"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-14",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "Le contexte SproClub est une école en ligne qui forme aux logiciels professionnels avec la pédagogie Outcome Based Learning. Notre réputation s'est construite sur SAP : 85,9 % d'insertion professionnelle, 95,6 % de satisfaction, 100 % de réussite aux certifica…",
+      "applicationUrl": "https://www.arbeitnow.fr/jobs/companies/sproclub/responsable-marketing-paris-128008",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "96f903dc8e51110c",
+      "title": "IoT Embedded Systems Engineer",
+      "company": "SwissPeak Partners GmbH",
+      "employmentType": "Internship",
+      "location": {
+        "city": "Bern",
+        "region": null,
+        "country": "Switzerland",
+        "workMode": "On-site"
+      },
+      "sectors": [
+        "Technology / IT"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-14",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "Take ownership of the development of IoT systems, with a focus on embedded software, system architecture, and hardware and firmware integration Design and develop robust, efficient, and scalable embedded software for IoT products based on microcontroller platf…",
+      "applicationUrl": "https://www.arbeitnow.ch/jobs/companies/swisspeak-partners-gmbh/iot-embedded-systems-engineer-bern-280446",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "dc3dc287c3889c50",
+      "title": "Dynamics 365 CRM Solution Architect",
+      "company": "SwissPeak Partners GmbH",
+      "employmentType": "Internship",
+      "location": {
+        "city": "Zurich",
+        "region": null,
+        "country": "Switzerland",
+        "workMode": "On-site"
+      },
+      "sectors": [
+        "Consulting",
+        "Sales / Business Development"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-14",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "Our client is an international IT consulting company with a strong focus on Microsoft technologies. As a Microsoft implementation partner, the company delivers CRM projects based on Microsoft Dynamics 365 for well known clients across various industries. It co…",
+      "applicationUrl": "https://www.arbeitnow.ch/jobs/companies/swisspeak-partners-gmbh/dynamics-365-crm-solution-architect-zurich-488883",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "4c90830bf5eb9758",
+      "title": "IT Solution Architect",
+      "company": "SwissPeak Partners GmbH",
+      "employmentType": "Internship",
+      "location": {
+        "city": "Bern",
+        "region": null,
+        "country": "Switzerland",
+        "workMode": "Hybrid"
+      },
+      "sectors": [
+        "Policy / Government",
+        "Technology / IT"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-14",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "Are you an IT architect who is equally comfortable designing a cloud architecture and getting hands-on to implement it? This might be for you. We are looking for an IT System Architect on behalf of our client, a leading Swiss manufacturing company based in Can…",
+      "applicationUrl": "https://www.arbeitnow.ch/jobs/companies/swisspeak-partners-gmbh/it-solution-architect-bern-456403",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "f441d3bb0838c30e",
+      "title": "Senior Network Engineer",
+      "company": "SwissPeak Partners GmbH",
+      "employmentType": "Internship",
+      "location": {
+        "city": "Zurich",
+        "region": null,
+        "country": "Switzerland",
+        "workMode": "Remote"
+      },
+      "sectors": [
+        "Technology / IT"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-14",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "Our client is an established, family-owned industrial technology company headquartered near Zurich. Its systems run at customer sites in more than 60 countries. To keep them reachable and secure, it needs someone who can build and run the networks behind them,…",
+      "applicationUrl": "https://www.arbeitnow.ch/jobs/companies/swisspeak-partners-gmbh/senior-network-engineer-zurich-411444",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "baea384d8e50a30c",
+      "title": "Senior Java/Angular Engineer",
+      "company": "SwissPeak Partners GmbH",
+      "employmentType": "Internship",
+      "location": {
+        "city": "Zurich",
+        "region": null,
+        "country": "Switzerland",
+        "workMode": "On-site"
+      },
+      "sectors": [
+        "Finance",
+        "Technology / IT"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-14",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "For a renowned Swiss bank in Zurich, we are looking for an experienced Java/Angular engineer. In a newly built DevOps team you help develop the new platform for digital onboarding and product opening and run its services. Your tasks Build, develop and operate …",
+      "applicationUrl": "https://www.arbeitnow.ch/jobs/companies/swisspeak-partners-gmbh/senior-java-angular-engineer-zurich-298910",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "8848a38f4786c0e8",
+      "title": "Business Analyst Processes and Data",
+      "company": "SwissPeak Partners GmbH",
+      "employmentType": "Full-Time",
+      "location": {
+        "city": "Zurich",
+        "region": null,
+        "country": "Switzerland",
+        "workMode": "On-site"
+      },
+      "sectors": [
+        "Data & Analytics"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-14",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "For a renowned Swiss bank in Zurich, we are looking for an experienced business analyst. You analyse processes, data flows and systems in customer and contract management or in real estate management, and derive target pictures and decision bases from them. Yo…",
+      "applicationUrl": "https://www.arbeitnow.ch/jobs/companies/swisspeak-partners-gmbh/business-analyst-processes-and-data-zurich-133998",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "d47f2fabc7f49f28",
+      "title": "Solution Architect",
+      "company": "SwissPeak Partners GmbH",
+      "employmentType": "Internship",
+      "location": {
+        "city": "Zurich",
+        "region": null,
+        "country": "Switzerland",
+        "workMode": "On-site"
+      },
+      "sectors": [
+        "Sales / Business Development",
+        "Technology / IT"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-14",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "For a renowned Swiss bank in Zurich, we are looking for an experienced solution architect for new platforms in digital onboarding, sales and core banking. You ensure scalability, security and performance, and advise the business, product owners, development an…",
+      "applicationUrl": "https://www.arbeitnow.ch/jobs/companies/swisspeak-partners-gmbh/solution-architect-zurich-102096",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "3c951f7006c98e09",
+      "title": "Quantum Hardware Assembly Technician",
+      "company": "Quantware",
+      "employmentType": "Internship",
+      "location": {
+        "city": "Delft",
+        "region": null,
+        "country": null,
+        "workMode": "Hybrid"
+      },
+      "sectors": [
+        "Policy / Government",
+        "Sales / Business Development",
+        "Sports",
+        "Technology / IT"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-14",
+      "reportsTo": {
+        "name": null,
+        "title": "Production Manager , who holds formal line-management responsibility (1:1s, performance reviews, abs"
+      },
+      "summary": "About Us QuantWare is building the world’s most powerful quantum processors to solve humanity's greatest challenges. We do this with our unique VIO™ technology, the only QPU architecture that breaks the hardware barriers that have held quantum computing back, …",
+      "applicationUrl": "https://www.arbeitnow.nl/jobs/companies/quantware/quantum-hardware-assembly-technician-delft-471233",
+      "source": "Arbeitnow"
+    },
     {
       "id": "08d16ef4cdac1479",
       "title": "Software Engineer II – Platform Observability & Analytics",
@@ -1530,6 +2169,681 @@
       "summary": "As a Senior Deal Desk Analyst, you will work cross-functionally with our Sales Operations, Billing, Contracts and Legal teams to provide quoting and deal structuring support to the Global Sales Team. This will be a growth position as Datadog’s business continu…",
       "applicationUrl": "https://www.arbeitnow.nl/jobs/companies/datadog/senior-deal-desk-analyst-dublin-amsterdam-120168",
       "source": "Arbeitnow"
+    },
+    {
+      "id": "37f06604c71a5281",
+      "title": "Senior Product Manager, Vehicle Data (Regional Growth) – EMEA",
+      "company": "Geotab",
+      "employmentType": "Internship",
+      "location": {
+        "city": "Berlin",
+        "region": null,
+        "country": null,
+        "workMode": "Hybrid"
+      },
+      "sectors": [
+        "Data & Analytics",
+        "Humanitarian / NGO",
+        "Operations",
+        "Policy / Government",
+        "Sales / Business Development",
+        "Sports",
+        "Sustainability / ESG",
+        "Technology / IT"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-13",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "Who we are: Geotab ® is a global leader in IoT and connected transportation and certified “Great Place to Work™.” We are a company of diverse and talented individuals who work together to help businesses grow and succeed, and increase the safety and sustainabi…",
+      "applicationUrl": "https://www.arbeitnow.com/jobs/companies/geotab/senior-product-manager-vehicle-data-regional-growth-emea-berlin-328924",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "6f8d1239fc491c32",
+      "title": "Senior Sales Manager & Team Lead, EMEA (m/f/x)",
+      "company": "UP42 GmbH",
+      "employmentType": "Internship",
+      "location": {
+        "city": "Remote job",
+        "region": null,
+        "country": null,
+        "workMode": "Hybrid"
+      },
+      "sectors": [
+        "Finance",
+        "Marketing & Communications",
+        "Sales / Business Development",
+        "Sports"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-13",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "UP42 was founded in 2019 with a clear purpose: to transform how organizations order, access, and analyze Earth observation data. Our platform brings together the world's leading geospatial providers, and offers a single touchpoint to access, manage, and proces…",
+      "applicationUrl": "https://www.arbeitnow.com/jobs/companies/up42-gmbh/remote-senior-sales-manager-team-lead-emea-berlin-290276",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "1998d452cf83d2e2",
+      "title": "IT-Administrator / Fachinformatiker Systemintegration m/w/d",
+      "company": "Digitalagentur1 GmbH",
+      "employmentType": "Internship",
+      "location": {
+        "city": "Aichach",
+        "region": null,
+        "country": "Deutschland",
+        "workMode": "On-site"
+      },
+      "sectors": [
+        "Marketing & Communications",
+        "Technology / IT"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-13",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "Wir suchen neue Mitarbeiter (m/w/d) für den Bereich IT-Management, Digitalisierung & Prozesse, die uns bei der Planung und Umsetzung der IT-Projekte, bei unseren Kunden unterstützen. Du kommst aus einer komplett anderen Branche und hast bisher keine Erfahrung …",
+      "applicationUrl": "https://www.arbeitnow.com/jobs/companies/digitalagentur1-gmbh/it-administrator-fachinformatiker-systemintegration-aichach-118137",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "f43bd883ce5bb203",
+      "title": "Umschulung zum Fachinformatiker für Systemintegration (m/w/d) mit Fokus auf die betriebliche Lernphase/Praxispraktikum",
+      "company": "Digitalagentur1 GmbH",
+      "employmentType": "Internship",
+      "location": {
+        "city": "Aichach",
+        "region": null,
+        "country": "Deutschland",
+        "workMode": "On-site"
+      },
+      "sectors": [
+        "Marketing & Communications",
+        "Technology / IT"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-13",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "Wir suchen neue Mitarbeiter (m/w/d) für den Bereich IT-Management, Digitalisierung & Prozesse, die uns bei der Planung und Umsetzung der IT-Projekte, bei unseren Kunden unterstützen. Wir sind bestens mit der Umschulung zum Fachinformatiker für Systemintegratio…",
+      "applicationUrl": "https://www.arbeitnow.com/jobs/companies/digitalagentur1-gmbh/umschulung-zum-fachinformatiker-fur-systemintegration-mit-fokus-auf-die-betriebliche-lernphase-praxispraktikum-aichach-186806",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "dbbe1d4a594bfeb8",
+      "title": "Werkstudent Growth Associate (m/w/d)",
+      "company": "Eneto GmbH",
+      "employmentType": "Internship",
+      "location": {
+        "city": "Berlin",
+        "region": null,
+        "country": null,
+        "workMode": "Remote"
+      },
+      "sectors": [
+        "Marketing & Communications",
+        "Operations",
+        "Sales / Business Development"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-13",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "Bei Eneto machen wir moderne Klimaanlagen- und Heizlösungen schnell, einfach und bezahlbar zugänglich. Mit hochwertigen Markenprodukten, klaren Prozessen und transparenten Festpreisen kommen Kunden ohne Aufwand zur optimalen Lösung. Über 70.000 Kundenerfahrung…",
+      "applicationUrl": "https://www.arbeitnow.com/jobs/companies/eneto-gmbh/werkstudent-growth-associate-berlin-465460",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "b41f018f89bf8c65",
+      "title": "Manufacturing Engineer - Production Planner Space Sector",
+      "company": "The Exploration Company",
+      "employmentType": "Internship",
+      "location": {
+        "city": "Düsseldorf",
+        "region": null,
+        "country": null,
+        "workMode": "On-site"
+      },
+      "sectors": [
+        "Finance",
+        "Operations",
+        "Sales / Business Development",
+        "Sports",
+        "Supply Chain",
+        "Technology / IT"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-13",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "Here at The Exploration Company, we are building spacecraft for humanity. At The Exploration Company, we develop, manufacture, and operate Nyx — a modular, reusable orbital spacecraft designed to be refueled in orbit and transport cargo, with crewed missions p…",
+      "applicationUrl": "https://www.arbeitnow.com/jobs/companies/the-exploration-company/manufacturing-engineer-production-planner-space-sector-dusseldorf-206148",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "6809f3fe9c9b1ad4",
+      "title": "Operations Process & Systems Manager",
+      "company": "Pergolux",
+      "employmentType": "Internship",
+      "location": {
+        "city": "Frankfurt | DACH Team",
+        "region": null,
+        "country": null,
+        "workMode": "On-site"
+      },
+      "sectors": [
+        "Marketing & Communications",
+        "Operations",
+        "Sales / Business Development",
+        "Supply Chain"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-13",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "As Operations Process & Systems Manager, you will take full ownership of the systems our Operations team runs on and the processes that connect them, so every pergola we sell moves smoothly from purchase order to delivered order and after-sales. You’ll bring s…",
+      "applicationUrl": "https://www.arbeitnow.com/jobs/companies/pergolux/operations-process-systems-manager-frankfurt-am-main-27655",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "1733a283fa7f930e",
+      "title": "Senior Growth Manager (m/w/d)",
+      "company": "Liqid Lig",
+      "employmentType": "Internship",
+      "location": {
+        "city": "Berlin",
+        "region": null,
+        "country": null,
+        "workMode": "On-site"
+      },
+      "sectors": [
+        "Data & Analytics",
+        "Finance",
+        "Marketing & Communications",
+        "Sales / Business Development"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-13",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "Deine Rolle Als Senior Growth Manager bei LIQID entwickelst du Kampagnenkonzepte, die messbares Wachstum entlang des gesamten Funnels erzeugen – von der Akquisition affluenter Privatkunden bis zu ihrer Aktivierung im Bestand. Du verantwortest Konzept, Kanalpla…",
+      "applicationUrl": "https://www.arbeitnow.com/jobs/companies/liqid-lig/senior-growth-manager-berlin-347889",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "4e6661bf20fc6f61",
+      "title": "Executive Assistant (w/m/d)",
+      "company": "Liqid Lig",
+      "employmentType": "Internship",
+      "location": {
+        "city": "Berlin",
+        "region": null,
+        "country": null,
+        "workMode": "On-site"
+      },
+      "sectors": [
+        "Operations"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-13",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "DEINE ROLLE Als Executive Assistant unterstützt du unsere Geschäftsführung bzw. Den CEO direkt im operativen Alltag. Du steuerst seinen Kalender, bereitest Meetings vor und nach und bist eine zentrale Drehscheibe für die interne Kommunikation und Koordination.…",
+      "applicationUrl": "https://www.arbeitnow.com/jobs/companies/liqid-lig/executive-assistant-berlin-60114",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "007825fcb84359be",
+      "title": "Senior Customer Success Manager (all genders)",
+      "company": "Foodji GmbH",
+      "employmentType": "Internship",
+      "location": {
+        "city": "München",
+        "region": null,
+        "country": "Deutschland",
+        "workMode": "On-site"
+      },
+      "sectors": [
+        "Marketing & Communications",
+        "Sales / Business Development",
+        "Technology / IT"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-13",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "Gestalte das perfekte Foodji-Erlebnis Ein großartiges Produkt allein reicht nicht – echte Kundenzufriedenheit entsteht durch starke Beziehungen und einen klaren Blick auf die Entwicklung des Kundenportfolios. Du machst den konkreten Nutzen und Mehrwert von Foo…",
+      "applicationUrl": "https://www.arbeitnow.com/jobs/companies/foodji-gmbh/senior-customer-success-manager-all-genders-munchen-451549",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "06cbc0960949b790",
+      "title": "IT Systemadministrator (m/w/d)",
+      "company": "ANGEHEUERT GmbH",
+      "employmentType": "Internship",
+      "location": {
+        "city": "Berlin",
+        "region": null,
+        "country": null,
+        "workMode": "Hybrid"
+      },
+      "sectors": [
+        "Technology / IT"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-13",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "📍 Berlin | Bezirk Lichtenberg | 2 Tage Home Office 💻 Microsoft 365 | Azure | Automatisierung | Digitalisierung Du möchtest als zentrale IT Ansprechperson die technische Infrastruktur eines Unternehmens gestalten, weiterentwickeln und automatisieren? Dann könnt…",
+      "applicationUrl": "https://www.arbeitnow.com/jobs/companies/angeheuert-gmbh/it-systemadministrator-berlin-235104",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "ac0344970e917bea",
+      "title": "Senior Associate - Materials",
+      "company": "Systemiq",
+      "employmentType": "Internship",
+      "location": {
+        "city": "London",
+        "region": null,
+        "country": null,
+        "workMode": "On-site"
+      },
+      "sectors": [
+        "Consulting",
+        "Finance",
+        "Policy / Government",
+        "Sales / Business Development",
+        "Sustainability / ESG"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-13",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "Company Description: Systemiq is a system-change company committed to achieving the Sustainable Development Goals and the Paris Agreement by transforming markets and business models across five key systems: nature and food, materials and circularity, energy, u…",
+      "applicationUrl": "https://www.arbeitnow.co.uk/jobs/companies/systemiq/senior-associate-materials-london-223694",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "60557ba4c0d9eb99",
+      "title": "Senior Product Manager, Vehicle Data (Regional Growth) – EMEA",
+      "company": "Geotab",
+      "employmentType": "Internship",
+      "location": {
+        "city": "London; Reading",
+        "region": null,
+        "country": null,
+        "workMode": "Hybrid"
+      },
+      "sectors": [
+        "Data & Analytics",
+        "Humanitarian / NGO",
+        "Operations",
+        "Policy / Government",
+        "Sales / Business Development",
+        "Sports",
+        "Sustainability / ESG",
+        "Technology / IT"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-13",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "Who we are: Geotab ® is a global leader in IoT and connected transportation and certified “Great Place to Work™.” We are a company of diverse and talented individuals who work together to help businesses grow and succeed, and increase the safety and sustainabi…",
+      "applicationUrl": "https://www.arbeitnow.co.uk/jobs/companies/geotab/senior-product-manager-vehicle-data-regional-growth-emea-london-reading-332646",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "d3d0cc59dc748206",
+      "title": "[Nantes] - Senior software engineer (f/m/d)",
+      "company": "Decathlontechnology",
+      "employmentType": "Internship",
+      "location": {
+        "city": "Nantes",
+        "region": null,
+        "country": "Loire-Atlantique",
+        "workMode": "Hybrid"
+      },
+      "sectors": [
+        "Marketing & Communications",
+        "Sports",
+        "Technology / IT"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-13",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "Notre équipe Retail en charge de l'offre de contenu sponsorisé (produits, ads) recherche un·e Senior Software Engineer (f/m/d) en CDI basé·e à Nantes. Au sein d'un environnement hybride et international, notre équipe Retail media conçoit et fait évoluer les so…",
+      "applicationUrl": "https://www.arbeitnow.fr/jobs/companies/decathlontechnology/nantes-senior-software-engineer-nantes-loire-atlantique-99887",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "dfa281b611adadd7",
+      "title": "Data Governance Project Manager",
+      "company": "Decathlontechnology",
+      "employmentType": "Internship",
+      "location": {
+        "city": "Paris",
+        "region": null,
+        "country": "Nord",
+        "workMode": "Hybrid"
+      },
+      "sectors": [
+        "Finance",
+        "Marketing & Communications",
+        "Sports",
+        "Technology / IT"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-13",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "Notre équipe Data Governance recherche un·e Data Governance Project Manager basé·e à Lille Chez Decathlon, nous croyons au pouvoir du sport pour unir et inspirer. Notre mission : rendre le sport accessible au plus grand nombre, partout dans le monde. Pour y pa…",
+      "applicationUrl": "https://www.arbeitnow.fr/jobs/companies/decathlontechnology/data-governance-project-manager-paris-paris-villeneuve-dascq-nord-96132",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "2274a01332990b6d",
+      "title": "Data Center Operations Manager",
+      "company": "Mistral.ai",
+      "employmentType": "Internship",
+      "location": {
+        "city": "Bessé-sur-Braye",
+        "region": null,
+        "country": "Pays de la Loire",
+        "workMode": "On-site"
+      },
+      "sectors": [
+        "Finance",
+        "Healthcare",
+        "Operations",
+        "Policy / Government",
+        "Sales / Business Development",
+        "Sports",
+        "Supply Chain",
+        "Sustainability / ESG",
+        "Technology / IT"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-13",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "About Mistral Mistral provides full-stack AI solutions: from frontier models to developer tools, applications, and compute. We partner with enterprises tackling the hardest problems across high-stakes industries like finance, manufacturing, defense, healthcare…",
+      "applicationUrl": "https://www.arbeitnow.fr/jobs/companies/mistralai/data-center-operations-manager-besse-sur-braye-pays-de-la-loire-351567",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "1145953560349cb8",
+      "title": "Data Centre Safety Manager",
+      "company": "Mistral.ai",
+      "employmentType": "Internship",
+      "location": {
+        "city": "Paris",
+        "region": null,
+        "country": null,
+        "workMode": "On-site"
+      },
+      "sectors": [
+        "Finance",
+        "Healthcare",
+        "Operations",
+        "Policy / Government",
+        "Sales / Business Development",
+        "Sports",
+        "Supply Chain",
+        "Technology / IT"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-13",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "About Mistral Mistral provides full-stack AI solutions: from frontier models to developer tools, applications, and compute. We partner with enterprises tackling the hardest problems across high-stakes industries like finance, manufacturing, defense, healthcare…",
+      "applicationUrl": "https://www.arbeitnow.fr/jobs/companies/mistralai/data-centre-safety-manager-paris-86022",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "8e631fe1214c4452",
+      "title": "AI Strategy Internship",
+      "company": "ParetoLabs",
+      "employmentType": "Internship",
+      "location": {
+        "city": "Zürich",
+        "region": null,
+        "country": null,
+        "workMode": "On-site"
+      },
+      "sectors": [
+        "Technology / IT"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-13",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "ParetoLabs sucht eine motivierte und strukturierte Person als AI Strategy Intern , die uns hilft, KI-Projekte für unsere Kundinnen und Kunden zu führen: vom ersten Workshop bis zum Go-live und darüber hinaus. Praktikum: Vollzeit (100 %), mindestens 6 Monate, S…",
+      "applicationUrl": "https://www.arbeitnow.ch/jobs/companies/paretolabs/ai-strategy-internship-zurich-54895",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "3f86594e3bae70ad",
+      "title": "B2B-Verkaufsspezialist - KI & Software",
+      "company": "Cogify Ag 1",
+      "employmentType": "Internship",
+      "location": {
+        "city": "Visp",
+        "region": null,
+        "country": "Switzerland",
+        "workMode": "On-site"
+      },
+      "sectors": [
+        "Consulting",
+        "Marketing & Communications",
+        "Technology / IT"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-13",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "Deine Erfahrung. Unsere Technologie. Gemeinsamer Erfolg. Künstliche Intelligenz verändert die Wirtschaft. Unternehmen suchen nach sicheren KI-Lösungen, intelligenten Softwareprodukten und neuen Möglichkeiten, ihre Wettbewerbsfähigkeit zu stärken. Genau hier se…",
+      "applicationUrl": "https://www.arbeitnow.ch/jobs/companies/cogify-ag-1/b2b-verkaufsspezialist-ki-software-visp-269469",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "e2662ab0ac27a28e",
+      "title": "B2B-Verkaufsspezialist - KI & Software",
+      "company": "Cogify Ag 1",
+      "employmentType": "Internship",
+      "location": {
+        "city": "Zürich",
+        "region": null,
+        "country": "Switzerland",
+        "workMode": "On-site"
+      },
+      "sectors": [
+        "Consulting",
+        "Marketing & Communications",
+        "Technology / IT"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-13",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "Deine Erfahrung. Unsere Technologie. Gemeinsamer Erfolg. Künstliche Intelligenz verändert die Wirtschaft. Unternehmen suchen nach sicheren KI-Lösungen, intelligenten Softwareprodukten und neuen Möglichkeiten, ihre Wettbewerbsfähigkeit zu stärken. Genau hier se…",
+      "applicationUrl": "https://www.arbeitnow.ch/jobs/companies/cogify-ag-1/b2b-verkaufsspezialist-ki-software-zurich-203934",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "e4da7dfab981d12b",
+      "title": "B2B-Verkaufsspezialist - KI & Software",
+      "company": "Cogify Ag 1",
+      "employmentType": "Internship",
+      "location": {
+        "city": "Root",
+        "region": null,
+        "country": "Switzerland",
+        "workMode": "On-site"
+      },
+      "sectors": [
+        "Consulting",
+        "Marketing & Communications",
+        "Technology / IT"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-13",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "Deine Erfahrung. Unsere Technologie. Gemeinsamer Erfolg. Künstliche Intelligenz verändert die Wirtschaft. Unternehmen suchen nach sicheren KI-Lösungen, intelligenten Softwareprodukten und neuen Möglichkeiten, ihre Wettbewerbsfähigkeit zu stärken. Genau hier se…",
+      "applicationUrl": "https://www.arbeitnow.ch/jobs/companies/cogify-ag-1/b2b-verkaufsspezialist-ki-software-root-452825",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "6b998b7229928487",
+      "title": "Senior Associate - Materials",
+      "company": "Systemiq",
+      "employmentType": "Internship",
+      "location": {
+        "city": "Amsterdam",
+        "region": null,
+        "country": null,
+        "workMode": "On-site"
+      },
+      "sectors": [
+        "Consulting",
+        "Finance",
+        "Policy / Government",
+        "Sales / Business Development",
+        "Sustainability / ESG"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-13",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "Company Description: Systemiq is a system-change company committed to achieving the Sustainable Development Goals and the Paris Agreement by transforming markets and business models across five key systems: nature and food, materials and circularity, energy, u…",
+      "applicationUrl": "https://www.arbeitnow.nl/jobs/companies/systemiq/senior-associate-materials-amsterdam-178434",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "34e786e61b3719cb",
+      "title": "Productowner",
+      "company": "Athora Netherlands",
+      "employmentType": "Internship",
+      "location": {
+        "city": "Amsterdam",
+        "region": null,
+        "country": "Nederland",
+        "workMode": "On-site"
+      },
+      "sectors": [
+        "Operations"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-13",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "Als Product Owner vertaal je visie naar concrete acties en zorg je dat multidisciplinaire (Business en IT) teams maximale waarde leveren voor klant en organisatie. Je ontwikkelt een krachtige productvisie die naadloos aansluit bij onze strategie en zorgt dat d…",
+      "applicationUrl": "https://www.arbeitnow.nl/jobs/companies/athora-netherlands/productowner-amsterdam-20666",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "cdc35409ecf67aa7",
+      "title": "Associate Mainframe Systems Programmer - Network",
+      "company": "Ensono",
+      "employmentType": "Internship",
+      "location": {
+        "city": "US Only",
+        "region": null,
+        "country": null,
+        "workMode": "Remote"
+      },
+      "sectors": [
+        "Operations",
+        "Policy / Government",
+        "Technology / IT"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-13",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "The Associate Mainframe Systems Programmer helps to plan, install, test, administer, maintain, updates and implement VTAM, TCPIP, FTP, SFTP, TLS, CA/Spool, LRS VPS/DRS, InfoPrint, JQP, XPTR, Connect : Direct, XCOM, Enterprise Extender, Session Manager and main…",
+      "applicationUrl": "https://remoteOK.com/remote-jobs/remote-associate-mainframe-systems-programmer-network-ensono-1138906",
+      "source": "Remote OK"
+    },
+    {
+      "id": "dea159d17227a910",
+      "title": "Senior Backend Engineer, GitLab Orbit",
+      "company": "GitLab",
+      "employmentType": "Internship",
+      "location": {
+        "city": "UK Only",
+        "region": null,
+        "country": null,
+        "workMode": "Remote"
+      },
+      "sectors": [
+        "Data & Analytics",
+        "Finance",
+        "Operations",
+        "Policy / Government",
+        "Sales / Business Development",
+        "Technology / IT"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-13",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million re…",
+      "applicationUrl": "https://remoteOK.com/remote-jobs/remote-senior-backend-engineer-gitlab-orbit-gitlab-1138905",
+      "source": "Remote OK"
     },
     {
       "id": "6ff9109cd51617ab",
