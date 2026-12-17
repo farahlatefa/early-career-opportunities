@@ -1,6 +1,6 @@
 {
   "meta": {
-    "lastUpdated": "2026-12-16T21:45:38.420526+00:00",
+    "lastUpdated": "2026-12-17T02:27:18.192043+00:00",
     "sources": [
       "Arbeitnow",
       "Remotive",
@@ -8,6 +8,1065 @@
     ]
   },
   "jobs": [
+    {
+      "id": "9fe1081d31920c4c",
+      "title": "Senior Consultant (w/m/d) - Supply Chain Planning",
+      "company": "Miebach Consulting GmbH",
+      "employmentType": "Internship",
+      "location": {
+        "city": "Frankfurt am Main",
+        "region": null,
+        "country": "Deutschland",
+        "workMode": "On-site"
+      },
+      "sectors": [
+        "Consulting",
+        "Finance",
+        "Operations",
+        "Sales / Business Development",
+        "Supply Chain",
+        "Technology / IT"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-17",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "Bei Miebach Consulting erwarten Dich anspruchsvolle Aufgaben entlang der gesamten Supply Chain . Von Anfang an übernimmst Du Verantwortung in spannenden Beratungsprojekten, unterstützt durch ein fundiertes, individuelles Trainingsprogramm. Du arbeitest analyti…",
+      "applicationUrl": "https://www.arbeitnow.com/jobs/companies/miebach-consulting-gmbh/senior-consultant-supply-chain-planning-frankfurt-am-main-407737",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "7e5c696e1bb22416",
+      "title": "Support Operations Intern – Automation & AI (m/w/d)",
+      "company": "FINN",
+      "employmentType": "Internship",
+      "location": {
+        "city": "Munich",
+        "region": null,
+        "country": null,
+        "workMode": "Hybrid"
+      },
+      "sectors": [
+        "Operations",
+        "Sales / Business Development",
+        "Sports",
+        "Technology / IT"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-17",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "Your Role Bei FINN beantworten KI und Prozessautomatisierung schon heute einen Teil unserer Kundenanliegen, und wir wollen deutlich mehr: Nach dem Prinzip „Automation first“ trägst du in deinem Praktikum im Customer-Operations-Team dazu bei, dass unser Kundens…",
+      "applicationUrl": "https://www.arbeitnow.com/jobs/companies/finn/support-operations-intern-automation-ai-munich-118439",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "1764eb109d84cfbc",
+      "title": "Werkstudent (m/w/d) Customer Success Ops - Remote",
+      "company": "Xentral",
+      "employmentType": "Internship",
+      "location": {
+        "city": "Germany (Remote)",
+        "region": null,
+        "country": null,
+        "workMode": "Remote"
+      },
+      "sectors": [
+        "Finance",
+        "Healthcare",
+        "Policy / Government",
+        "Sales / Business Development",
+        "Sports",
+        "Technology / IT"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-17",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "Bei Xentral kümmert sich unser Customer Success Ops Team um alles rund um Vertrag, Abrechnung und Kundendaten unserer Kunden. Wir sorgen dafür, dass Rechnungen stimmen, Vertragsänderungen sauber umgesetzt werden und unsere Customer Success Manager sich auf ihr…",
+      "applicationUrl": "https://www.arbeitnow.com/jobs/companies/xentral/werkstudent-customer-success-ops-remote-252104",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "f766ec6673e2191a",
+      "title": "Product Manager / Product Owner (m/w/d) – kaufmännischer Fokus",
+      "company": "Livello GmbH",
+      "employmentType": "Internship",
+      "location": {
+        "city": "Düsseldorf",
+        "region": null,
+        "country": null,
+        "workMode": "On-site"
+      },
+      "sectors": [
+        "Sales / Business Development",
+        "Technology / IT"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-17",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "Du denkst kaufmännisch, verstehst technische Zusammenhänge und kannst Kundenanforderungen so übersetzen, dass Entwickler daraus gute Lösungen bauen können? Dann suchen wir dich. Unser Entwicklungsteam ist technisch sehr stark. Deine Aufgabe ist nicht, selbst z…",
+      "applicationUrl": "https://www.arbeitnow.com/jobs/companies/livello-gmbh/product-manager-product-owner-kaufmannischer-fokus-dusseldorf-473262",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "471dd92397e0c3ad",
+      "title": "Marketing Automation Engineer",
+      "company": "Hrtechx",
+      "employmentType": "Internship",
+      "location": {
+        "city": "London",
+        "region": null,
+        "country": null,
+        "workMode": "On-site"
+      },
+      "sectors": [
+        "Marketing & Communications",
+        "Sales / Business Development",
+        "Technology / IT"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-17",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "Growth at HRtechX Are you looking to work in an exceptional entrepreneurial team with ambitious, motivated and extremely driven people? And do you want real ownership from your first week? If so, now is the time to apply for the Growth role at Private Equity I…",
+      "applicationUrl": "https://www.arbeitnow.co.uk/jobs/companies/hrtechx/marketing-automation-engineer-london-159807",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "1f8f32d3b5a8c77d",
+      "title": "Growth Analytics Associate",
+      "company": "Hrtechx",
+      "employmentType": "Internship",
+      "location": {
+        "city": "London",
+        "region": null,
+        "country": null,
+        "workMode": "On-site"
+      },
+      "sectors": [
+        "Data & Analytics",
+        "Marketing & Communications",
+        "Sales / Business Development"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-17",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "Growth at HRtechX Are you looking to work in an exceptional entrepreneurial team with ambitious, motivated and extremely driven people? And do you want real ownership from your first week? If so, now is the time to apply for the Growth role at Private Equity I…",
+      "applicationUrl": "https://www.arbeitnow.co.uk/jobs/companies/hrtechx/growth-analytics-associate-london-162646",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "f3be7be62419ceac",
+      "title": "Go-To-Market Strategy Associate",
+      "company": "Hrtechx",
+      "employmentType": "Internship",
+      "location": {
+        "city": "London",
+        "region": null,
+        "country": null,
+        "workMode": "On-site"
+      },
+      "sectors": [
+        "Marketing & Communications",
+        "Sales / Business Development"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-17",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "Growth at HRtechX Are you looking to work in an exceptional entrepreneurial team with ambitious, motivated and extremely driven people? And do you want real ownership from your first week? If so, now is the time to apply for the Growth role at Private Equity I…",
+      "applicationUrl": "https://www.arbeitnow.co.uk/jobs/companies/hrtechx/go-to-market-strategy-associate-london-324456",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "ea7f84ad7890a945",
+      "title": "Go-To-Market Strategy Analyst",
+      "company": "Hrtechx",
+      "employmentType": "Internship",
+      "location": {
+        "city": "London",
+        "region": null,
+        "country": null,
+        "workMode": "On-site"
+      },
+      "sectors": [
+        "Marketing & Communications",
+        "Sales / Business Development"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-17",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "Growth at HRtechX Are you looking to work in an exceptional entrepreneurial team with ambitious, motivated and extremely driven people? And do you want real ownership from your first week? If so, now is the time to apply for the Growth role at Private Equity I…",
+      "applicationUrl": "https://www.arbeitnow.co.uk/jobs/companies/hrtechx/go-to-market-strategy-analyst-london-117640",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "f7e0c170c827f38e",
+      "title": "Go-To-Market Specialist",
+      "company": "Hrtechx",
+      "employmentType": "Internship",
+      "location": {
+        "city": "London",
+        "region": null,
+        "country": null,
+        "workMode": "On-site"
+      },
+      "sectors": [
+        "Marketing & Communications",
+        "Sales / Business Development"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-17",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "Growth at HRtechX Are you looking to work in an exceptional entrepreneurial team with ambitious, motivated and extremely driven people? And do you want real ownership from your first week? If so, now is the time to apply for the Growth role at Private Equity I…",
+      "applicationUrl": "https://www.arbeitnow.co.uk/jobs/companies/hrtechx/go-to-market-specialist-london-472",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "7757bcf625209cff",
+      "title": "Go-To-Market Operations Specialist",
+      "company": "Hrtechx",
+      "employmentType": "Internship",
+      "location": {
+        "city": "London",
+        "region": null,
+        "country": null,
+        "workMode": "On-site"
+      },
+      "sectors": [
+        "Marketing & Communications",
+        "Operations",
+        "Sales / Business Development"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-17",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "Growth at HRtechX Are you looking to work in an exceptional entrepreneurial team with ambitious, motivated and extremely driven people? And do you want real ownership from your first week? If so, now is the time to apply for the Growth role at Private Equity I…",
+      "applicationUrl": "https://www.arbeitnow.co.uk/jobs/companies/hrtechx/go-to-market-operations-specialist-london-489968",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "ac995a663c6cc07e",
+      "title": "Go-To-Market Operations Associate",
+      "company": "Hrtechx",
+      "employmentType": "Internship",
+      "location": {
+        "city": "London",
+        "region": null,
+        "country": null,
+        "workMode": "On-site"
+      },
+      "sectors": [
+        "Marketing & Communications",
+        "Operations",
+        "Sales / Business Development"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-17",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "Growth at HRtechX Are you looking to work in an exceptional entrepreneurial team with ambitious, motivated and extremely driven people? And do you want real ownership from your first week? If so, now is the time to apply for the Growth role at Private Equity I…",
+      "applicationUrl": "https://www.arbeitnow.co.uk/jobs/companies/hrtechx/go-to-market-operations-associate-london-162263",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "7dada72e34a9f24e",
+      "title": "Go-To-Market Engineer",
+      "company": "Hrtechx",
+      "employmentType": "Internship",
+      "location": {
+        "city": "London",
+        "region": null,
+        "country": null,
+        "workMode": "On-site"
+      },
+      "sectors": [
+        "Marketing & Communications",
+        "Sales / Business Development",
+        "Technology / IT"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-17",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "Growth at HRtechX Are you looking to work in an exceptional entrepreneurial team with ambitious, motivated and extremely driven people? And do you want real ownership from your first week? If so, now is the time to apply for the Growth role at Private Equity I…",
+      "applicationUrl": "https://www.arbeitnow.co.uk/jobs/companies/hrtechx/go-to-market-engineer-london-365400",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "88d9b336ae46d473",
+      "title": "Go-To-Market Consultant",
+      "company": "Hrtechx",
+      "employmentType": "Internship",
+      "location": {
+        "city": "London",
+        "region": null,
+        "country": null,
+        "workMode": "On-site"
+      },
+      "sectors": [
+        "Consulting",
+        "Marketing & Communications",
+        "Sales / Business Development"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-17",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "Growth at HRtechX Are you looking to work in an exceptional entrepreneurial team with ambitious, motivated and extremely driven people? And do you want real ownership from your first week? If so, now is the time to apply for the Growth role at Private Equity I…",
+      "applicationUrl": "https://www.arbeitnow.co.uk/jobs/companies/hrtechx/go-to-market-consultant-london-380523",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "646d521a90a322ea",
+      "title": "Go-To-Market Associate",
+      "company": "Hrtechx",
+      "employmentType": "Internship",
+      "location": {
+        "city": "London",
+        "region": null,
+        "country": null,
+        "workMode": "On-site"
+      },
+      "sectors": [
+        "Marketing & Communications",
+        "Sales / Business Development"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-17",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "Growth at HRtechX Are you looking to work in an exceptional entrepreneurial team with ambitious, motivated and extremely driven people? And do you want real ownership from your first week? If so, now is the time to apply for the Growth role at Private Equity I…",
+      "applicationUrl": "https://www.arbeitnow.co.uk/jobs/companies/hrtechx/go-to-market-associate-london-360613",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "705efb4ec5d644b4",
+      "title": "Go-To-Market Analyst",
+      "company": "Hrtechx",
+      "employmentType": "Internship",
+      "location": {
+        "city": "London",
+        "region": null,
+        "country": null,
+        "workMode": "On-site"
+      },
+      "sectors": [
+        "Marketing & Communications",
+        "Sales / Business Development"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-17",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "Growth at HRtechX Are you looking to work in an exceptional entrepreneurial team with ambitious, motivated and extremely driven people? And do you want real ownership from your first week? If so, now is the time to apply for the Growth role at Private Equity I…",
+      "applicationUrl": "https://www.arbeitnow.co.uk/jobs/companies/hrtechx/go-to-market-analyst-london-480229",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "4ddcc06d7e8f2795",
+      "title": "Go-To-Market",
+      "company": "Hrtechx",
+      "employmentType": "Internship",
+      "location": {
+        "city": "London",
+        "region": null,
+        "country": null,
+        "workMode": "On-site"
+      },
+      "sectors": [
+        "Marketing & Communications",
+        "Sales / Business Development"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-17",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "Growth at HRtechX Are you looking to work in an exceptional entrepreneurial team with ambitious, motivated and extremely driven people? And do you want real ownership from your first week? If so, now is the time to apply for the Growth role at Private Equity I…",
+      "applicationUrl": "https://www.arbeitnow.co.uk/jobs/companies/hrtechx/go-to-market-london-274096",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "317850f1bcf20f8c",
+      "title": "AI Engineering, Growth",
+      "company": "Hrtechx",
+      "employmentType": "Internship",
+      "location": {
+        "city": "London",
+        "region": null,
+        "country": null,
+        "workMode": "On-site"
+      },
+      "sectors": [
+        "Sales / Business Development",
+        "Technology / IT"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-17",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "Growth at HRtechX Are you looking master the latest AI tools, build agents, and put them to work on real business problems? Are you the person who gets things done and gets their hands dirty? If so, now is the time to apply for the AI Implementation role at Pr…",
+      "applicationUrl": "https://www.arbeitnow.co.uk/jobs/companies/hrtechx/ai-engineering-growth-london-326214",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "63d3457c4e8a6627",
+      "title": "AI Engineer, Growth",
+      "company": "Hrtechx",
+      "employmentType": "Internship",
+      "location": {
+        "city": "London",
+        "region": null,
+        "country": null,
+        "workMode": "On-site"
+      },
+      "sectors": [
+        "Sales / Business Development",
+        "Technology / IT"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-17",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "Growth at HRtechX Are you looking master the latest AI tools, build agents, and put them to work on real business problems? Are you the person who gets things done and gets their hands dirty? If so, now is the time to apply for the AI Implementation role at Pr…",
+      "applicationUrl": "https://www.arbeitnow.co.uk/jobs/companies/hrtechx/ai-engineer-growth-london-467325",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "22a5e0e61797be46",
+      "title": "AI Engineer",
+      "company": "Hrtechx",
+      "employmentType": "Internship",
+      "location": {
+        "city": "London",
+        "region": null,
+        "country": null,
+        "workMode": "On-site"
+      },
+      "sectors": [
+        "Sales / Business Development",
+        "Technology / IT"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-17",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "Growth at HRtechX Are you looking master the latest AI tools, build agents, and put them to work on real business problems? Are you the person who gets things done and gets their hands dirty? If so, now is the time to apply for the AI Implementation role at Pr…",
+      "applicationUrl": "https://www.arbeitnow.co.uk/jobs/companies/hrtechx/ai-engineer-london-181638",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "6fac175e04ed8a8f",
+      "title": "AI Automation Engineer",
+      "company": "Hrtechx",
+      "employmentType": "Internship",
+      "location": {
+        "city": "London",
+        "region": null,
+        "country": null,
+        "workMode": "On-site"
+      },
+      "sectors": [
+        "Sales / Business Development",
+        "Technology / IT"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-17",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "Growth at HRtechX Are you looking master the latest AI tools, build agents, and put them to work on real business problems? Are you the person who gets things done and gets their hands dirty? If so, now is the time to apply for the AI Implementation role at Pr…",
+      "applicationUrl": "https://www.arbeitnow.co.uk/jobs/companies/hrtechx/ai-automation-engineer-london-169640",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "4a5c7caade79b0ea",
+      "title": "Agentic Marketing Engineer",
+      "company": "Hrtechx",
+      "employmentType": "Internship",
+      "location": {
+        "city": "London",
+        "region": null,
+        "country": null,
+        "workMode": "On-site"
+      },
+      "sectors": [
+        "Marketing & Communications",
+        "Sales / Business Development",
+        "Technology / IT"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-17",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "Growth at HRtechX Are you looking master the latest AI tools, build agents, and put them to work on real business problems? Are you the person who gets things done and gets their hands dirty? If so, now is the time to apply for the AI Implementation role at Pr…",
+      "applicationUrl": "https://www.arbeitnow.co.uk/jobs/companies/hrtechx/agentic-marketing-engineer-london-210246",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "38c20661a8493ae8",
+      "title": "Agentic Marketing Associate",
+      "company": "Hrtechx",
+      "employmentType": "Internship",
+      "location": {
+        "city": "London",
+        "region": null,
+        "country": null,
+        "workMode": "On-site"
+      },
+      "sectors": [
+        "Marketing & Communications",
+        "Sales / Business Development"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-17",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "Growth at HRtechX Are you looking master the latest AI tools, build agents, and put them to work on real business problems? Are you the person who gets things done and gets their hands dirty? If so, now is the time to apply for the AI Implementation role at Pr…",
+      "applicationUrl": "https://www.arbeitnow.co.uk/jobs/companies/hrtechx/agentic-marketing-associate-london-119068",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "d6598a19499a7e11",
+      "title": "Manager, Cyber - Applied AI Architect EMEA",
+      "company": "Openai",
+      "employmentType": "Internship",
+      "location": {
+        "city": "London",
+        "region": null,
+        "country": "UK",
+        "workMode": "On-site"
+      },
+      "sectors": [
+        "Operations",
+        "Policy / Government",
+        "Sales / Business Development",
+        "Technology / IT"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-17",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "The Cyber Applied AI Architect Manager leads a team of customer-facing architects who partner with customers throughout the full lifecycle—from technical discovery and architecture design through implementation, deployment, and adoption. As a hands-on people l…",
+      "applicationUrl": "https://www.arbeitnow.co.uk/jobs/companies/openai/manager-cyber-applied-ai-architect-emea-london-425004",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "f4bc529280bba1ea",
+      "title": "MLE, Data Enrichment",
+      "company": "Wayve",
+      "employmentType": "Internship",
+      "location": {
+        "city": "London",
+        "region": null,
+        "country": "United Kingdom",
+        "workMode": "Hybrid"
+      },
+      "sectors": [
+        "Marketing & Communications",
+        "Sales / Business Development",
+        "Technology / IT"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-17",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "Before the detail, here's the challenge you'd help us solve. We build the embodied intelligence that moves real vehicles safely, and the ecosystem a billion machines will run on in the future. Very few people in AI can say this. Every role here, whatever the t…",
+      "applicationUrl": "https://www.arbeitnow.co.uk/jobs/companies/wayve/mle-data-enrichment-london-383359",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "ea81c44b0ed5d420",
+      "title": "Industry Solutions Specialist, Construction - EMEA",
+      "company": "Mitti",
+      "employmentType": "Full-Time",
+      "location": {
+        "city": "Manchester",
+        "region": null,
+        "country": null,
+        "workMode": "Hybrid"
+      },
+      "sectors": [
+        "Finance",
+        "Operations",
+        "Policy / Government",
+        "Sales / Business Development",
+        "Technology / IT"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-17",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "Why join us? Mitti by SafetyCulture is a global tech company, just not the kind you're picturing. Our almost 1,000-person team builds tools that make work better for the three billion frontline workers who keep the world moving. We've got big tech scale, witho…",
+      "applicationUrl": "https://www.arbeitnow.co.uk/jobs/companies/mitti/industry-solutions-specialist-construction-emea-manchester-481739",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "ff66d5a9d27b33fb",
+      "title": "Implementation Manager",
+      "company": "Kota",
+      "employmentType": "Internship",
+      "location": {
+        "city": "London",
+        "region": null,
+        "country": null,
+        "workMode": "Hybrid"
+      },
+      "sectors": [
+        "Data & Analytics",
+        "Operations",
+        "Sales / Business Development",
+        "Technology / IT"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-17",
+      "reportsTo": {
+        "name": null,
+        "title": "you Calm and process-driven, with the judgement to know when the process is in the way Comfortable i"
+      },
+      "summary": "We're proud to be ranked as the 12th fastest growing startup on the Sifted 250 list! 🚀 👉 Read about it here Location : Dublin or London, hybrid, minimum 2 days per week in office About Kota Kota is the only broker that runs employee benefits for you. Combining…",
+      "applicationUrl": "https://www.arbeitnow.co.uk/jobs/companies/kota/implementation-manager-london-417554",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "c768d51b45af1cc4",
+      "title": "Senior Business Development Manager | Geospatial Solutions",
+      "company": "VertiGIS Group",
+      "employmentType": "Internship",
+      "location": {
+        "city": "Cambridge",
+        "region": null,
+        "country": "Vereinigtes Königreich",
+        "workMode": "Hybrid"
+      },
+      "sectors": [
+        "Marketing & Communications",
+        "Policy / Government",
+        "Sales / Business Development",
+        "Sports",
+        "Technology / IT"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-17",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "We're looking for an ambitious, commercially driven Senior Business Development Manager who knows how to identify opportunities, build trusted relationships and turn conversations into business. We value people who take ownership, show initiative, have great c…",
+      "applicationUrl": "https://www.arbeitnow.co.uk/jobs/companies/vertigis-group/senior-business-development-manager-geospatial-solutions-cambridge-49039",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "468bb1c699e17223",
+      "title": "Senior Business Development Manager | Energy & Utilities",
+      "company": "VertiGIS Group",
+      "employmentType": "Internship",
+      "location": {
+        "city": "Cambridge",
+        "region": null,
+        "country": "Vereinigtes Königreich",
+        "workMode": "Hybrid"
+      },
+      "sectors": [
+        "Operations",
+        "Policy / Government",
+        "Sales / Business Development",
+        "Sports",
+        "Technology / IT"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-17",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "We're looking for a Senior Business Development Manager with real knowledge of the energy and utilities market and the relationships to match, to grow our presence across electricity, gas and renewables. You'll be commercially driven, take ownership and know h…",
+      "applicationUrl": "https://www.arbeitnow.co.uk/jobs/companies/vertigis-group/senior-business-development-manager-energy-utilities-cambridge-403443",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "362d0da61cddb73e",
+      "title": "Sr. Account Executive, International Corporate Accounts",
+      "company": "Smarsh",
+      "employmentType": "Internship",
+      "location": {
+        "city": "UK - London",
+        "region": null,
+        "country": null,
+        "workMode": "Remote"
+      },
+      "sectors": [
+        "Data & Analytics",
+        "Finance",
+        "Marketing & Communications",
+        "Sales / Business Development",
+        "Technology / IT"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-17",
+      "reportsTo": {
+        "name": null,
+        "title": "Regional Sales Manager, we are looking for a highly-motivated individual with the drive and passion"
+      },
+      "summary": "Who are we? Smarsh empowers its customers to manage risk and unleash intelligence in their digital communications. Our growing community of over 6500 organizations in regulated industries counts on Smarsh every day to help them spot compliance, legal or reputa…",
+      "applicationUrl": "https://www.arbeitnow.co.uk/jobs/companies/smarsh/sr-account-executive-international-corporate-accounts-uk-london-257842",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "72fc9f8114788a4b",
+      "title": "Forward Deployed Engineer",
+      "company": "Harness: Open Positions & Job Opportunities",
+      "employmentType": "Internship",
+      "location": {
+        "city": "Paris",
+        "region": null,
+        "country": "Paris",
+        "workMode": "Remote"
+      },
+      "sectors": [
+        "Consulting",
+        "Finance",
+        "Healthcare",
+        "Humanitarian / NGO",
+        "Marketing & Communications",
+        "Policy / Government",
+        "Technology / IT"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-17",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "Harness is the AI Software Delivery Platform company, led by technologist and entrepreneur Jyoti Bansal (founder of AppDynamics, acquired by Cisco for $3.7B). Harness has raised approximately $570M in funding and is valued at $5.5B, backed by leading investors…",
+      "applicationUrl": "https://www.arbeitnow.fr/jobs/companies/harness-open-positions-job-opportunities/forward-deployed-engineer-paris-paris-391380",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "2cb3b2f3f0b9cb71",
+      "title": "Clinical Trial Manager - (CDD 12 mois)",
+      "company": "Resilience Care",
+      "employmentType": "Full-Time",
+      "location": {
+        "city": "Paris",
+        "region": null,
+        "country": null,
+        "workMode": "Remote"
+      },
+      "sectors": [
+        "Biology & Life Sciences",
+        "Finance",
+        "Healthcare",
+        "Operations",
+        "Policy / Government",
+        "Supply Chain",
+        "Technology / IT"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-17",
+      "reportsTo": {
+        "name": null,
+        "title": "a Clinical Operations Lead (COPL), you will combine hands-on site oversight with regulatory and cont"
+      },
+      "summary": "🏨 The Company Resilience Care, a leading player in remote medical monitoring and a partner in clinical research, is a French company founded in 2021 with a single mission: to provide better care. Our company offers remote monitoring solutions in oncology, gast…",
+      "applicationUrl": "https://www.arbeitnow.fr/jobs/companies/resilience-care/clinical-trial-manager-cdd-12-mois-paris-371193",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "686bf605a10d75b9",
+      "title": "Solution Engineer - SaaS",
+      "company": "Dastra",
+      "employmentType": "Internship",
+      "location": {
+        "city": "Paris",
+        "region": null,
+        "country": "France",
+        "workMode": "Hybrid"
+      },
+      "sectors": [
+        "Consulting",
+        "Sales / Business Development",
+        "Technology / IT"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-17",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "À propos de Dastra Dastra est une plateforme SaaS dédiée à la protection des données, à la conformité et à la gouvernance de l'IA. Nous accompagnons des organisations de toutes tailles dans la structuration et le pilotage de leurs enjeux de conformité, avec un…",
+      "applicationUrl": "https://www.arbeitnow.fr/jobs/companies/dastra/solution-engineer-saas-paris-274348",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "d912e1a429412e8e",
+      "title": "[ VO2 FORCE ] - QA Engineer (Salesforce)",
+      "company": "VO2 Group",
+      "employmentType": "Internship",
+      "location": {
+        "city": "Paris",
+        "region": null,
+        "country": "France",
+        "workMode": "On-site"
+      },
+      "sectors": [
+        "Consulting",
+        "Sales / Business Development",
+        "Technology / IT"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-17",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "🌟 VO2 GROUP : Leader français indépendant en conseil Tech et Digital Entre conseil stratégique et réalisation technologique, nous cultivons un esprit \"boutique\" : de l'excellence, de l'humain et une forte culture de l'innovation. Nous sommes présents à Paris, …",
+      "applicationUrl": "https://www.arbeitnow.fr/jobs/companies/vo2-group/vo2-force-qa-engineer-salesforce-paris-france-382924",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "83cd7f694d7f7c78",
+      "title": "Responsable du Développement Commercial (Sécurité Incendie Commerciale)",
+      "company": "Ajax Systems",
+      "employmentType": "Internship",
+      "location": {
+        "city": "Paris",
+        "region": null,
+        "country": null,
+        "workMode": "On-site"
+      },
+      "sectors": [
+        "Technology / IT"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-17",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "Ajax Systems est une entreprise technologique internationale et le plus grand fabricant de systèmes de sécurité en Europe, comptant plus de 4,5 millions d'utilisateurs finaux et 330 000 utilisateurs PRO dans plus de 180 pays à travers le monde. L'entreprise pr…",
+      "applicationUrl": "https://www.arbeitnow.fr/jobs/companies/ajax-systems/responsable-du-developpement-commercial-securite-incendie-commerciale-paris-115842",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "6305fe89886d6e25",
+      "title": "Site Reliability Engineer (Network)",
+      "company": "Loftorbital",
+      "employmentType": "Internship",
+      "location": {
+        "city": "Toulouse",
+        "region": null,
+        "country": "Occitanie",
+        "workMode": "Hybrid"
+      },
+      "sectors": [
+        "Operations",
+        "Policy / Government",
+        "Supply Chain",
+        "Technology / IT"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-17",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "Wanna join the adventure? As a Site Reliability Engineer with strong networking skills in our Cloud Infrastructure (SRE) team, you help the team own the networks that keep Loft running: cloud networking, VPN and site-to-site connectivity, segmentation, and rou…",
+      "applicationUrl": "https://www.arbeitnow.fr/jobs/companies/loftorbital/site-reliability-engineer-network-toulouse-occitanie-437235",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "b63fefbc8c4ebb36",
+      "title": "Cloud Infrastructure Engineer",
+      "company": "Loftorbital",
+      "employmentType": "Internship",
+      "location": {
+        "city": "Toulouse",
+        "region": null,
+        "country": "Occitanie",
+        "workMode": "Hybrid"
+      },
+      "sectors": [
+        "Operations",
+        "Policy / Government",
+        "Sales / Business Development",
+        "Supply Chain",
+        "Technology / IT"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-17",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "Wanna join the adventure? Loft Orbital is revolutionizing access to space by building reliable, shareable satellites that drastically reduce the time and complexity traditionally required to get to orbit. We operate satellites, fly customer payloads, and handl…",
+      "applicationUrl": "https://www.arbeitnow.fr/jobs/companies/loftorbital/cloud-infrastructure-engineer-toulouse-occitanie-364708",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "322d0e1930794f20",
+      "title": "Stage - Sales Analyst & Support - Underwear - H/F/X - Janvier 2027",
+      "company": "Veepee",
+      "employmentType": "Full-Time",
+      "location": {
+        "city": "Saint-Denis",
+        "region": null,
+        "country": null,
+        "workMode": "On-site"
+      },
+      "sectors": [
+        "Policy / Government",
+        "Sales / Business Development",
+        "Sports"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-17",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "Pionnier des ventes événementielles en ligne depuis 2001 et acteur incontournable du e-commerce en Europe, Veepee collabore avec plus de 7 000 marques pour proposer des produits à forte décote, disponibles sur une durée limitée. Présent dans de nombreux univer…",
+      "applicationUrl": "https://www.arbeitnow.fr/jobs/companies/veepee/stage-sales-analyst-support-underwear-janvier-2027-saint-denis-427622",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "7ab906295df2e84b",
+      "title": "Account Executive (Spanish and Italian speaker)",
+      "company": "Sonarsource",
+      "employmentType": "Internship",
+      "location": {
+        "city": "Geneva",
+        "region": null,
+        "country": null,
+        "workMode": "On-site"
+      },
+      "sectors": [
+        "Marketing & Communications",
+        "Operations",
+        "Procurement",
+        "Sales / Business Development",
+        "Technology / IT"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-17",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "Who is Sonar? Sonar enables organizations to ship agentic code with confidence. Code creation is abundant, but confidence is scarce. Our core platform, SonarQube, verifies over 750 billion lines of code every day, delivering agentic verification and governance…",
+      "applicationUrl": "https://www.arbeitnow.ch/jobs/companies/sonarsource/account-executive-spanish-and-italian-speaker-geneva-345111",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "6b08b1c81c2be227",
+      "title": "Account Executive - EMEA East",
+      "company": "Sonarsource",
+      "employmentType": "Internship",
+      "location": {
+        "city": "Geneva",
+        "region": null,
+        "country": null,
+        "workMode": "On-site"
+      },
+      "sectors": [
+        "Marketing & Communications",
+        "Operations",
+        "Procurement",
+        "Sales / Business Development",
+        "Technology / IT"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-17",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "Who is Sonar? Sonar enables organizations to ship agentic code with confidence. Code creation is abundant, but confidence is scarce. Our core platform, SonarQube, verifies over 750 billion lines of code every day, delivering agentic verification and governance…",
+      "applicationUrl": "https://www.arbeitnow.ch/jobs/companies/sonarsource/account-executive-emea-east-geneva-112842",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "0c770b17103e5cb8",
+      "title": "Product Owner Cloud",
+      "company": "Caseware",
+      "employmentType": "Internship",
+      "location": {
+        "city": "Apeldoorn",
+        "region": null,
+        "country": "Netherlands",
+        "workMode": "Hybrid"
+      },
+      "sectors": [
+        "Finance",
+        "Marketing & Communications",
+        "Operations",
+        "Technology / IT"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-17",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "Caseware combines over 35 years of industry expertise with AI-powered technology to transform how audit and accounting professionals work. Serving organizations across 130 countries, we bring intelligent automation directly into audit and financial reporting w…",
+      "applicationUrl": "https://www.arbeitnow.nl/jobs/companies/caseware/product-owner-cloud-apeldoorn-netherlands-393368",
+      "source": "Arbeitnow"
+    },
     {
       "id": "9d814c0504661fd4",
       "title": "Working Student (m/w/d) – AI Developer",
@@ -3325,7 +4384,7 @@
         "name": null,
         "title": null
       },
-      "summary": "Wir sind ekipa Als Corporate Venturing Partner helfen wir Unternehmen und Organisationen Innovationen mit passenden Partnern und einer erprobten & etablierten Methodik zu realisieren. Dafür befähigen und begleiten wir entlang des ganzen Innovationsprozesses, v…",
+      "summary": "Wir sind ekipa Als Corporate Venturing Partner unterstützen wir Unternehmen und Organisationen dabei, Innovation strategisch und praktisch voranzubringen. Statt bestehende Formate einfach umzusetzen, verstehen wir zuerst die tatsächliche Herausforderung unsere…",
       "applicationUrl": "https://www.arbeitnow.com/jobs/companies/ekipa-gmbh/consultant-innovation-strategieberatung-frankfurt-am-main-268396",
       "source": "Arbeitnow"
     },
@@ -6738,6 +7797,1236 @@
       "summary": "At Joko, our mission is to help consumers save time and money when shopping online or in-store. Founded in Paris, Joko is a tech company and certified B Corp with over 130 talents across Paris, Barcelona, and New York (and beyond). More than 7 million users al…",
       "applicationUrl": "https://www.arbeitnow.fr/jobs/companies/joko/security-compliance-operations-lead-paris-438690",
       "source": "Arbeitnow"
+    },
+    {
+      "id": "1a145d05bfd128fa",
+      "title": "Working Student CEO Office (m/f/d)",
+      "company": "Codesphere",
+      "employmentType": "Internship",
+      "location": {
+        "city": "Karlsruhe",
+        "region": null,
+        "country": null,
+        "workMode": "Hybrid"
+      },
+      "sectors": [
+        "Humanitarian / NGO",
+        "Operations",
+        "Policy / Government",
+        "Sports",
+        "Technology / IT"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-16",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "About Codesphere Codesphere is a Virtual Cloud Provider from Germany building the future of sovereign cloud infrastructure. Our platform gives enterprises and governments full sovereignty without giving up modern cloud capability – a vision recently validated …",
+      "applicationUrl": "https://www.arbeitnow.com/jobs/companies/codesphere/working-student-ceo-office-karlsruhe-444435",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "2a1552c51d55a5eb",
+      "title": "Techniker (m/w/d) Qualitätssicherung",
+      "company": "Black Semiconductor GmbH",
+      "employmentType": "Full-Time",
+      "location": {
+        "city": "Aachen",
+        "region": null,
+        "country": "Germany",
+        "workMode": "On-site"
+      },
+      "sectors": [
+        "Policy / Government",
+        "Technology / IT"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-16",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "Über uns Wir sehen die Halbleiterindustrie als Raum voller Möglichkeiten. Wir sehen Chancen. Und wir sehen das enorme Potenzial unserer Graphenlösungen, die Branche grundlegend zu verändern. Wir laden dich ein, diesen Wandel mitzugestalten und mit unserem kons…",
+      "applicationUrl": "https://www.arbeitnow.com/jobs/companies/black-semiconductor-gmbh/techniker-qualitatssicherung-aachen-86821",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "f8f54164661c4248",
+      "title": "Data Product Owner (w/m/d) - hybrid in Berlin",
+      "company": "Arsipa GmbH",
+      "employmentType": "Internship",
+      "location": {
+        "city": "Berlin",
+        "region": null,
+        "country": "Deutschland",
+        "workMode": "Hybrid"
+      },
+      "sectors": [
+        "Data & Analytics",
+        "Finance",
+        "Supply Chain",
+        "Technology / IT"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-16",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "Du möchtest datenbasierte Entscheidungen vorantreiben, innovative Datenprodukte gestalten und die Weiterentwicklung unserer gruppenweiten Datenplattform aktiv mitgestalten? Dann suchen wir genau Dich zum nächstmöglichen Zeitpunkt als: Data Product Owner (w/m/d…",
+      "applicationUrl": "https://www.arbeitnow.com/jobs/companies/arsipa-gmbh/data-product-owner-hybrid-in-berlin-460632",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "6c307f2ae97b725b",
+      "title": "Senior Mechanical Engineer",
+      "company": "CesiumAstro",
+      "employmentType": "Full-Time",
+      "location": {
+        "city": "Munich",
+        "region": null,
+        "country": "Germany",
+        "workMode": "On-site"
+      },
+      "sectors": [
+        "Marketing & Communications",
+        "Sustainability / ESG",
+        "Technology / IT"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-16",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "At CesiumAstro , we are developers and pioneers of out-of-the-box communication systems for satellites, UAVs, launch vehicles, and other space and airborne platforms. We take pride in our dynamic and cross-functional work environment, which allows us to learn,…",
+      "applicationUrl": "https://www.arbeitnow.com/jobs/companies/cesiumastro/senior-mechanical-engineer-munich-germany-130505",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "168c855aeb078e1a",
+      "title": "Management Consultant - Senior Consultant - Germany",
+      "company": "Efficioconsulting",
+      "employmentType": "Internship",
+      "location": {
+        "city": "Dusseldorf",
+        "region": null,
+        "country": null,
+        "workMode": "On-site"
+      },
+      "sectors": [
+        "Consulting",
+        "Operations",
+        "Procurement",
+        "Sales / Business Development",
+        "Supply Chain"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-16",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "At Efficio, we're not just a consulting firm; we're a team of dedicated experts committed to transforming procurement and supply chain functions. Our mission is to drive sustainable, measurable value for our clients through innovative solutions and deep indust…",
+      "applicationUrl": "https://www.arbeitnow.com/jobs/companies/efficioconsulting/management-consultant-senior-consultant-germany-dusseldorf-429809",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "2e89f43a413c73fd",
+      "title": "(Senior) Commercial Customer Success Manager (d/f/m)",
+      "company": "Vivenu",
+      "employmentType": "Internship",
+      "location": {
+        "city": "Düsseldorf",
+        "region": null,
+        "country": null,
+        "workMode": "On-site"
+      },
+      "sectors": [
+        "Marketing & Communications",
+        "Operations",
+        "Sales / Business Development",
+        "Sports",
+        "Technology / IT"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-16",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "Gestalte die Zukunft von Live-Entertainment-Tech Willkommen bei vivenu – dem globalen Vorreiter für Event-Ticketing-Technologie und einem der weltweit schnellst wachsenden Tech-Unternehmen im Live-Entertainment. Wir revolutionieren Ticketing für internationale…",
+      "applicationUrl": "https://www.arbeitnow.com/jobs/companies/vivenu/senior-commercial-customer-success-manager-dusseldorf-393183",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "856457d1ae89d08e",
+      "title": "Senior Product Owner, Workforce Management, Absence & Payroll",
+      "company": "Deliveroo",
+      "employmentType": "Full-Time",
+      "location": {
+        "city": "London",
+        "region": null,
+        "country": "United Kingdom",
+        "workMode": "Hybrid"
+      },
+      "sectors": [
+        "Finance",
+        "Marketing & Communications",
+        "Operations",
+        "Policy / Government",
+        "Sales / Business Development",
+        "Technology / IT"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-16",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "Our Global Structure Deliveroo is now part of DoorDash, bringing together teams with even greater reach, scale, and ambition. Depending on your role, you may collaborate with teammates, systems, and leaders across DoorDash and Wolt. Together, we're unlocking n…",
+      "applicationUrl": "https://www.arbeitnow.co.uk/jobs/companies/deliveroo/senior-product-owner-workforce-management-absence-payroll-london-363475",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "d43df6d05b2ae4a4",
+      "title": "Senior Product Owner, Core Workday HCM",
+      "company": "Deliveroo",
+      "employmentType": "Full-Time",
+      "location": {
+        "city": "London",
+        "region": null,
+        "country": "United Kingdom",
+        "workMode": "Hybrid"
+      },
+      "sectors": [
+        "Finance",
+        "Marketing & Communications",
+        "Operations",
+        "Policy / Government",
+        "Sales / Business Development",
+        "Technology / IT"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-16",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "Our Global Structure Deliveroo is now part of DoorDash, bringing together teams with even greater reach, scale, and ambition. Depending on your role, you may collaborate with teammates, systems, and leaders across DoorDash and Wolt. Together, we're unlocking n…",
+      "applicationUrl": "https://www.arbeitnow.co.uk/jobs/companies/deliveroo/senior-product-owner-core-workday-hcm-london-10929",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "c700d0caa9ab2e52",
+      "title": "Software Engineer - Build Platform",
+      "company": "Optiverus",
+      "employmentType": "Internship",
+      "location": {
+        "city": "London",
+        "region": null,
+        "country": null,
+        "workMode": "Remote"
+      },
+      "sectors": [
+        "Sales / Business Development",
+        "Technology / IT"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-16",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "At Optiver, the velocity of our software development is a critical part of our competitive advantage. Our ability to compete depends on how quickly new ideas can move from insight to production. The Developer Experience team is a strategic engineering function…",
+      "applicationUrl": "https://www.arbeitnow.co.uk/jobs/companies/optiverus/software-engineer-build-platform-london-140493",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "46631fce881310d5",
+      "title": "Atlassian Senior Consultant - Cloud Practice",
+      "company": "Valiantys",
+      "employmentType": "Internship",
+      "location": {
+        "city": "Clermont-Ferrand",
+        "region": null,
+        "country": "France",
+        "workMode": "Hybrid"
+      },
+      "sectors": [
+        "Consulting",
+        "Policy / Government",
+        "Sales / Business Development",
+        "Technology / IT"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-16",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "About Valiantys Valiantys helps organizations transform how work gets done across the enterprise, leading with transformation consulting, enterprise service management (ESM), and engineering productivity. By combining deep process expertise with modern collabo…",
+      "applicationUrl": "https://www.arbeitnow.fr/jobs/companies/valiantys/atlassian-senior-consultant-cloud-practice-clermont-ferrand-auvergne-rhone-alpes-france-203579",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "05294722c501444a",
+      "title": "Front-end Developer Junior",
+      "company": "Odaseva",
+      "employmentType": "Internship",
+      "location": {
+        "city": "Paris",
+        "region": null,
+        "country": null,
+        "workMode": "Hybrid"
+      },
+      "sectors": [
+        "Sales / Business Development",
+        "Technology / IT"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-16",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "Odaseva provides enterprise data management and security solutions that help organizations exercise sovereignty over their critical data. Companies representing 10% of global market capitalization trust Odaseva, including Schneider Electric, Volkswagen and Rob…",
+      "applicationUrl": "https://www.arbeitnow.fr/jobs/companies/odaseva/front-end-developer-junior-paris-193006",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "c2443afd4cb30a03",
+      "title": "Senior Associate, Restructuring",
+      "company": "Interpath Advisory",
+      "employmentType": "Internship",
+      "location": {
+        "city": "Paris",
+        "region": null,
+        "country": "France",
+        "workMode": "On-site"
+      },
+      "sectors": [
+        "Consulting",
+        "Finance"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-16",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "Interpath is an international and fast-growing advisory business with deep expertise in a broad range of specialisms spanning deals, advisory and restructuring capabilities. We deliver tangible results for global businesses, their investors, and stakeholders w…",
+      "applicationUrl": "https://www.arbeitnow.fr/jobs/companies/interpath-advisory/senior-associate-restructuring-paris-176013",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "969955b3a6f613ce",
+      "title": "Drone Tester (80–100%, Temporary)",
+      "company": "Wingtra 2",
+      "employmentType": "Internship",
+      "location": {
+        "city": "Zürich",
+        "region": null,
+        "country": null,
+        "workMode": "Remote"
+      },
+      "sectors": [
+        "Humanitarian / NGO",
+        "Sustainability / ESG",
+        "Technology / IT"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-16",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "Join the Wingtra team and become part of this venture-backed robotics scaleup with a global and international team of 125+ dedicated Wingtranauts who want to see their actions have a positive and lasting impact on the world. Founded more than 8 years ago at ET…",
+      "applicationUrl": "https://www.arbeitnow.ch/jobs/companies/wingtra-2/drone-tester-80-100-temporary-zurich-48267",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "4d004382ddb0baac",
+      "title": "Senior Consultant SAP HCM Payroll und/oder Zeitwirtschaft (m/w/d)",
+      "company": "Entago AG",
+      "employmentType": "Internship",
+      "location": {
+        "city": "Zürich",
+        "region": null,
+        "country": null,
+        "workMode": "On-site"
+      },
+      "sectors": [
+        "Consulting",
+        "Sales / Business Development"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-16",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "Entago ist eine eigentümergeführte Prozess- und IT-Beratungs-Boutique, die darauf spezialisiert ist, HR Geschäftsprozesse zu digitalisieren. Unsere erfahrenen Experten sind tagtäglich für unsere namhaften Kunden im Einsatz und begleiten Projekte von der Strate…",
+      "applicationUrl": "https://www.arbeitnow.ch/jobs/companies/entago-ag/senior-consultant-sap-hcm-payroll-und-oder-zeitwirtschaft-zurich-286767",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "8dd55dc1033ceeb9",
+      "title": "Medior Data Engineer Consultant",
+      "company": "Rockfeather",
+      "employmentType": "Internship",
+      "location": {
+        "city": "Rotterdam",
+        "region": null,
+        "country": "Netherlands",
+        "workMode": "Hybrid"
+      },
+      "sectors": [
+        "Consulting",
+        "Sports",
+        "Supply Chain",
+        "Technology / IT"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-16",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "Functieomschrijving Als Data Engineer neem je het voortouw in het ontwerpen en onderhouden van robuuste data-infrastructuren. Je bouwt schaalbare pipelines, zet ruwe data om in waardevolle inzichten en zorgt ervoor dat systemen veilig en efficiënt draaien. API…",
+      "applicationUrl": "https://www.arbeitnow.nl/jobs/companies/rockfeather/medior-data-engineer-consultant-rotterdam-202293",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "026f695c117eaa2e",
+      "title": "Senior Data Engineer Consultant",
+      "company": "Rockfeather",
+      "employmentType": "Internship",
+      "location": {
+        "city": "Rotterdam",
+        "region": null,
+        "country": "Netherlands",
+        "workMode": "Hybrid"
+      },
+      "sectors": [
+        "Consulting",
+        "Sports",
+        "Technology / IT"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-16",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "Data of technologie los is niet de oplossing. Je hebt eigenaarschap nodig, richting, en het vermogen om complexiteit om te zetten in helderheid. Als Senior Consultant Data Engineer bij Rockfeather bouw jij aan moderne dataplatformen die klanten echt verder hel…",
+      "applicationUrl": "https://www.arbeitnow.nl/jobs/companies/rockfeather/senior-data-engineer-consultant-rotterdam-319438",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "b16c36649def51da",
+      "title": "Senior Data & Analytics Consultant",
+      "company": "Rockfeather",
+      "employmentType": "Internship",
+      "location": {
+        "city": "Rotterdam",
+        "region": null,
+        "country": "Netherlands",
+        "workMode": "Hybrid"
+      },
+      "sectors": [
+        "Consulting",
+        "Data & Analytics",
+        "Sports",
+        "Technology / IT"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-16",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "Data levert alleen waarde op als je weet wat je ermee doet. Bij Rockfeather zorg jij daarvoor. Als Senior Data & Analytics Consultant help je niet alleen klanten hun koers bepalen, maar ook je eigen team met bijvoorbeeld welke tooling we inzetten en wat er spe…",
+      "applicationUrl": "https://www.arbeitnow.nl/jobs/companies/rockfeather/senior-data-analytics-consultant-rotterdam-305057",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "6f08d4c08e18a347",
+      "title": "Medior Data & Analytics Consultant",
+      "company": "Rockfeather",
+      "employmentType": "Internship",
+      "location": {
+        "city": "Rotterdam",
+        "region": null,
+        "country": "Netherlands",
+        "workMode": "On-site"
+      },
+      "sectors": [
+        "Consulting",
+        "Data & Analytics",
+        "Sports",
+        "Technology / IT"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-16",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "Medior Data & Analytics Consultant Elk bedrijf heeft data, maar lang niet elk bedrijf haalt er ook echt iets uit. Daar kom jij in beeld. Als Medior Data & Analytics Consultant bij Rockfeather help je klanten om goede keuzes te maken op basis van hun data, met …",
+      "applicationUrl": "https://www.arbeitnow.nl/jobs/companies/rockfeather/medior-data-analytics-consultant-rotterdam-212286",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "28a73d222d8759cc",
+      "title": "Team Lead AI & Automation",
+      "company": "Rockfeather",
+      "employmentType": "Internship",
+      "location": {
+        "city": "Rotterdam",
+        "region": null,
+        "country": "Netherlands",
+        "workMode": "Hybrid"
+      },
+      "sectors": [
+        "Consulting",
+        "Finance",
+        "Marketing & Communications",
+        "Operations",
+        "Sales / Business Development",
+        "Sports",
+        "Technology / IT"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-16",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "Functieomschrijving AI levert pas iets op als mensen het elke dag gebruiken. Onze klanten zitten midden in hun AI-transformatie en zoeken een partner die hun ambitie omzet in resultaat dat blijft. Daar is ons AI & Automation-team voor. We helpen klanten de jui…",
+      "applicationUrl": "https://www.arbeitnow.nl/jobs/companies/rockfeather/team-lead-ai-automation-rotterdam-95186",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "cb9e5003a4726a98",
+      "title": "Medior AI & Automation Consultant",
+      "company": "Rockfeather",
+      "employmentType": "Internship",
+      "location": {
+        "city": "Rotterdam",
+        "region": null,
+        "country": "Netherlands",
+        "workMode": "Hybrid"
+      },
+      "sectors": [
+        "Consulting",
+        "Data & Analytics",
+        "Sports",
+        "Technology / IT"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-16",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "Functieomschrijving AI levert pas iets op als mensen het elke dag gebruiken. Onze klanten zitten midden in hun AI-transformatie en zoeken een partner die hun ambitie omzet in resultaat dat blijft. Daar is ons AI & Automation-team voor. We helpen klanten de jui…",
+      "applicationUrl": "https://www.arbeitnow.nl/jobs/companies/rockfeather/medior-ai-automation-consultant-rotterdam-154951",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "ede618ad4024e9a4",
+      "title": "Senior Facilitair Medewerker | Gehandicaptenzorg | Rhenen | 32 - 36 uur",
+      "company": "Zideris",
+      "employmentType": "Internship",
+      "location": {
+        "city": "Rhenen",
+        "region": null,
+        "country": "Nederland",
+        "workMode": "On-site"
+      },
+      "sectors": [
+        "Operations"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-16",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "Word jij onze collega als technisch expert? Bij Zideris zoeken we een ervaren facilitaire technische medewerker met brede kennis die graag verantwoordelijkheid neemt en het overzicht bewaart. Je zorgt ervoor samen met je directe collega’s dat onze gebouwen en …",
+      "applicationUrl": "https://www.arbeitnow.nl/jobs/companies/zideris/senior-facilitair-medewerker-gehandicaptenzorg-rhenen-32-36-uur-72602",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "90992dd94d6bcbe8",
+      "title": "CRO & AI Optimisation Specialist",
+      "company": "Topgeschenken Nederland B.V.",
+      "employmentType": "Internship",
+      "location": {
+        "city": "Aalsmeer",
+        "region": null,
+        "country": "Nederland",
+        "workMode": "On-site"
+      },
+      "sectors": [
+        "Marketing & Communications"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-16",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "Maak impact op vier sterke e-commerce merken Ben jij iemand die direct denkt: waarom klikken klanten hier niet verder? Of zie je een webshop en vraag je je automatisch af hoe die beter kan converteren? Krijg je energie van data, experimenteren en het ontdekken…",
+      "applicationUrl": "https://www.arbeitnow.nl/jobs/companies/topgeschenken-nederland-bv/cro-ai-optimisation-specialist-aalsmeer-382898",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "05bff3d42e48e5a4",
+      "title": "Senior Onderzoeker",
+      "company": "GGZ Oost Brabant",
+      "employmentType": "Internship",
+      "location": {
+        "city": "Boekel",
+        "region": null,
+        "country": "Nederland",
+        "workMode": "Hybrid"
+      },
+      "sectors": [
+        "Operations"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-16",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "Boekel 32 uur €5.294 - €6.918 per maand Expertisecentrum H en N Hybride Sluit 8 januari Dit maakt werken als Senior Onderzoeker bij GGZ Oost Brabant bijzonder Je verbindt wetenschap en praktijk​‌ Onderzoek met zichtbare impact Samen werken aan topexpertise Je …",
+      "applicationUrl": "https://www.arbeitnow.nl/jobs/companies/ggz-oost-brabant/senior-onderzoeker-boekel-365503",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "8eb8c1fa63008808",
+      "title": "Senior Full Stack Developer",
+      "company": "Friday Recruitment",
+      "employmentType": "Full-Time",
+      "location": {
+        "city": "Zeewolde",
+        "region": null,
+        "country": "Nederland",
+        "workMode": "On-site"
+      },
+      "sectors": [
+        "Technology / IT"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-16",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "Je vindt hier een korte omschrijving van deze vacature. Nog vragen? Of benieuwd of dit een passende rol voor jou is? Neem contact met ons op! Als Senior Full Stack Developer heb jij kennis van AWS en Front End. Dit bedrijf heeft zijn eigen systeem om de produc…",
+      "applicationUrl": "https://www.arbeitnow.nl/jobs/companies/friday-recruitment/senior-full-stack-developer-zeewolde-433302",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "a51bd0d618d667f7",
+      "title": "Senior Adviseur Projectbeheer",
+      "company": "Friday Recruitment",
+      "employmentType": "Internship",
+      "location": {
+        "city": "Nijkerk",
+        "region": null,
+        "country": "Nederland",
+        "workMode": "On-site"
+      },
+      "sectors": [
+        "Operations"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-16",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "Je vindt hier een korte omschrijving van deze vacature. Nog vragen? Of benieuwd of dit een passende rol voor jou is? Neem contact met ons op! Als Senior Adviseur Projectbeheer zorg jij voor een goed lopend proces rondom de subsidieaanvraag van de opdrachtgever…",
+      "applicationUrl": "https://www.arbeitnow.nl/jobs/companies/friday-recruitment/senior-adviseur-projectbeheer-nijkerk-195523",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "aeaabb36e5e5c1c9",
+      "title": "Senior Software Engineer, AI Observability",
+      "company": "Elastic",
+      "employmentType": "Full-Time",
+      "location": {
+        "city": null,
+        "region": null,
+        "country": null,
+        "workMode": "On-site"
+      },
+      "sectors": [
+        "Technology / IT"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-16",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "Elastic, the Search AI Company, enables everyone to find the answers they need in real time, using all their data, at scale — unleashing the potential of businesses and people. The Elastic Search AI Platform, used by more than 50% of the Fortune 500, brings to…",
+      "applicationUrl": "https://www.arbeitnow.co.uk/jobs/companies/elastic/senior-software-engineer-ai-observability-312813",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "86d4b7a8fd5e1534",
+      "title": "Enterprise Account Executive",
+      "company": "Oscilar",
+      "employmentType": "Internship",
+      "location": {
+        "city": "Remote - UK",
+        "region": null,
+        "country": null,
+        "workMode": "Remote"
+      },
+      "sectors": [
+        "Finance",
+        "Policy / Government",
+        "Sales / Business Development"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-16",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "At Oscilar, we're building the most advanced AI Risk Decisioning™ Platform. Banks, fintechs, and digitally native organizations rely on us to manage their fraud, credit, and compliance risk with the power of AI. If you're passionate about solving complex probl…",
+      "applicationUrl": "https://www.arbeitnow.co.uk/jobs/companies/oscilar/remote-enterprise-account-executive-367718",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "f319743a3b58772d",
+      "title": "Customer Support (Part-time)",
+      "company": "Axle Careers",
+      "employmentType": "Internship",
+      "location": {
+        "city": "London",
+        "region": null,
+        "country": null,
+        "workMode": "Hybrid"
+      },
+      "sectors": [
+        "Technology / IT"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-16",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "At Axle Energy, we’re building the infrastructure that will underpin the decarbonised energy system. Our software moves energy usage to times when electricity is cheap and green, by controlling vehicle charging, heating systems, and home batteries. We control …",
+      "applicationUrl": "https://www.arbeitnow.co.uk/jobs/companies/axle-careers/customer-support-part-time-london-488882",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "ff9dd11ab7d3e411",
+      "title": "B2B Sponsorship Sales Executive",
+      "company": "Pmmalliance",
+      "employmentType": "Internship",
+      "location": {
+        "city": "Hybrid",
+        "region": null,
+        "country": "or Fully Remote within the UK",
+        "workMode": "Hybrid"
+      },
+      "sectors": [
+        "Marketing & Communications",
+        "Sales / Business Development"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-16",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "About The Alliance When it comes to building world-class professional communities, The Alliance is leading the way. From Product Marketing and Sales Enablement to Product-Led Growth, AI, Customer Success, and CMOs, we're home to some of the most engaged and in…",
+      "applicationUrl": "https://www.arbeitnow.co.uk/jobs/companies/pmmalliance/remote-b2b-sponsorship-sales-executive-162114",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "a3d659462add5c2d",
+      "title": "Security Engineer - Blue Team",
+      "company": "Olo",
+      "employmentType": "Internship",
+      "location": {
+        "city": "United Kingdom",
+        "region": null,
+        "country": "Remote",
+        "workMode": "Remote"
+      },
+      "sectors": [
+        "Finance",
+        "Marketing & Communications",
+        "Operations",
+        "Technology / IT"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-16",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "Olo is a leading SaaS platform accelerating digital transformation in the restaurant industry, by helping customers deliver more personalized and profitable guest experiences. As a result, our digital ordering, payment, and guest engagement solutions enable br…",
+      "applicationUrl": "https://www.arbeitnow.co.uk/jobs/companies/olo/remote-security-engineer-blue-team-164219",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "3e05efa7436484b1",
+      "title": "Senior Business Analyst (contractor), London",
+      "company": "ION Group",
+      "employmentType": "Internship",
+      "location": {
+        "city": "London",
+        "region": null,
+        "country": null,
+        "workMode": "Hybrid"
+      },
+      "sectors": [
+        "Consulting",
+        "Finance",
+        "Technology / IT"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-16",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "What are we trying to do? Lab49 was founded in 2002 with a deep pool of business and technology talent and a global reach. We specialize in helping clients realize rapid transformational change at an industrial scale and operate historically towards the upper …",
+      "applicationUrl": "https://www.arbeitnow.co.uk/jobs/companies/ion-group/senior-business-analyst-contractor-london-115743",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "d0e80528da167d7b",
+      "title": "Senior IT Engineer",
+      "company": "Friday Recruitment",
+      "employmentType": "Internship",
+      "location": {
+        "city": "Harderwijk",
+        "region": null,
+        "country": "Nederland",
+        "workMode": "On-site"
+      },
+      "sectors": [
+        "Operations",
+        "Technology / IT"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-16",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "Je vindt hier een korte omschrijving van deze vacature. Nog vragen? Of benieuwd of dit een passende rol voor jou is? Neem contact met ons op! Als Senior IT Engineer ben jij degene die de complexe IT-vraagstukken op zijn/haar bord krijgt. Je zet legacy oplossin…",
+      "applicationUrl": "https://www.arbeitnow.nl/jobs/companies/friday-recruitment/senior-it-engineer-harderwijk-366744",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "a7b9a7245acef8aa",
+      "title": "Senior Developer",
+      "company": "Friday Recruitment",
+      "employmentType": "Full-Time",
+      "location": {
+        "city": "Harderwijk",
+        "region": null,
+        "country": "Nederland",
+        "workMode": "On-site"
+      },
+      "sectors": [
+        "Technology / IT"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-16",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "Je vindt hier een korte omschrijving van deze vacature. Nog vragen? Of benieuwd of dit een passende rol voor jou is? Neem contact met ons op! Als Senior Developer bij deze organisatie werk je aan verschillende projecten voor verschillende klanten. Van een simp…",
+      "applicationUrl": "https://www.arbeitnow.nl/jobs/companies/friday-recruitment/senior-developer-harderwijk-17381",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "7d035cec448dd9f6",
+      "title": "Senior Werkvoorbereider Gebouwautomatisering",
+      "company": "Friday Recruitment",
+      "employmentType": "Full-Time",
+      "location": {
+        "city": "Nunspeet",
+        "region": null,
+        "country": "Nederland",
+        "workMode": "On-site"
+      },
+      "sectors": [
+        "Sports"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-16",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "Je vindt hier een korte omschrijving van deze vacature. Nog vragen? Of benieuwd of dit een passende rol voor jou is? Neem contact met ons op! Als Senior Werkvoorbereider Gebouwautomatisering maak je werkpakketten vanuit het ontwerp. Je bestelt materialen, maak…",
+      "applicationUrl": "https://www.arbeitnow.nl/jobs/companies/friday-recruitment/senior-werkvoorbereider-gebouwautomatisering-nunspeet-281045",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "661cd04dcb8f40e3",
+      "title": "Senior Projectmanager of Programmamanager",
+      "company": "Friday Recruitment",
+      "employmentType": "Full-Time",
+      "location": {
+        "city": "Zwolle",
+        "region": null,
+        "country": "Nederland",
+        "workMode": "On-site"
+      },
+      "sectors": [
+        "Operations"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-16",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "Je vindt hier een korte omschrijving van deze vacature. Nog vragen? Of benieuwd of dit een passende rol voor jou is? Neem contact met ons op! Als Senior Projectmanager of Programmamanager stuur je projecten en programma's met organisatiebrede impact. Je realis…",
+      "applicationUrl": "https://www.arbeitnow.nl/jobs/companies/friday-recruitment/senior-projectmanager-of-programmamanager-zwolle-127549",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "51ba6080c1177cf8",
+      "title": "Senior .NET Developer",
+      "company": "Friday Recruitment",
+      "employmentType": "Internship",
+      "location": {
+        "city": "Zwolle",
+        "region": null,
+        "country": "Nederland",
+        "workMode": "On-site"
+      },
+      "sectors": [
+        "Technology / IT"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-16",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "Je vindt hier een korte omschrijving van deze vacature. Nog vragen? Of benieuwd of dit een passende rol voor jou is? Neem contact met ons op! Als Senior .NET Developer bouw je robuuste en schaalbare .NET-applicaties in Azure voor opdrachtgevers in Zwolle en om…",
+      "applicationUrl": "https://www.arbeitnow.nl/jobs/companies/friday-recruitment/senior-net-developer-zwolle-56749",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "8a6c3ac94d668f8c",
+      "title": "Senior Data Engineer",
+      "company": "Friday Recruitment",
+      "employmentType": "Internship",
+      "location": {
+        "city": "Zwolle",
+        "region": null,
+        "country": "Nederland",
+        "workMode": "On-site"
+      },
+      "sectors": [
+        "Technology / IT"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-16",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "Je vindt hier een korte omschrijving van deze vacature. Nog vragen? Of benieuwd of dit een passende rol voor jou is? Neem contact met ons op! Als Senior Data Engineer zorg je dat de volledige data-omgeving van een klant solide, schaalbaar en beheersbaar is. Je…",
+      "applicationUrl": "https://www.arbeitnow.nl/jobs/companies/friday-recruitment/senior-data-engineer-zwolle-291132",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "975bedf66e37d56b",
+      "title": "Senior Data Architect",
+      "company": "Friday Recruitment",
+      "employmentType": "Internship",
+      "location": {
+        "city": "Zwolle",
+        "region": null,
+        "country": "Nederland",
+        "workMode": "On-site"
+      },
+      "sectors": [
+        "Technology / IT"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-16",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "Je vindt hier een korte omschrijving van deze vacature. Nog vragen? Of benieuwd of dit een passende rol voor jou is? Neem contact met ons op! Als Senior Data Architect werk je op het hoogste abstractieniveau: datastrategie, platformkeuzes, governance en de ver…",
+      "applicationUrl": "https://www.arbeitnow.nl/jobs/companies/friday-recruitment/senior-data-architect-zwolle-78751",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "da6b5182de9f969e",
+      "title": "Onderzoeks- of Afstudeerstage Opleidingsplan Service Engineers",
+      "company": "Friday Recruitment",
+      "employmentType": "Internship",
+      "location": {
+        "city": "Epe",
+        "region": null,
+        "country": "Nederland",
+        "workMode": "On-site"
+      },
+      "sectors": [
+        "Technology / IT"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-16",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "Je vindt hier een korte omschrijving van deze vacature. Nog vragen? Of benieuwd of dit een passende rol voor jou is? Neem contact met ons op! Als stagiair werk je aan een opleidings- en trainingsplan waarmee de competenties van service engineers wereldwijd wor…",
+      "applicationUrl": "https://www.arbeitnow.nl/jobs/companies/friday-recruitment/onderzoeks-of-afstudeerstage-opleidingsplan-service-engineers-epe-270923",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "c78dba83185d53da",
+      "title": "Onderzoeksstage Digital Style Guide",
+      "company": "Friday Recruitment",
+      "employmentType": "Internship",
+      "location": {
+        "city": "Epe",
+        "region": null,
+        "country": "Nederland",
+        "workMode": "On-site"
+      },
+      "sectors": [
+        "Operations"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-16",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "Je vindt hier een korte omschrijving van deze vacature. Nog vragen? Of benieuwd of dit een passende rol voor jou is? Neem contact met ons op! Als stagiair zet je een designguide op in Figma, om de ontwikkeling van verschillende digitale producten te versnellen…",
+      "applicationUrl": "https://www.arbeitnow.nl/jobs/companies/friday-recruitment/onderzoeksstage-digital-style-guide-epe-234581",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "b463af6a8a9aa7b3",
+      "title": "Meewerkstage Kennisdeling en Instructievideo",
+      "company": "Friday Recruitment",
+      "employmentType": "Internship",
+      "location": {
+        "city": "Epe",
+        "region": null,
+        "country": "Nederland",
+        "workMode": "On-site"
+      },
+      "sectors": [
+        "Technology / IT"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-16",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "Je vindt hier een korte omschrijving van deze vacature. Nog vragen? Of benieuwd of dit een passende rol voor jou is? Neem contact met ons op! Als stagiair onderzoek je hoe klanten het beste getraind kunnen worden in het bedienen en onderhouden van de machines,…",
+      "applicationUrl": "https://www.arbeitnow.nl/jobs/companies/friday-recruitment/meewerkstage-kennisdeling-en-instructievideo-epe-483108",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "595212f3f80d68d4",
+      "title": "Product Owner",
+      "company": "Friday Recruitment",
+      "employmentType": "Internship",
+      "location": {
+        "city": "Veenendaal",
+        "region": null,
+        "country": "Nederland",
+        "workMode": "On-site"
+      },
+      "sectors": [
+        "Finance",
+        "Technology / IT"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-16",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "Je vindt hier een korte omschrijving van deze vacature. Nog vragen? Of benieuwd of dit een passende rol voor jou is? Neem contact met ons op! Als Product Owner neem je de regie over de toekomst van een van de kernmodules van het platform. Je bent de brug tusse…",
+      "applicationUrl": "https://www.arbeitnow.nl/jobs/companies/friday-recruitment/product-owner-veenendaal-379479",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "0fae43632684d594",
+      "title": "Afstudeerstage Interne Automatisering",
+      "company": "Friday Recruitment",
+      "employmentType": "Internship",
+      "location": {
+        "city": "Harderwijk",
+        "region": null,
+        "country": "Nederland",
+        "workMode": "On-site"
+      },
+      "sectors": [
+        "Technology / IT"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-16",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "Je vindt hier een korte omschrijving van deze vacature. Nog vragen? Of benieuwd of dit een passende rol voor jou is? Neem contact met ons op! Als afstudeerstagiair Interne Automatisering ga je op zoek naar manieren om de bedrijfsprocessen van deze organisatie …",
+      "applicationUrl": "https://www.arbeitnow.nl/jobs/companies/friday-recruitment/afstudeerstage-interne-automatisering-harderwijk-407455",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "52404982d9180dfd",
+      "title": "Senior Salarisadministrateur",
+      "company": "Friday Recruitment",
+      "employmentType": "Internship",
+      "location": {
+        "city": "Zwolle",
+        "region": null,
+        "country": "Nederland",
+        "workMode": "On-site"
+      },
+      "sectors": [
+        "Operations"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-16",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "Je vindt hier een korte omschrijving van deze vacature. Nog vragen? Of benieuwd of dit een passende rol voor jou is? Neem contact met ons op! Als Senior Salarisadministrateur ben je eindverantwoordelijk voor de salarisadministratie van je eigen klantenportefeu…",
+      "applicationUrl": "https://www.arbeitnow.nl/jobs/companies/friday-recruitment/senior-salarisadministrateur-zwolle-207532",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "195445d0bf530940",
+      "title": "Product Manager",
+      "company": "Friday Recruitment",
+      "employmentType": "Internship",
+      "location": {
+        "city": "Elburg",
+        "region": null,
+        "country": "Nederland",
+        "workMode": "On-site"
+      },
+      "sectors": [
+        "Marketing & Communications",
+        "Operations",
+        "Sales / Business Development"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-16",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "Je vindt hier een korte omschrijving van deze vacature. Nog vragen? Of benieuwd of dit een passende rol voor jou is? Neem contact met ons op! Als Product Manager geef je richting aan het productportfolio. Je signaleert marktontwikkelingen, klantbehoeften en ka…",
+      "applicationUrl": "https://www.arbeitnow.nl/jobs/companies/friday-recruitment/product-manager-elburg-277187",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "5b2908d91f66a4e4",
+      "title": "Account Executive,  Executive (San Diego)",
+      "company": "Everpure",
+      "employmentType": "Internship",
+      "location": {
+        "city": "US Only",
+        "region": null,
+        "country": null,
+        "workMode": "On-site"
+      },
+      "sectors": [
+        "Humanitarian / NGO",
+        "Marketing & Communications",
+        "Sales / Business Development",
+        "Supply Chain",
+        "Technology / IT"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-16",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "Everpure (NYSE: P) has evolved from storage pioneer to data platform, closing fiscal 2026 with $3.7 billion in revenue, its first billion-dollar quarter, and accelerating growth into FY27. Our strategic agenda spans the companies defining the next era of techn…",
+      "applicationUrl": "https://remoteOK.com/remote-jobs/remote-account-executive-executive-san-diego-everpure-1139022",
+      "source": "Remote OK"
+    },
+    {
+      "id": "d9d723ee967af76c",
+      "title": "Scheduling Coordinator",
+      "company": "Magnals",
+      "employmentType": "Internship",
+      "location": {
+        "city": "US Only",
+        "region": null,
+        "country": null,
+        "workMode": "On-site"
+      },
+      "sectors": [
+        "Operations"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-16",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "Position Magna Legal Services is seeking a reliable, detail-oriented Scheduling Coordinator to support our legal services team. In this role, youâll coordinate scheduling for court reporters, legal videographers, and interpreting services, while providing re…",
+      "applicationUrl": "https://remoteOK.com/remote-jobs/remote-scheduling-coordinator-magnals-1139018",
+      "source": "Remote OK"
+    },
+    {
+      "id": "90efa15ba6339385",
+      "title": "Referral Operations Representative (Bilingual - Spanish)",
+      "company": "Foodsmart",
+      "employmentType": "Internship",
+      "location": {
+        "city": "US Only",
+        "region": null,
+        "country": null,
+        "workMode": "Remote"
+      },
+      "sectors": [
+        "Finance",
+        "Healthcare",
+        "Marketing & Communications",
+        "Operations",
+        "Policy / Government",
+        "Sales / Business Development"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-16",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "About Foodsmart: Foodsmart is the leading Foodcare platform in the U.S., built to deliver nutrition-driven healthcare at scale. Powered by a national network of Registered Dietitians, Foodsmart combines personalized clinical nutrition care, behavior change too…",
+      "applicationUrl": "https://remoteOK.com/remote-jobs/remote-referral-operations-representative-bilingual-spanish-foodsmart-1139017",
+      "source": "Remote OK"
     },
     {
       "id": "21d93046b74df4b2",
