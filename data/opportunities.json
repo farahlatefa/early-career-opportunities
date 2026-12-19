@@ -1,6 +1,6 @@
 {
   "meta": {
-    "lastUpdated": "2026-12-18T22:49:27.298776+00:00",
+    "lastUpdated": "2026-12-19T02:13:31.982927+00:00",
     "sources": [
       "Arbeitnow",
       "Remotive",
@@ -8,6 +8,946 @@
     ]
   },
   "jobs": [
+    {
+      "id": "7c19ed59b283da7d",
+      "title": "Solution Engineer - Vehicle OS",
+      "company": "Applied",
+      "employmentType": "Internship",
+      "location": {
+        "city": "Stuttgart",
+        "region": null,
+        "country": null,
+        "workMode": "Remote"
+      },
+      "sectors": [
+        "Sports",
+        "Technology / IT"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-19",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "Applied Intuition, Inc. is powering the future of physical AI. Founded in 2017 and now valued at $15 billion, the Silicon Valley company is creating the digital infrastructure needed to bring intelligence to every moving machine on the planet. Applied Intuitio…",
+      "applicationUrl": "https://www.arbeitnow.com/jobs/companies/applied/solution-engineer-vehicle-os-stuttgart-308295",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "df4f5d5862a98290",
+      "title": "Freelance Senior Backend Engineer - Kotlin (m/f/d)",
+      "company": "Voize",
+      "employmentType": "Internship",
+      "location": {
+        "city": "Berlin",
+        "region": null,
+        "country": null,
+        "workMode": "Remote"
+      },
+      "sectors": [
+        "Healthcare",
+        "Humanitarian / NGO",
+        "Technology / IT"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-19",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "Why voize? Because we're more than just a job! voize is the voice-based agentic operating system for care. Nurses speak, and voize documents, plans and takes work off their plate, so they get time back for the people they care for . More than 200,000 nurses al…",
+      "applicationUrl": "https://www.arbeitnow.com/jobs/companies/voize/freelance-senior-backend-engineer-kotlin-berlin-290564",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "32ddf59f40cffa4b",
+      "title": "Partner Enablement Manager (Remote EMEA)",
+      "company": "N8N",
+      "employmentType": "Internship",
+      "location": {
+        "city": "Germany",
+        "region": null,
+        "country": null,
+        "workMode": "Hybrid"
+      },
+      "sectors": [
+        "Finance",
+        "Marketing & Communications",
+        "Sales / Business Development",
+        "Technology / IT"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-19",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "The AI orchestration of your wildest imagination. n8n is the open workflow orchestration platform built for the new era of AI. We give technical teams the freedom of code with the speed of no-code, so they can automate faster, smarter, and without limits. Back…",
+      "applicationUrl": "https://www.arbeitnow.com/jobs/companies/n8n/partner-enablement-manager-remote-emea-germany-491561",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "f4b55161745bc1fd",
+      "title": "(Junior) Account Executive (m/w/d)",
+      "company": "Eye Security",
+      "employmentType": "Internship",
+      "location": {
+        "city": "Germany",
+        "region": null,
+        "country": null,
+        "workMode": "Remote"
+      },
+      "sectors": [
+        "Marketing & Communications",
+        "Sales / Business Development",
+        "Technology / IT"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-19",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "Wir suchen einen (Junior) Account Executive (m/w/d) für unser B2B Sales Team bei Eye Security. Du verantwortest den gesamten Sales Cycle von der ersten Ansprache bis zum Vertragsabschluss. Dafür identifizierst und kontaktierst du passende Unternehmen (EPS <50)…",
+      "applicationUrl": "https://www.arbeitnow.com/jobs/companies/eye-security/junior-account-executive-berlin-52289",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "898c420d1dc366f9",
+      "title": "(Senior) Account Executive - (m/w/d)",
+      "company": "Eye Security",
+      "employmentType": "Internship",
+      "location": {
+        "city": "Germany",
+        "region": null,
+        "country": null,
+        "workMode": "Remote"
+      },
+      "sectors": [
+        "Marketing & Communications",
+        "Sales / Business Development",
+        "Technology / IT"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-19",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "Wir suchen einen erfahrenen (Senior) Account Executive (m/w/d) für unser B2B Sales Team bei Eye Security. Du verantwortest den gesamten Sales Cycle von der ersten Ansprache bis zum Vertragsabschluss. Dafür identifizierst und kontaktierst du passende Unternehme…",
+      "applicationUrl": "https://www.arbeitnow.com/jobs/companies/eye-security/senior-account-executive-berlin-211691",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "a541de63eee5ff80",
+      "title": "Growth Management Intern (w/m/d)",
+      "company": "Liqid Lig",
+      "employmentType": "Internship",
+      "location": {
+        "city": "Berlin",
+        "region": null,
+        "country": null,
+        "workMode": "On-site"
+      },
+      "sectors": [
+        "Consulting",
+        "Finance",
+        "Marketing & Communications",
+        "Sales / Business Development",
+        "Sports"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-19",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "Deine Rolle Als Growth Management Intern (w/m/d) bei LIQID wirst du: eigenständig Teilprojekte in unseren Up- und Cross-Selling-Kampagnen für Bestandskund:innen übernehmen und dabei an der Schnittstelle von Sales, Investment und Marketing arbeiten. Du unterstü…",
+      "applicationUrl": "https://www.arbeitnow.com/jobs/companies/liqid-lig/growth-management-intern-berlin-363237",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "8976eebfdf90cf63",
+      "title": "Senior BMS Software Engineer (all genders)",
+      "company": "væridion",
+      "employmentType": "Internship",
+      "location": {
+        "city": "Munich HQ",
+        "region": null,
+        "country": null,
+        "workMode": "Remote"
+      },
+      "sectors": [
+        "Sales / Business Development",
+        "Sports",
+        "Supply Chain",
+        "Sustainability / ESG",
+        "Technology / IT"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-19",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "Your Mission: In this BMS Software Engineer role, you will join the VÆRIDION Airborne Software team within the Technology division. You will be responsible to lead the design of software required for our propulsion battery management and power distribution for…",
+      "applicationUrl": "https://www.arbeitnow.com/jobs/companies/vaeridion/senior-bms-software-engineer-all-genders-munich-89627",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "35a6a43908f7ad5f",
+      "title": "Senior High Voltage Systems Engineer (all genders)",
+      "company": "væridion",
+      "employmentType": "Internship",
+      "location": {
+        "city": "Munich HQ",
+        "region": null,
+        "country": null,
+        "workMode": "Remote"
+      },
+      "sectors": [
+        "Sales / Business Development",
+        "Sports",
+        "Supply Chain",
+        "Sustainability / ESG",
+        "Technology / IT"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-19",
+      "reportsTo": {
+        "name": null,
+        "title": "HV Systems Team Lead, and covering HV system development and electrical integration, including batte"
+      },
+      "summary": "Your Mission: VÆRIDION is a pioneering electric aircraft Original Equipment Manufacturer (OEM) dedicated to revolutionizing regional air mobility and sustainable aviation. We are committed to designing and producing cutting-edge electric conventional take-off …",
+      "applicationUrl": "https://www.arbeitnow.com/jobs/companies/vaeridion/senior-high-voltage-systems-engineer-all-genders-munich-401031",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "6e89a51d24371355",
+      "title": "Senior Structures Materials & Processes Engineer (all genders)",
+      "company": "væridion",
+      "employmentType": "Internship",
+      "location": {
+        "city": "Munich HQ",
+        "region": null,
+        "country": null,
+        "workMode": "Remote"
+      },
+      "sectors": [
+        "International Development",
+        "Sales / Business Development",
+        "Sports",
+        "Sustainability / ESG",
+        "Technology / IT"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-19",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "Your Mission: As a Senior Structures Materials & Processes Engineer (all genders) you will be responsible for developing and optimizing materials and processes to enhance the performance and safety of aerospace systems. You will be involved in the entire lifec…",
+      "applicationUrl": "https://www.arbeitnow.com/jobs/companies/vaeridion/senior-structures-materials-processes-engineer-all-genders-munich-307699",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "18a2e5783fde03f3",
+      "title": "Steuerexperte / Steuerfachangestellter / Steuerfachwirt (w/m/d)",
+      "company": "Steuerbot",
+      "employmentType": "Internship",
+      "location": {
+        "city": "Stuttgart (Fellbach)",
+        "region": null,
+        "country": null,
+        "workMode": "On-site"
+      },
+      "sectors": [
+        "Operations"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-19",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "Das ist Steuerbot 🤖 Steuerbot ist ein Start-up aus Stuttgart (Fellbach). Unsere Mission ist es, allen Menschen eine Steuererklärung wie vom Steuerberater zu ermöglichen. Dazu führt Steuerbot den Nutzer im Chat mit persönlichen, leicht verständlichen und indivi…",
+      "applicationUrl": "https://www.arbeitnow.com/jobs/companies/steuerbot/steuerexperte-steuerfachangestellter-steuerfachwirt-fellbach-389656",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "b0028093d85f7406",
+      "title": "Senior Fullstack-Entwickler:in [TypeScript, React, React-Native] (w/m/d)",
+      "company": "Steuerbot",
+      "employmentType": "Internship",
+      "location": {
+        "city": "Stuttgart (Fellbach)",
+        "region": null,
+        "country": null,
+        "workMode": "Hybrid"
+      },
+      "sectors": [
+        "Technology / IT"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-19",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "Das ist Steuerbot 🤖 Steuerbot ist ein innovatives Start-up aus Stuttgart (Fellbach). Unsere Mission: Allen Menschen eine Steuererklärung auf dem Niveau eines Steuerberaters ermöglichen – einfach, schnell und verständlich. Dazu führt Steuerbot den Nutzer im Cha…",
+      "applicationUrl": "https://www.arbeitnow.com/jobs/companies/steuerbot/senior-fullstack-entwicklerin-typescript-react-react-native-fellbach-164414",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "4c82b7525a6d17ad",
+      "title": "QA Automation Engineer (Backend)",
+      "company": "Ideasoft",
+      "employmentType": "Internship",
+      "location": {
+        "city": "Remote",
+        "region": null,
+        "country": null,
+        "workMode": "Remote"
+      },
+      "sectors": [
+        "Technology / IT"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-19",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "About IdeaSoft IdeaSoft is a leading blockchain technology company empowering businesses to turn innovative ideas into scalable, real-world solutions. Since 2016, we have been at the forefront of emerging technologies, combining deep blockchain expertise with …",
+      "applicationUrl": "https://www.arbeitnow.com/jobs/companies/ideasoft/remote-qa-automation-engineer-backend-330912",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "4b822ab047961c76",
+      "title": "Werkstudent/in - Partner Operations (Billing & Prozesse) (m/w/d)",
+      "company": "Octopus Energy Group",
+      "employmentType": "Internship",
+      "location": {
+        "city": "Berlin (DE)",
+        "region": null,
+        "country": null,
+        "workMode": "On-site"
+      },
+      "sectors": [
+        "Operations",
+        "Sports",
+        "Sustainability / ESG"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-19",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "Wir sind nicht der lokale Stromanbieter um die Ecke. Wir sind das globale EnerTech-Unternehmen, das den Energiemarkt revolutionieren wird. Wir haben kein geringeres Ziel, als die global benötigte Energie 100% nachhaltig zu gestalten. Global, agil und zukunftso…",
+      "applicationUrl": "https://www.arbeitnow.com/jobs/companies/octopus-energy-group/werkstudent-in-partner-operations-billing-prozesse-berlin-de-189586",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "13b5c251550c371d",
+      "title": "AI Compute Infrastructure Engineer II",
+      "company": "Payward",
+      "employmentType": "Internship",
+      "location": {
+        "city": "United Kingdom",
+        "region": null,
+        "country": null,
+        "workMode": "On-site"
+      },
+      "sectors": [
+        "Finance",
+        "Humanitarian / NGO",
+        "Operations",
+        "Procurement",
+        "Technology / IT"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-19",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "Building the Future of Open Finance Payward - the parent company behind Kraken, NinjaTrader, Breakout, xStocks, Payward Services and CF Benchmarks - has spent the last 15 years building one of the most modern and globally accessible financial infrastructure pl…",
+      "applicationUrl": "https://www.arbeitnow.co.uk/jobs/companies/payward/ai-compute-infrastructure-engineer-ii-london-280572",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "38f41471d24c9a8b",
+      "title": "Payroll Administrator, Part-Time (UK)",
+      "company": "Dandy",
+      "employmentType": "Internship",
+      "location": {
+        "city": "United Kingdom - Remote",
+        "region": null,
+        "country": null,
+        "workMode": "Remote"
+      },
+      "sectors": [
+        "Finance",
+        "Healthcare",
+        "Operations",
+        "Policy / Government",
+        "Sales / Business Development"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-19",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "Dandy is transforming the massive and antiquated dental industry—an industry worth over $400B. Backed by some of the world’s leading venture capital firms, we’re on an ambitious mission to simplify and modernize every function of the dental practice through te…",
+      "applicationUrl": "https://www.arbeitnow.co.uk/jobs/companies/dandy/remote-payroll-administrator-part-time-uk-392485",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "50f0d6bf7d67afc7",
+      "title": "Onboarding Partner - 12 month FTC",
+      "company": "Multiverse",
+      "employmentType": "Internship",
+      "location": {
+        "city": "London",
+        "region": null,
+        "country": null,
+        "workMode": "Hybrid"
+      },
+      "sectors": [
+        "Marketing & Communications",
+        "Operations",
+        "Policy / Government",
+        "Sales / Business Development"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-19",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "Every team has AI. Few have mastered it. Humans were built to adapt, but AI is now moving faster than most workforces can. Multiverse is the AI adoption layer: the missing link between the AI tools that companies have invested in and the people expected to use…",
+      "applicationUrl": "https://www.arbeitnow.co.uk/jobs/companies/multiverse/onboarding-partner-12-month-ftc-london-78330",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "b3ee4d5e59c53e1c",
+      "title": "Account Executive, Enterprise, EMEA",
+      "company": "Fullstory",
+      "employmentType": "Internship",
+      "location": {
+        "city": "London",
+        "region": null,
+        "country": null,
+        "workMode": "Hybrid"
+      },
+      "sectors": [
+        "Data & Analytics",
+        "Finance",
+        "Policy / Government",
+        "Procurement",
+        "Sales / Business Development",
+        "Technology / IT"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-19",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "This is a hybrid position requiring in-office attendance 1 day per week at our London office. Candidates must reside within a commutable distance to be considered. Fullstory's behavioral data is no longer just powering dashboards and session replay. It's becom…",
+      "applicationUrl": "https://www.arbeitnow.co.uk/jobs/companies/fullstory/account-executive-enterprise-emea-london-430805",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "db18d75a5a79cc07",
+      "title": "Financial Crime Oversight & Remediation Manager",
+      "company": "Checkout.com",
+      "employmentType": "Internship",
+      "location": {
+        "city": "London",
+        "region": null,
+        "country": null,
+        "workMode": "Hybrid"
+      },
+      "sectors": [
+        "Finance",
+        "Humanitarian / NGO",
+        "Operations",
+        "Sales / Business Development"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-19",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "Company Description We’re Checkout.com . You might not know our name, but companies like eBay, Spotify, Klarna, Uber, and Sony do, because we’re behind many of the digital experiences you use every day. We are where the world checks out, enabling over 10 billi…",
+      "applicationUrl": "https://www.arbeitnow.co.uk/jobs/companies/checkoutcom/financial-crime-oversight-remediation-manager-london-25132",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "4a97aa8cffccaca3",
+      "title": "Senior Specialist, Technical Account Manager",
+      "company": "Checkout.com",
+      "employmentType": "Internship",
+      "location": {
+        "city": "London",
+        "region": null,
+        "country": null,
+        "workMode": "Hybrid"
+      },
+      "sectors": [
+        "Sales / Business Development",
+        "Technology / IT"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-19",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "Company Description We’re Checkout.com . You might not know our name, but companies like eBay, Spotify, Klarna, Uber, and Sony do, because we’re behind many of the digital experiences you use every day. We are where the world checks out, enabling over 10 billi…",
+      "applicationUrl": "https://www.arbeitnow.co.uk/jobs/companies/checkoutcom/senior-specialist-technical-account-manager-london-25444",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "44621867a644dfc6",
+      "title": "Senior Analyst, Process Architect",
+      "company": "Checkout.com",
+      "employmentType": "Full-Time",
+      "location": {
+        "city": "London",
+        "region": null,
+        "country": null,
+        "workMode": "Hybrid"
+      },
+      "sectors": [
+        "Data & Analytics",
+        "Operations",
+        "Sales / Business Development"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-19",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "Company Description We’re Checkout.com . You might not know our name, but companies like eBay, Spotify, Klarna, Uber, and Sony do, because we’re behind many of the digital experiences you use every day. We are where the world checks out, enabling over 10 billi…",
+      "applicationUrl": "https://www.arbeitnow.co.uk/jobs/companies/checkoutcom/senior-analyst-process-architect-london-153568",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "4e850a65cb3aa847",
+      "title": "Graduate Validation Engineer",
+      "company": "Cirrus",
+      "employmentType": "Full-Time",
+      "location": {
+        "city": "Edinburgh",
+        "region": null,
+        "country": "Scotland",
+        "workMode": "On-site"
+      },
+      "sectors": [
+        "Data & Analytics",
+        "Marketing & Communications",
+        "Technology / IT"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-19",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "For over four decades, Cirrus Logic has been propelled by the top engineers in mixed-signal processing. Our rockstar team thrives on solving complex challenges with innovative end-user solutions for the world's top consumer brands. Cirrus Logic is also known f…",
+      "applicationUrl": "https://www.arbeitnow.co.uk/jobs/companies/cirrus/graduate-validation-engineer-edinburgh-scotland-495817",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "219e8bdb2a2c2473",
+      "title": "Graduate Validation and Characterization Engineer",
+      "company": "Cirrus",
+      "employmentType": "Full-Time",
+      "location": {
+        "city": "Edinburgh",
+        "region": null,
+        "country": "Scotland",
+        "workMode": "Hybrid"
+      },
+      "sectors": [
+        "Data & Analytics",
+        "Marketing & Communications",
+        "Technology / IT"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-19",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "For over four decades, Cirrus Logic has been propelled by the top engineers in mixed-signal processing. Our rockstar team thrives on solving complex challenges with innovative end-user solutions for the world's top consumer brands. Cirrus Logic is also known f…",
+      "applicationUrl": "https://www.arbeitnow.co.uk/jobs/companies/cirrus/graduate-validation-and-characterization-engineer-edinburgh-scotland-158795",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "99bbeba8d22848a2",
+      "title": "Process Automation & AI Lead",
+      "company": "Zopa",
+      "employmentType": "Internship",
+      "location": {
+        "city": "London",
+        "region": null,
+        "country": null,
+        "workMode": "Hybrid"
+      },
+      "sectors": [
+        "Finance"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-19",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "Our Story Hello there. We’re Zopa. We started our journey back in 2005, building the first ever peer-to-peer lending company. Fast forward to 2020 and we launched Zopa Bank. A bank that listens to what our customers don’t like about finance and does the opposi…",
+      "applicationUrl": "https://www.arbeitnow.co.uk/jobs/companies/zopa/process-automation-ai-lead-london-460481",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "68edfa4c756b74b7",
+      "title": "Talent Acquisition Specialist",
+      "company": "Zeeco",
+      "employmentType": "Internship",
+      "location": {
+        "city": "Stamford",
+        "region": null,
+        "country": "England",
+        "workMode": "On-site"
+      },
+      "sectors": [
+        "Data & Analytics",
+        "Finance",
+        "Marketing & Communications",
+        "Sales / Business Development",
+        "Technology / IT"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-19",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "Zeeco fosters a robust work environment where employees, from engineering teams to support groups, benefit from a strong culture, trained leadership, and opportunities for growth. Zeeco collaborates with the biggest names in the industry, enabling individuals …",
+      "applicationUrl": "https://www.arbeitnow.co.uk/jobs/companies/zeeco/talent-acquisition-specialist-stamford-england-253318",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "53b43d06d9e6f61e",
+      "title": "Site Reliability Engineer, Fleet Health & Delivery",
+      "company": "Mistral.ai",
+      "employmentType": "Internship",
+      "location": {
+        "city": "Paris",
+        "region": null,
+        "country": null,
+        "workMode": "On-site"
+      },
+      "sectors": [
+        "Finance",
+        "Healthcare",
+        "Operations",
+        "Policy / Government",
+        "Sales / Business Development",
+        "Sports",
+        "Technology / IT"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-19",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "About Mistral Mistral provides full-stack AI solutions: from frontier models to developer tools, applications, and compute. We partner with enterprises tackling the hardest problems across high-stakes industries like finance, manufacturing, defense, healthcare…",
+      "applicationUrl": "https://www.arbeitnow.fr/jobs/companies/mistralai/site-reliability-engineer-fleet-health-delivery-paris-443742",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "e721335c29ef921e",
+      "title": "Site Reliability Engineer, Fleet Health & Delivery",
+      "company": "Mistral.ai",
+      "employmentType": "Internship",
+      "location": {
+        "city": "Paris",
+        "region": null,
+        "country": null,
+        "workMode": "On-site"
+      },
+      "sectors": [
+        "Finance",
+        "Healthcare",
+        "Operations",
+        "Policy / Government",
+        "Sales / Business Development",
+        "Sports",
+        "Technology / IT"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-19",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "About Mistral Mistral provides full-stack AI solutions: from frontier models to developer tools, applications, and compute. We partner with enterprises tackling the hardest problems across high-stakes industries like finance, manufacturing, defense, healthcare…",
+      "applicationUrl": "https://www.arbeitnow.fr/jobs/companies/mistralai/site-reliability-engineer-fleet-health-delivery-paris-79689",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "c14f0f8c39574468",
+      "title": "Applied Science - Time Series",
+      "company": "Mistral.ai",
+      "employmentType": "Internship",
+      "location": {
+        "city": "Paris",
+        "region": null,
+        "country": null,
+        "workMode": "On-site"
+      },
+      "sectors": [
+        "Finance",
+        "Healthcare",
+        "Marketing & Communications",
+        "Operations",
+        "Policy / Government",
+        "Sales / Business Development",
+        "Sports",
+        "Technology / IT"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-19",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "About Mistral Mistral provides full-stack AI solutions: from frontier models to developer tools, applications, and compute. We partner with enterprises tackling the hardest problems across high-stakes industries like finance, manufacturing, defense, healthcare…",
+      "applicationUrl": "https://www.arbeitnow.fr/jobs/companies/mistralai/applied-science-time-series-paris-406523",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "8e360ca5e46e8fcd",
+      "title": "Applied Scientist - Chip Design / Semiconductor",
+      "company": "Mistral.ai",
+      "employmentType": "Internship",
+      "location": {
+        "city": "Paris",
+        "region": null,
+        "country": null,
+        "workMode": "On-site"
+      },
+      "sectors": [
+        "Finance",
+        "Healthcare",
+        "Marketing & Communications",
+        "Policy / Government",
+        "Sales / Business Development",
+        "Sports",
+        "Technology / IT"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-19",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "About Mistral Mistral provides full-stack AI solutions: from frontier models to developer tools, applications, and compute. We partner with enterprises tackling the hardest problems across high-stakes industries like finance, manufacturing, defense, healthcare…",
+      "applicationUrl": "https://www.arbeitnow.fr/jobs/companies/mistralai/applied-scientist-chip-design-semiconductor-paris-205790",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "88ce239aa246fb64",
+      "title": "Security Engineer - Final year Intern",
+      "company": "MakiPeople",
+      "employmentType": "Internship",
+      "location": {
+        "city": "Paris",
+        "region": null,
+        "country": null,
+        "workMode": "On-site"
+      },
+      "sectors": [
+        "Technology / IT"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-19",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "As a Security Engineer Intern, you'll work across our full stack — product, infrastructure, and processes — to build security controls and shape how we do security at Maki. What You'll Work On Contributing to product security — from how we handle data to how w…",
+      "applicationUrl": "https://www.arbeitnow.fr/jobs/companies/makipeople/security-engineer-final-year-intern-paris-130727",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "ccac8aaedc4c82a8",
+      "title": "CDI -  Consultant(e) Senior SEO H/F",
+      "company": "PIXALIONE",
+      "employmentType": "Internship",
+      "location": {
+        "city": "Paris",
+        "region": null,
+        "country": "France",
+        "workMode": "On-site"
+      },
+      "sectors": [
+        "Consulting",
+        "Finance",
+        "Marketing & Communications"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-19",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "Pixalione est une agence digitale spécialisée en SEO et marketing digital, accompagnant des clients de tous secteurs, de PME aux groupes du CAC40, en France et à l’international. Nous misons sur l’expertise, l’innovation et le travail collaboratif pour booster…",
+      "applicationUrl": "https://www.arbeitnow.fr/jobs/companies/pixalione/cdi-consultante-senior-seo-h-f-paris-394373",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "b3a70aac1c52aedf",
+      "title": "Post-doctorant·e en suivi sans contact des signes vitaux par ondes radio – CDD 12 mois",
+      "company": "Institut Mines-Télécom",
+      "employmentType": "Internship",
+      "location": {
+        "city": "Palaiseau",
+        "region": null,
+        "country": "France",
+        "workMode": "On-site"
+      },
+      "sectors": [
+        "Marketing & Communications",
+        "Sports"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-19",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "Présentation de Télécom SudParis : Télécom SudParis est une grande école publique d'ingénieurs reconnue au meilleur niveau des sciences et technologies du numérique. La qualité de ses formations est basée sur l’excellence scientifique de son corps professoral …",
+      "applicationUrl": "https://www.arbeitnow.fr/jobs/companies/institut-mines-telecom/post-doctorante-en-suivi-sans-contact-des-signes-vitaux-par-ondes-radio-cdd-12-mois-palaiseau-387838",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "a4eb079e363369ec",
+      "title": "Responsable Comptable & Reporting H/F",
+      "company": "Octopus Energy Group",
+      "employmentType": "Internship",
+      "location": {
+        "city": "Paris (FR)",
+        "region": null,
+        "country": null,
+        "workMode": "On-site"
+      },
+      "sectors": [
+        "Finance",
+        "Marketing & Communications",
+        "Sports"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-19",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "Tu as envie de travailler dans un environnement bienveillant qui avance vite ? 5ème fournisseur français en 10 ans, Octopus Energy est un fournisseur d’énergies renouvelables qui agit comme un véritable fer de lance pour la révolution électro tech. Comment on …",
+      "applicationUrl": "https://www.arbeitnow.fr/jobs/companies/octopus-energy-group/responsable-comptable-reporting-h-f-paris-fr-423285",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "73370af45cc7d582",
+      "title": "Account Executive, Enterprise, Swiss Romande",
+      "company": "Mistral.ai",
+      "employmentType": "Internship",
+      "location": {
+        "city": "Zurich",
+        "region": null,
+        "country": null,
+        "workMode": "On-site"
+      },
+      "sectors": [
+        "Finance",
+        "Healthcare",
+        "Operations",
+        "Policy / Government",
+        "Sales / Business Development",
+        "Sports",
+        "Technology / IT"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-19",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "About Mistral Mistral provides full-stack AI solutions: from frontier models to developer tools, applications, and compute. We partner with enterprises tackling the hardest problems across high-stakes industries like finance, manufacturing, defense, healthcare…",
+      "applicationUrl": "https://www.arbeitnow.ch/jobs/companies/mistralai/account-executive-enterprise-swiss-romande-zurich-114728",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "a6f56d50b851883d",
+      "title": "(Senior) Underwriter (m/f/x) Cyber Insurance",
+      "company": "Eye Security",
+      "employmentType": "Internship",
+      "location": {
+        "city": "Netherlands",
+        "region": null,
+        "country": null,
+        "workMode": "Remote"
+      },
+      "sectors": [
+        "Consulting",
+        "Operations",
+        "Sales / Business Development",
+        "Technology / IT"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-19",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "De rol In deze rol wordt je deel van het Underwriting team in Nederland en beoordeelt de cyberrisico’s van bedrijven die Eye Security 24/7 beveiligt. Je zal nauw samenwerken met onze bemiddelingspartners en helpt de verdere ontwikkeling van Eye Underwriting vo…",
+      "applicationUrl": "https://www.arbeitnow.nl/jobs/companies/eye-security/senior-underwriter-cyber-insurance-amsterdam-6621",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "28e9ac2f5b2d6af2",
+      "title": "Analytics Engineer",
+      "company": "BridgeFund",
+      "employmentType": "Internship",
+      "location": {
+        "city": "Amsterdam",
+        "region": null,
+        "country": "Nederland",
+        "workMode": "Hybrid"
+      },
+      "sectors": [
+        "Data & Analytics",
+        "Sales / Business Development",
+        "Sports",
+        "Technology / IT"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-19",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "Are you ready to turn complex raw data into a trusted foundation for an entire company? As our Analytics Engineer , you’ll build and maintain the core data models that power analytics, reporting, and data science across BridgeFund. Your role As an Analytics En…",
+      "applicationUrl": "https://www.arbeitnow.nl/jobs/companies/bridgefund/analytics-engineer-amsterdam-243526",
+      "source": "Arbeitnow"
+    },
     {
       "id": "65699105e1a04c37",
       "title": "Account Executive – Healthcare / Gematik (f/m/d)",
@@ -8975,6 +9915,111 @@
       "summary": "Hi there! Thanks for stopping by. Are you actively looking for a new opportunity, or just checking the market? Well, you might be in the right place. Lightspeed is looking for an experienced Account Executive to grow our presence in the UK hotel market. You’ll…",
       "applicationUrl": "https://www.arbeitnow.co.uk/jobs/companies/lightspeedhq/account-executive-hotels-london-25832",
       "source": "Arbeitnow"
+    },
+    {
+      "id": "053e6afd9f3382f4",
+      "title": "IT-Administrator / Systemadministrator (m/w/d) – Burgermeister HQ Berlin",
+      "company": "Burgermeister",
+      "employmentType": "Internship",
+      "location": {
+        "city": "Berlin",
+        "region": null,
+        "country": null,
+        "workMode": "Hybrid"
+      },
+      "sectors": [
+        "Operations",
+        "Technology / IT"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-18",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "Auf einen Blick Berlin HQ + regelmäßige Einsätze in unseren Restaurants und bei Liefermeister Vollzeit, 40 Std./Woche · befristet Hybrid Wenn am Freitagabend am Kotti die Kasse hängt, merkt das jeder Gast. Bei Burgermeister läuft vieles digital: vom Laptop im …",
+      "applicationUrl": "https://www.arbeitnow.com/jobs/companies/burgermeister/it-administrator-systemadministrator-burgermeister-hq-berlin-25181",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "1b2d73a5a39564da",
+      "title": "Creator & Social Marketing Manager",
+      "company": "Duolingo",
+      "employmentType": "Internship",
+      "location": {
+        "city": "Asia",
+        "region": null,
+        "country": null,
+        "workMode": "On-site"
+      },
+      "sectors": [
+        "Data & Analytics",
+        "Humanitarian / NGO",
+        "Marketing & Communications",
+        "Sales / Business Development",
+        "Sports"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-18",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "Duolingo is known for making learning fun - and for a green owl with a mind of his own. Behind it all is an ambitious mission: to develop the best education in the world and make it universally available. Weâre building learning experiences that are effectiv…",
+      "applicationUrl": "https://remoteOK.com/remote-jobs/remote-creator-social-marketing-manager-duolingo-1139125",
+      "source": "Remote OK"
+    },
+    {
+      "id": "c9ba39cf6cf62585",
+      "title": "Senior Software Engineer AI Enablement",
+      "company": "NinjaOne",
+      "employmentType": "Internship",
+      "location": {
+        "city": "Remote",
+        "region": null,
+        "country": null,
+        "workMode": "Hybrid"
+      },
+      "sectors": [
+        "Operations",
+        "Technology / IT"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-18",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "About us NinjaOne unifies IT to simplify work for nearly 40,000 customers in 140+ countries The NinjaOne Unified IT Operations Platform delivers endpoint management, autonomous patching, backup, and remote access in a single console to improve efficiency, incr…",
+      "applicationUrl": "https://remoteOK.com/remote-jobs/remote-senior-software-engineer-ai-enablement-ninjaone-1139116",
+      "source": "Remote OK"
+    },
+    {
+      "id": "7d78457bd5c929f8",
+      "title": "Bilingual Contact Center Specialist",
+      "company": "Protective Life",
+      "employmentType": "Internship",
+      "location": {
+        "city": "US Only",
+        "region": null,
+        "country": null,
+        "workMode": "On-site"
+      },
+      "sectors": [
+        "Finance",
+        "Healthcare",
+        "Humanitarian / NGO",
+        "Technology / IT"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-18",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "The work we do has an impact on millions of lives, and you can be a part of it. WeÂ help protect our customers against lifeâs uncertainties.Â Regardless ofÂ where you work within theÂ company, youâll beÂ helping provide protection and peace of mind when ou…",
+      "applicationUrl": "https://remoteOK.com/remote-jobs/remote-bilingual-contact-center-specialist-protective-life-1139115",
+      "source": "Remote OK"
     },
     {
       "id": "9fe1081d31920c4c",
