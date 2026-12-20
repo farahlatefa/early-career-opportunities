@@ -1,6 +1,6 @@
 {
   "meta": {
-    "lastUpdated": "2026-12-20T00:59:28.424117+00:00",
+    "lastUpdated": "2026-12-20T06:22:19.415305+00:00",
     "sources": [
       "Arbeitnow",
       "Remotive",
@@ -8,6 +8,867 @@
     ]
   },
   "jobs": [
+    {
+      "id": "42f6b66aa53a2bb2",
+      "title": "Staff AI Engineer, Grafana AI/ML | Germany | Remote",
+      "company": "grafanalabs",
+      "employmentType": "Internship",
+      "location": {
+        "city": null,
+        "region": null,
+        "country": null,
+        "workMode": "Remote"
+      },
+      "sectors": [
+        "Data & Analytics",
+        "Operations",
+        "Policy / Government",
+        "Sales / Business Development",
+        "Technology / IT"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-20",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "Grafana Labs is the company behind Grafana Cloud, the fully managed observability platform trusted by more than 10,000 organizations to ensure reliability, resolve incidents faster, and optimize telemetry at scale. Built on open source and open standards and d…",
+      "applicationUrl": "https://www.arbeitnow.com/jobs/companies/grafanalabs/staff-ai-engineer-grafana-ai-ml-germany-remote-363219",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "8842f986b5faac35",
+      "title": "Technical Recruiter",
+      "company": "intercom",
+      "employmentType": "Internship",
+      "location": {
+        "city": "Berlin",
+        "region": null,
+        "country": null,
+        "workMode": "Hybrid"
+      },
+      "sectors": [
+        "Marketing & Communications",
+        "Policy / Government",
+        "Sales / Business Development",
+        "Technology / IT"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-20",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "Fin , now part of Salesforce, is on a mission to help businesses provide perfect customer experiences. Our AI Agent Fin is the highest-performing AI Customer Agent on the market today, enabling businesses to deliver impeccable, always-on customer support acros…",
+      "applicationUrl": "https://www.arbeitnow.com/jobs/companies/intercom/technical-recruiter-berlin-69388",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "832e57f462da45b5",
+      "title": "CRM Content Assistant – Working Student",
+      "company": "wolt",
+      "employmentType": "Internship",
+      "location": {
+        "city": "Berlin",
+        "region": null,
+        "country": null,
+        "workMode": "Hybrid"
+      },
+      "sectors": [
+        "Data & Analytics",
+        "Marketing & Communications",
+        "Sales / Business Development"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-20",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "About Wolt At Wolt, we create technology that brings joy, simplicity and earnings to the neighborhoods of the world. In 2014 we started with delivery of restaurant food. Now we’re building the delivery of (almost) everything and you’ll find us in over 500 citi…",
+      "applicationUrl": "https://www.arbeitnow.com/jobs/companies/wolt/crm-content-assistant-working-student-berlin-409994",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "d6ab486587ed751c",
+      "title": "Security Engineer – Offensive Automation & WAF (m/f/d)",
+      "company": "Auto1Group",
+      "employmentType": "Internship",
+      "location": {
+        "city": "HQ Berlin - Bergmannstr 214|Bergmannstr",
+        "region": null,
+        "country": null,
+        "workMode": "Remote"
+      },
+      "sectors": [
+        "Supply Chain",
+        "Technology / IT"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-20",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "Our Tech department is the driving force behind one of the most successful start-ups in Europe since 2012. Based in Berlin, we have an innovative and driven team that is using cutting-edge technologies to redefine the used car market. As a part of a highly amb…",
+      "applicationUrl": "https://www.arbeitnow.com/jobs/companies/auto1group/security-engineer-offensive-automation-waf-hq-berlin-bergmannstr-214bergmannstr-206935",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "635a0e9f17ebbf9b",
+      "title": "Security Engineer – Detection & Response (m/f/d)",
+      "company": "Auto1Group",
+      "employmentType": "Internship",
+      "location": {
+        "city": "HQ Berlin - Bergmannstr 214|Bergmannstr",
+        "region": null,
+        "country": null,
+        "workMode": "Remote"
+      },
+      "sectors": [
+        "Operations",
+        "Technology / IT"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-20",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "Our Tech department is the driving force behind one of the most successful start-ups in Europe since 2012. Based in Berlin, we have an innovative and driven team that is using cutting-edge technologies to redefine the used car market. As a part of a highly amb…",
+      "applicationUrl": "https://www.arbeitnow.com/jobs/companies/auto1group/security-engineer-detection-response-hq-berlin-bergmannstr-214bergmannstr-14003",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "7bf6e9afb269d79e",
+      "title": "Security Engineer – Cloud Security & Vulnerability Management (m/f/d)",
+      "company": "Auto1Group",
+      "employmentType": "Internship",
+      "location": {
+        "city": "HQ Berlin - Bergmannstr 214|Bergmannstr",
+        "region": null,
+        "country": null,
+        "workMode": "Remote"
+      },
+      "sectors": [
+        "Supply Chain",
+        "Technology / IT"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-20",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "Our Tech department is the driving force behind one of the most successful start-ups in Europe since 2012. Based in Berlin, we have an innovative and driven team that is using cutting-edge technologies to redefine the used car market. As a part of a highly amb…",
+      "applicationUrl": "https://www.arbeitnow.com/jobs/companies/auto1group/security-engineer-cloud-security-vulnerability-management-hq-berlin-bergmannstr-214bergmannstr-91581",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "2ffc28d2783a8521",
+      "title": "Product Owner – Trust Services (eIDAS2, EUDI Wallet & Trust Platform) (f/m/d)",
+      "company": "idnow",
+      "employmentType": "Internship",
+      "location": {
+        "city": "Berlin",
+        "region": null,
+        "country": "Bavaria",
+        "workMode": "Remote"
+      },
+      "sectors": [
+        "Finance",
+        "Marketing & Communications",
+        "Operations",
+        "Policy / Government",
+        "Sales / Business Development",
+        "Technology / IT"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-20",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "IDnow is a leader in digital identity and fraud prevention in Europe with a mission to transform trust into the most powerful asset in the digital world, empowering enterprises with AI-driven, SaaS-based identity solutions that deliver scalable security, adapt…",
+      "applicationUrl": "https://www.arbeitnow.com/jobs/companies/idnow/product-owner-trust-services-eidas2-eudi-wallet-trust-platform-berlin-berlin-munchen-bavaria-175003",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "4903365f4b702ee2",
+      "title": "Enterprise Account Executive - DACH",
+      "company": "Clickup",
+      "employmentType": "Internship",
+      "location": {
+        "city": "Remote",
+        "region": null,
+        "country": null,
+        "workMode": "Remote"
+      },
+      "sectors": [
+        "Operations",
+        "Procurement",
+        "Sales / Business Development",
+        "Technology / IT"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-20",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "At ClickUp, we're building the future of work: the first truly converged AI workspace unifying tasks, docs, chat, calendar, and enterprise search, all supercharged by context-driven AI. We are an AI-native company. Every team member is expected to leverage AI …",
+      "applicationUrl": "https://www.arbeitnow.com/jobs/companies/clickup/remote-enterprise-account-executive-dach-427046",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "66db178834faaaaa",
+      "title": "Senior Customer Success Manager - DACH",
+      "company": "Saviynt",
+      "employmentType": "Internship",
+      "location": {
+        "city": "Remote Germany",
+        "region": null,
+        "country": null,
+        "workMode": "Remote"
+      },
+      "sectors": [
+        "Consulting",
+        "Marketing & Communications",
+        "Operations",
+        "Policy / Government",
+        "Sales / Business Development",
+        "Technology / IT"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-20",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "Saviynt's AI-powered identity platform manages and governs human and non-human access to all of an organization's applications, data, and business processes. Customers trust Saviynt to safeguard their digital assets, drive operational efficiency, and reduce co…",
+      "applicationUrl": "https://www.arbeitnow.com/jobs/companies/saviynt/remote-senior-customer-success-manager-dach-401891",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "6c657955e4d9d909",
+      "title": "Senior CQV Engineer",
+      "company": "Cagents",
+      "employmentType": "Full-Time",
+      "location": {
+        "city": "Frankfurt",
+        "region": null,
+        "country": null,
+        "workMode": "On-site"
+      },
+      "sectors": [
+        "Biology & Life Sciences",
+        "Consulting",
+        "Operations",
+        "Technology / IT"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-20",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "CAI delivers expert commissioning, qualification, validation and consulting services to the global life sciences industry. We are currently looking for experienced Senior CQV Engineers to support major pharmaceutical manufacturing expansion projects across Eur…",
+      "applicationUrl": "https://www.arbeitnow.com/jobs/companies/cagents/senior-cqv-engineer-frankfurt-453814",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "e87876bdcfa870ef",
+      "title": "Full-Stack Engineer (Backend Leaning) - Platform Engineering",
+      "company": "ElevenLabs",
+      "employmentType": "Internship",
+      "location": {
+        "city": "Remote",
+        "region": null,
+        "country": null,
+        "workMode": "Remote"
+      },
+      "sectors": [
+        "Data & Analytics",
+        "Operations",
+        "Sales / Business Development",
+        "Technology / IT"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-20",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "About ElevenLabs ElevenLabs is an AI research and product company transforming how we interact with technology. We launched in January 2023 with the first human-like AI voice model. Today, we serve millions of users and thousands of businesses - from fast-grow…",
+      "applicationUrl": "https://www.arbeitnow.com/jobs/companies/elevenlabs/remote-full-stack-engineer-backend-leaning-platform-engineering-493255",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "e45707aaf58ae43f",
+      "title": "Customer Success Partnerships Manager",
+      "company": "Pencil",
+      "employmentType": "Internship",
+      "location": {
+        "city": "Germany",
+        "region": null,
+        "country": null,
+        "workMode": "Remote"
+      },
+      "sectors": [
+        "Marketing & Communications"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-20",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "At Pencil, we are driving innovation in advertising technology through our state-of-the-art SaaS product, which harnesses Generative AI to redefine content creation. Our mission is to make AI the default in advertising without replacing creative people. To ach…",
+      "applicationUrl": "https://www.arbeitnow.com/jobs/companies/pencil/customer-success-partnerships-manager-germany-285389",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "79e2225eba5bdd88",
+      "title": "Client Delivery Lead - German Speaking (m/w/d)",
+      "company": "Kraken",
+      "employmentType": "Internship",
+      "location": {
+        "city": "Berlin",
+        "region": null,
+        "country": "Germany",
+        "workMode": "Remote"
+      },
+      "sectors": [
+        "International Development",
+        "Policy / Government"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-20",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "Help us use technology to make a big green dent in the universe! Kraken powers some of the most innovative global developments in energy. We create the technology that redefines utilities and unlocks a new energy system of the future. By optimising renewable g…",
+      "applicationUrl": "https://www.arbeitnow.com/jobs/companies/kraken/client-delivery-lead-german-speaking-berlin-88676",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "04d11a1a464dbbd0",
+      "title": "PR and Brand Manager",
+      "company": "Almedia",
+      "employmentType": "Internship",
+      "location": {
+        "city": "Berlin",
+        "region": null,
+        "country": null,
+        "workMode": "On-site"
+      },
+      "sectors": [
+        "Marketing & Communications",
+        "Sales / Business Development",
+        "Sports"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-20",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "Our bar is high, and this is the best place for ambitious builders. Bootstrapped and profitable from day one, Almedia is Germany’s fastest-growing company (FT1000). Join us as we build the global leader in rewards, at a $1bn+ revenue run rate and climbing fast…",
+      "applicationUrl": "https://www.arbeitnow.com/jobs/companies/almedia/pr-and-brand-manager-berlin-71610",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "d5156b755a1febab",
+      "title": "GTM Lead Germany",
+      "company": "Parallel",
+      "employmentType": "Internship",
+      "location": {
+        "city": "Munich",
+        "region": null,
+        "country": null,
+        "workMode": "On-site"
+      },
+      "sectors": [
+        "Healthcare",
+        "Sales / Business Development",
+        "Sports",
+        "Technology / IT"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-20",
+      "reportsTo": {
+        "name": null,
+        "title": "Paul Lafforgue, CEO and co-founder, and work closely with Chris, our CTO, and the product team in Pa"
+      },
+      "summary": "At Parallel, we build AI agents that run hospitals' hardest workflows We build a platform of AI agents that take on the complex, repetitive workflows clogging hospitals, so doctors and staff can get back to patients. Our agents work directly on the systems hos…",
+      "applicationUrl": "https://www.arbeitnow.com/jobs/companies/parallel/gtm-lead-germany-munich-378172",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "cd23c60e2bbd2749",
+      "title": "Staff AI Engineer, Grafana AI/ML | United Kingdom | Remote",
+      "company": "grafanalabs",
+      "employmentType": "Internship",
+      "location": {
+        "city": null,
+        "region": null,
+        "country": null,
+        "workMode": "Remote"
+      },
+      "sectors": [
+        "Data & Analytics",
+        "Operations",
+        "Policy / Government",
+        "Sales / Business Development",
+        "Technology / IT"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-20",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "Grafana Labs is the company behind Grafana Cloud, the fully managed observability platform trusted by more than 10,000 organizations to ensure reliability, resolve incidents faster, and optimize telemetry at scale. Built on open source and open standards and d…",
+      "applicationUrl": "https://www.arbeitnow.co.uk/jobs/companies/grafanalabs/staff-ai-engineer-grafana-ai-ml-united-kingdom-remote-212666",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "932e41e596c54218",
+      "title": "Technical Recruiter",
+      "company": "intercom",
+      "employmentType": "Internship",
+      "location": {
+        "city": "London",
+        "region": null,
+        "country": null,
+        "workMode": "Hybrid"
+      },
+      "sectors": [
+        "Marketing & Communications",
+        "Policy / Government",
+        "Sales / Business Development",
+        "Technology / IT"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-20",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "Fin , now part of Salesforce, is on a mission to help businesses provide perfect customer experiences. Our AI Agent Fin is the highest-performing AI Customer Agent on the market today, enabling businesses to deliver impeccable, always-on customer support acros…",
+      "applicationUrl": "https://www.arbeitnow.co.uk/jobs/companies/intercom/technical-recruiter-london-277152",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "3dc0a411f772790e",
+      "title": "Solutions Architect",
+      "company": "intercom",
+      "employmentType": "Internship",
+      "location": {
+        "city": "London",
+        "region": null,
+        "country": null,
+        "workMode": "Hybrid"
+      },
+      "sectors": [
+        "Marketing & Communications",
+        "Policy / Government",
+        "Sales / Business Development",
+        "Technology / IT"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-20",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "Fin , now part of Salesforce, is on a mission to help businesses provide perfect customer experiences. Our AI Agent Fin is the highest-performing AI Customer Agent on the market today, enabling businesses to deliver impeccable, always-on customer support acros…",
+      "applicationUrl": "https://www.arbeitnow.co.uk/jobs/companies/intercom/solutions-architect-london-398200",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "79590a8c51edddbc",
+      "title": "Senior Application Security Engineer",
+      "company": "intercom",
+      "employmentType": "Internship",
+      "location": {
+        "city": "London",
+        "region": null,
+        "country": null,
+        "workMode": "Hybrid"
+      },
+      "sectors": [
+        "Finance",
+        "Marketing & Communications",
+        "Policy / Government",
+        "Sales / Business Development",
+        "Technology / IT"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-20",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "Fin , now part of Salesforce, is on a mission to help businesses provide perfect customer experiences. Our AI Agent Fin is the highest-performing AI Customer Agent on the market today, enabling businesses to deliver impeccable, always-on customer support acros…",
+      "applicationUrl": "https://www.arbeitnow.co.uk/jobs/companies/intercom/senior-application-security-engineer-london-254438",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "835331547dee7253",
+      "title": "Solutions Engineer - Pre Sales",
+      "company": "hyperexponential",
+      "employmentType": "Internship",
+      "location": {
+        "city": "London (hybrid)",
+        "region": null,
+        "country": null,
+        "workMode": "Hybrid"
+      },
+      "sectors": [
+        "Healthcare",
+        "Policy / Government",
+        "Sales / Business Development",
+        "Technology / IT"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-20",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "Hi, I'm Vera, and you'd be joining my team. I came into tech from a non-technical background and have spent the last ten years working across different roles and industries. What’s attracted me to (and kept me at) hx is the people and the opportunity to keep l…",
+      "applicationUrl": "https://www.arbeitnow.co.uk/jobs/companies/hyperexponential/solutions-engineer-pre-sales-london-129544",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "e81fb4f4993cd4c7",
+      "title": "Lead Data Scientist",
+      "company": "Faculty",
+      "employmentType": "Full-Time",
+      "location": {
+        "city": "London",
+        "region": null,
+        "country": null,
+        "workMode": "On-site"
+      },
+      "sectors": [
+        "Data & Analytics",
+        "Policy / Government",
+        "Sales / Business Development",
+        "Technology / IT"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-20",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "Why Faculty? For the last 12 years, we have deployed AI in mission critical settings where failure is not an option, and helped leading AI labs – including OpenAI, Anthropic and Google Deepmind – to make sure their large language models are safe. In 2026, Facu…",
+      "applicationUrl": "https://www.arbeitnow.co.uk/jobs/companies/faculty/lead-data-scientist-london-340618",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "0a4f00d3546ca660",
+      "title": "Senior Data Scientist",
+      "company": "Faculty",
+      "employmentType": "Full-Time",
+      "location": {
+        "city": "London",
+        "region": null,
+        "country": null,
+        "workMode": "On-site"
+      },
+      "sectors": [
+        "Data & Analytics",
+        "Policy / Government",
+        "Sales / Business Development",
+        "Technology / IT"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-20",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "Why Faculty? For the last 12 years, we have deployed AI in mission critical settings where failure is not an option, and helped leading AI labs – including OpenAI, Anthropic and Google Deepmind – to make sure their large language models are safe. In 2026, Facu…",
+      "applicationUrl": "https://www.arbeitnow.co.uk/jobs/companies/faculty/senior-data-scientist-london-250406",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "06522bf20e3cbaba",
+      "title": "Senior Bids Manager",
+      "company": "Faculty",
+      "employmentType": "Full-Time",
+      "location": {
+        "city": "London",
+        "region": null,
+        "country": null,
+        "workMode": "On-site"
+      },
+      "sectors": [
+        "Operations",
+        "Sales / Business Development"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-20",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "Why Faculty? For the last 12 years, we have deployed AI in mission critical settings where failure is not an option, and helped leading AI labs – including OpenAI, Anthropic and Google Deepmind – to make sure their large language models are safe. In 2026, Facu…",
+      "applicationUrl": "https://www.arbeitnow.co.uk/jobs/companies/faculty/senior-bids-manager-london-114151",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "b96404ae47e47bf5",
+      "title": "Technical Support Engineer (EMEA)",
+      "company": "LangChain",
+      "employmentType": "Internship",
+      "location": {
+        "city": "London",
+        "region": null,
+        "country": null,
+        "workMode": "On-site"
+      },
+      "sectors": [
+        "Operations",
+        "Technology / IT"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-20",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "About Us At LangChain, our mission is to enable every company to own its intelligence. We believe agents will transform how companies operate, and we're building the foundation to make that future possible. Our open-source harnesses and LangSmith platform give…",
+      "applicationUrl": "https://www.arbeitnow.co.uk/jobs/companies/langchain/technical-support-engineer-emea-london-320095",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "33bbcc17043b77c8",
+      "title": "Product Owner – Trust Services (eIDAS2, EUDI Wallet & Trust Platform) (f/m/d)",
+      "company": "idnow",
+      "employmentType": "Internship",
+      "location": {
+        "city": "Rennes",
+        "region": null,
+        "country": "Ille-et-Vilaine",
+        "workMode": "Remote"
+      },
+      "sectors": [
+        "Finance",
+        "Marketing & Communications",
+        "Operations",
+        "Policy / Government",
+        "Sales / Business Development",
+        "Technology / IT"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-20",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "IDnow is a leader in digital identity and fraud prevention in Europe with a mission to transform trust into the most powerful asset in the digital world, empowering enterprises with AI-driven, SaaS-based identity solutions that deliver scalable security, adapt…",
+      "applicationUrl": "https://www.arbeitnow.fr/jobs/companies/idnow/product-owner-trust-services-eidas2-eudi-wallet-trust-platform-rennes-ille-et-vilaine-48030",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "4949183b95bdb34b",
+      "title": "Engineering Manager - Anti-Fraud & Compliance",
+      "company": "Brevo",
+      "employmentType": "Internship",
+      "location": {
+        "city": "Paris",
+        "region": null,
+        "country": "France",
+        "workMode": "Remote"
+      },
+      "sectors": [
+        "Healthcare",
+        "Humanitarian / NGO",
+        "Marketing & Communications",
+        "Operations",
+        "Policy / Government",
+        "Sales / Business Development",
+        "Sports",
+        "Sustainability / ESG",
+        "Technology / IT"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-20",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "At Brevo, we’re not just building a CRM. With our technology, we’re helping millions of organizations build lasting relationships with their customers. From emails and SMS to WhatsApp, Chat, and Marketing Automation, our tools are intuitive, powerful, and buil…",
+      "applicationUrl": "https://www.arbeitnow.fr/jobs/companies/brevo/engineering-manager-anti-fraud-compliance-paris-france-494198",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "45360ad43c8bc546",
+      "title": "Group Financial Controller",
+      "company": "Ami",
+      "employmentType": "Internship",
+      "location": {
+        "city": "Paris",
+        "region": null,
+        "country": null,
+        "workMode": "On-site"
+      },
+      "sectors": [
+        "Finance",
+        "Technology / IT"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-20",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "About AMI We are building a new breed of AI systems that (1) understand the real world, (2) have persistent memory, (3) can reason and plan, and (4) are controllable and safe. We are a team of scientists and engineers building frontier world model-based AI. We…",
+      "applicationUrl": "https://www.arbeitnow.fr/jobs/companies/ami/group-financial-controller-paris-66926",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "ecbac52620055012",
+      "title": "Machine Learning Engineer Intern",
+      "company": "Noialabs",
+      "employmentType": "Internship",
+      "location": {
+        "city": "Paris",
+        "region": null,
+        "country": null,
+        "workMode": "On-site"
+      },
+      "sectors": [
+        "Data & Analytics",
+        "Technology / IT"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-20",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "About Noïa Labs Noïa Labs is an early-stage neurotechnology company building the next generation of human-AI interfaces. We are tackling a fundamental challenge at the intersection of neuroscience and frontier AI: decoding human intent directly from brain acti…",
+      "applicationUrl": "https://www.arbeitnow.fr/jobs/companies/noialabs/machine-learning-engineer-intern-paris-417923",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "2723ccf21535b33c",
+      "title": "Product Designer",
+      "company": "Parallel",
+      "employmentType": "Internship",
+      "location": {
+        "city": "Paris",
+        "region": null,
+        "country": null,
+        "workMode": "Remote"
+      },
+      "sectors": [
+        "Finance",
+        "Healthcare",
+        "Marketing & Communications",
+        "Sales / Business Development",
+        "Sports",
+        "Technology / IT"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-20",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "At Parallel, we build AI agents that run hospitals' hardest workflows We build a platform of AI agents that take on the complex, repetitive workflows clogging hospitals, so doctors and staff can get back to patients. Our agents work directly on the systems hos…",
+      "applicationUrl": "https://www.arbeitnow.fr/jobs/companies/parallel/product-designer-paris-129513",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "a27241b0a0fd81b7",
+      "title": "Engineering Manager",
+      "company": "Parallel",
+      "employmentType": "Internship",
+      "location": {
+        "city": "Paris",
+        "region": null,
+        "country": null,
+        "workMode": "Remote"
+      },
+      "sectors": [
+        "Healthcare",
+        "Sales / Business Development",
+        "Sports",
+        "Technology / IT"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-20",
+      "reportsTo": {
+        "name": null,
+        "title": "CTO, and it will double by 2027"
+      },
+      "summary": "At Parallel, we build AI agents that run hospitals' hardest workflows We build a platform of AI agents that take on the complex, repetitive workflows clogging hospitals, so doctors and staff can get back to patients. Our agents work directly on the systems hos…",
+      "applicationUrl": "https://www.arbeitnow.fr/jobs/companies/parallel/engineering-manager-paris-461741",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "9e33ed7d284b3cf8",
+      "title": "Python Backend Engineer",
+      "company": "Teampicnic",
+      "employmentType": "Internship",
+      "location": {
+        "city": "Amsterdam",
+        "region": null,
+        "country": null,
+        "workMode": "On-site"
+      },
+      "sectors": [
+        "Humanitarian / NGO",
+        "Operations",
+        "Sports",
+        "Supply Chain",
+        "Technology / IT"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-20",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "In a nutshell As a Python engineer in our Master Data team, you’ll help move core product data from a SaaS tool to our in-house Python platform. We own the product data that much of Picnic runs on: we integrate supplier catalogues, enrich and validate informat…",
+      "applicationUrl": "https://www.arbeitnow.nl/jobs/companies/teampicnic/python-backend-engineer-amsterdam-166235",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "8653e61342660b05",
+      "title": "Site Reliability Engineer - GPU Cluster Qualification & Performance",
+      "company": "Nebius",
+      "employmentType": "Internship",
+      "location": {
+        "city": "Amsterdam",
+        "region": null,
+        "country": null,
+        "workMode": "On-site"
+      },
+      "sectors": [
+        "Humanitarian / NGO",
+        "Operations",
+        "Sales / Business Development",
+        "Sustainability / ESG",
+        "Technology / IT"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-20",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "About Nebius: Nebius is leading a new era in cloud infrastructure for the global AI economy. We are building a full-stack AI cloud platform that supports developers and enterprises from data and model training through to production deployment, without the cost…",
+      "applicationUrl": "https://www.arbeitnow.nl/jobs/companies/nebius/site-reliability-engineer-gpu-cluster-qualification-performance-amsterdam-312386",
+      "source": "Arbeitnow"
+    },
     {
       "id": "7c19ed59b283da7d",
       "title": "Solution Engineer - Vehicle OS",
