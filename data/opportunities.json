@@ -1,6 +1,6 @@
 {
   "meta": {
-    "lastUpdated": "2026-12-21T02:08:29.801908+00:00",
+    "lastUpdated": "2026-12-21T08:57:07.146314+00:00",
     "sources": [
       "Arbeitnow",
       "Remotive",
@@ -96,6 +96,883 @@
       },
       "summary": "Energy efficiency remains one of the foremost challenges in modern computing, spanning from edge IoT devices to high-performance data centers. Conventional CMOS-based architectures are approaching fundamental physical limits, while the \"memory wall\" — data tra…",
       "applicationUrl": "https://www.arbeitnow.fr/jobs/companies/centrale-lyon/centrale-lyon-post-doctoral-position-ferroelectric-based-ternary-computing-from-circuit-design-to-system-level-integration-scientific-context-ecull-55698",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "da00871fcb7f3b43",
+      "title": "Junior Product Engineer (m/w/d) TS, React, Next.js & AI 100% Remote",
+      "company": "notara GmbH",
+      "employmentType": "Full-Time",
+      "location": {
+        "city": "Berlin",
+        "region": null,
+        "country": null,
+        "workMode": "Remote"
+      },
+      "sectors": [
+        "Sales / Business Development",
+        "Technology / IT"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-21",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "notara baut die digitale Arbeitsumgebung für das deutsche Notariat. Mandanten erfassen ihre Daten online selbst, Termine werden online gebucht, und unsere KI-Assistenz Tara unterstützt das Kanzleiteam bei Rückfragen, Entwürfen und der Vorbereitung von Vorgänge…",
+      "applicationUrl": "https://www.arbeitnow.com/jobs/companies/notara-gmbh/junior-product-engineer-ts-react-nextjs-ai-100-remote-berlin-423653",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "489571859609edd6",
+      "title": "Business Consultant M365 (m/w/d)",
+      "company": "acoris AG",
+      "employmentType": "Internship",
+      "location": {
+        "city": "Darmstadt",
+        "region": null,
+        "country": null,
+        "workMode": "On-site"
+      },
+      "sectors": [
+        "Consulting",
+        "Technology / IT"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-21",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "Über acoris AG Als langjähriger, zertifizierter Microsoft-Partner sind wir Experten für die digitale Zusammenarbeit. Auf Basis von SharePoint, Teams und weiteren Microsoft-Produkten entwickeln und implementieren wir kundenspezifische Lösungen in Darmstadt. Dei…",
+      "applicationUrl": "https://www.arbeitnow.com/jobs/companies/acoris-ag/business-consultant-m365-darmstadt-454106",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "3940debca0c59b26",
+      "title": "Senior Product Manager",
+      "company": "Shopfully",
+      "employmentType": "Internship",
+      "location": {
+        "city": null,
+        "region": null,
+        "country": null,
+        "workMode": "Hybrid"
+      },
+      "sectors": [
+        "Finance",
+        "Marketing & Communications",
+        "Operations",
+        "Sales / Business Development",
+        "Technology / IT"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-21",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "We are the platform turning browsing into shopping . We connect 200 million shoppers with deals they love while boosting local sales for hundreds of top retailers and brands. We help consumers save time and money while making smart shopping decisions, and we s…",
+      "applicationUrl": "https://www.arbeitnow.com/jobs/companies/shopfully/senior-product-manager-103590",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "904a3a2056b80f88",
+      "title": "(Junior) Sales Manager - France (m/f/d)",
+      "company": "Statista",
+      "employmentType": "Internship",
+      "location": {
+        "city": "Hamburg",
+        "region": null,
+        "country": null,
+        "workMode": "Hybrid"
+      },
+      "sectors": [
+        "Data & Analytics",
+        "Marketing & Communications",
+        "Operations",
+        "Sales / Business Development"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-21",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "At Statista , we’re all about facts and data, for we are the world's leading business data platform. By providing reliable and easy-to-use data as well as various data analytics products and services, we empower people worldwide to make fact-based decisions. F…",
+      "applicationUrl": "https://www.arbeitnow.com/jobs/companies/statista/junior-sales-manager-france-hamburg-380188",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "6aac39c0bacc7ffe",
+      "title": "Data Protection & Information Security Specialist (m/f/d)",
+      "company": "Statista",
+      "employmentType": "Internship",
+      "location": {
+        "city": "Hamburg",
+        "region": null,
+        "country": null,
+        "workMode": "Hybrid"
+      },
+      "sectors": [
+        "Finance"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-21",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "Bei Statista dreht sich alles um Daten und Fakten, denn wir sind die weltweit führende Business Data Plattform. Durch die Bereitstellung verlässlicher und einfach nutzbarer Daten sowie verschiedener Datenanalyseprodukte und -dienstleistungen unterstützen wir M…",
+      "applicationUrl": "https://www.arbeitnow.com/jobs/companies/statista/data-protection-information-security-specialist-hamburg-423905",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "667188e8e4ece318",
+      "title": "Business Development Manager (m/w/d)",
+      "company": "Iwoca.co.uk",
+      "employmentType": "Internship",
+      "location": {
+        "city": "Frankfurt",
+        "region": null,
+        "country": null,
+        "workMode": "Hybrid"
+      },
+      "sectors": [
+        "Sales / Business Development",
+        "Sports"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-21",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "Business Development Manager*in für Finanzvertriebe - Business Development Deutschland Hybrid in Frankfurt am Main oder Berlin Wir suchen eine*n Business Development Manager*in Rolle & Mission: Werde Teil von iwoca und revolutioniere als Business Development M…",
+      "applicationUrl": "https://www.arbeitnow.com/jobs/companies/iwocacouk/business-development-manager-frankfurt-10580",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "28ce1c16797ab3f6",
+      "title": "Data Scientist",
+      "company": "Hawk",
+      "employmentType": "Internship",
+      "location": {
+        "city": "Munich",
+        "region": null,
+        "country": null,
+        "workMode": "Hybrid"
+      },
+      "sectors": [
+        "Data & Analytics",
+        "Finance",
+        "Technology / IT"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-21",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "About Us Hawk is the leading provider of AI-supported anti-money laundering and fraud detection technology. Banks and payment providers globally are using Hawk’s powerful combination of traditional rules and explainable AI to improve the effectiveness of their…",
+      "applicationUrl": "https://www.arbeitnow.com/jobs/companies/hawk/data-scientist-munich-378043",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "d285470a5360c41c",
+      "title": "AI & Analytics Solution Architect",
+      "company": "Jobgether",
+      "employmentType": "Internship",
+      "location": {
+        "city": "Germany",
+        "region": null,
+        "country": null,
+        "workMode": "Hybrid"
+      },
+      "sectors": [
+        "Data & Analytics",
+        "Sales / Business Development",
+        "Technology / IT"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-21",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "This position is listed on behalf of a partner company, who manages all applications and next steps. Our partner is looking for an AI & Analytics Solution Architect based in Germany (Remote). Take a leading role in shaping innovative AI and analytics solutions…",
+      "applicationUrl": "https://www.arbeitnow.com/jobs/companies/jobgether/ai-analytics-solution-architect-germany-123083",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "b176f52df6ad83e1",
+      "title": "Account Executive – French speaking",
+      "company": "Jobgether",
+      "employmentType": "Internship",
+      "location": {
+        "city": "Germany",
+        "region": null,
+        "country": null,
+        "workMode": "Remote"
+      },
+      "sectors": [
+        "Data & Analytics",
+        "Finance",
+        "Marketing & Communications",
+        "Operations",
+        "Procurement",
+        "Sales / Business Development"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-21",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "This position is listed on behalf of a partner company, who manages all applications and next steps. Our partner is looking for an Account Executive – French Speaking based in Germany (Remote). Take ownership of enterprise sales opportunities across Switzerlan…",
+      "applicationUrl": "https://www.arbeitnow.com/jobs/companies/jobgether/account-executive-french-speaking-germany-237054",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "bc821d605a2476c0",
+      "title": "(Senior) UX/UI Design",
+      "company": "Jobgether",
+      "employmentType": "Internship",
+      "location": {
+        "city": "Germany",
+        "region": null,
+        "country": null,
+        "workMode": "Remote"
+      },
+      "sectors": [
+        "Finance",
+        "Marketing & Communications",
+        "Sales / Business Development",
+        "Sustainability / ESG",
+        "Technology / IT"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-21",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "This position is listed on behalf of a partner company, who manages all applications and next steps. Our partner is looking for a (Senior) UX/UI Designer based in Germany. In this role, you will shape engaging, user-centered digital experiences across complex …",
+      "applicationUrl": "https://www.arbeitnow.com/jobs/companies/jobgether/senior-ux-ui-design-germany-212028",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "d6ba48c7dd00b328",
+      "title": "Product Manager - B2B SaaS (Martech) - Europe",
+      "company": "Insider One",
+      "employmentType": "Internship",
+      "location": {
+        "city": "Berlin",
+        "region": null,
+        "country": "Germany",
+        "workMode": "On-site"
+      },
+      "sectors": [
+        "Marketing & Communications",
+        "Sales / Business Development",
+        "Technology / IT"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-21",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "Before jumping into all the information about the role and what you can bring to the table, let us introduce ourselves real quick. About us Insider One is the #1 platform that brings everything marketing and customer engagement teams need in one place so they …",
+      "applicationUrl": "https://www.arbeitnow.com/jobs/companies/insider-one/product-manager-b2b-saas-martech-europe-berlin-germany-175710",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "9eaab9f95e01729d",
+      "title": "Enterprise Account Executive - DACH",
+      "company": "Insider One",
+      "employmentType": "Internship",
+      "location": {
+        "city": "Berlin",
+        "region": null,
+        "country": "Germany",
+        "workMode": "On-site"
+      },
+      "sectors": [
+        "Marketing & Communications",
+        "Sales / Business Development",
+        "Technology / IT"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-21",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "Before jumping into all the information about the role and what you can bring to the table, let us introduce ourselves real quick. About us Insider One is the #1 platform that brings everything marketing and customer engagement teams need in one place so they …",
+      "applicationUrl": "https://www.arbeitnow.com/jobs/companies/insider-one/enterprise-account-executive-dach-berlin-germany-216591",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "d4e43464deb94389",
+      "title": "Internal Recruiter, London, UK",
+      "company": "Emagine",
+      "employmentType": "Internship",
+      "location": {
+        "city": "London",
+        "region": null,
+        "country": null,
+        "workMode": "Remote"
+      },
+      "sectors": [
+        "Consulting",
+        "Finance",
+        "Marketing & Communications",
+        "Policy / Government",
+        "Sales / Business Development",
+        "Technology / IT"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-21",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "The role: At emagine, we’re leading the charge to professionalise talent acquisition. Internally at emagine, you will gain unparalleled training and career development in a fantastic culture setting to drive the continued success of those around you through co…",
+      "applicationUrl": "https://www.arbeitnow.co.uk/jobs/companies/emagine/internal-recruiter-london-uk-432515",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "39a4900d6f641f3d",
+      "title": "Quality Assurance Technician - THG Manufacturing",
+      "company": "Thehutgroup",
+      "employmentType": "Internship",
+      "location": {
+        "city": "Warrington",
+        "region": null,
+        "country": null,
+        "workMode": "On-site"
+      },
+      "sectors": [
+        "Finance",
+        "International Development",
+        "Marketing & Communications",
+        "Operations",
+        "Sports",
+        "Supply Chain"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-21",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "About THG We are THG, a global ecommerce group on a mission to be the global online leader in beauty and sports nutrition. Our portfolio of leading retailers and brands such as LOOKFANTASTIC, Myprotein, ESPA, Perricone MD, and Cult Beauty form our two core bus…",
+      "applicationUrl": "https://www.arbeitnow.co.uk/jobs/companies/thehutgroup/quality-assurance-technician-thg-manufacturing-warrington-423712",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "d5e04df53e02d713",
+      "title": "Data Scientist",
+      "company": "Hawk",
+      "employmentType": "Internship",
+      "location": {
+        "city": "London",
+        "region": null,
+        "country": null,
+        "workMode": "Hybrid"
+      },
+      "sectors": [
+        "Data & Analytics",
+        "Finance",
+        "Technology / IT"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-21",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "About Us Hawk is the leading provider of AI-supported anti-money laundering and fraud detection technology. Banks and payment providers globally are using Hawk’s powerful combination of traditional rules and explainable AI to improve the effectiveness of their…",
+      "applicationUrl": "https://www.arbeitnow.co.uk/jobs/companies/hawk/data-scientist-london-28035",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "21142fe109bec0a0",
+      "title": "Full Stack Engineer",
+      "company": "Kpler",
+      "employmentType": "Internship",
+      "location": {
+        "city": "United Kingdom",
+        "region": null,
+        "country": null,
+        "workMode": "On-site"
+      },
+      "sectors": [
+        "Finance",
+        "Operations",
+        "Technology / IT"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-21",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "At Kpler, we are dedicated to helping our clients navigate complex markets with ease. By simplifying global trade information and providing valuable insights, we empower organisations to make informed decisions in commodities, energy, and maritime sectors. Sin…",
+      "applicationUrl": "https://www.arbeitnow.co.uk/jobs/companies/kpler/full-stack-engineer-united-kingdom-387817",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "1b754b2db4516afd",
+      "title": "Senior Product Manager",
+      "company": "Shopfully",
+      "employmentType": "Internship",
+      "location": {
+        "city": null,
+        "region": null,
+        "country": null,
+        "workMode": "Hybrid"
+      },
+      "sectors": [
+        "Finance",
+        "Marketing & Communications",
+        "Operations",
+        "Sales / Business Development",
+        "Technology / IT"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-21",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "We are the platform turning browsing into shopping . We connect 200 million shoppers with deals they love while boosting local sales for hundreds of top retailers and brands. We help consumers save time and money while making smart shopping decisions, and we s…",
+      "applicationUrl": "https://www.arbeitnow.fr/jobs/companies/shopfully/senior-product-manager-353015",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "1adf889467337ac2",
+      "title": "Account Executive, Expansion, Mid-Market",
+      "company": "Jobgether",
+      "employmentType": "Internship",
+      "location": {
+        "city": "France",
+        "region": null,
+        "country": null,
+        "workMode": "Remote"
+      },
+      "sectors": [
+        "Marketing & Communications",
+        "Procurement",
+        "Sales / Business Development"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-21",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "This position is listed on behalf of a partner company, who manages all applications and next steps. Our partner is looking for an Account Executive, Expansion, Mid-Market based in France. Join a fast-growing global technology environment transforming how busi…",
+      "applicationUrl": "https://www.arbeitnow.fr/jobs/companies/jobgether/account-executive-expansion-mid-market-france-68313",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "24429714fe707aca",
+      "title": "(Senior) Project Manager - Internal Medicine",
+      "company": "Jobgether",
+      "employmentType": "Internship",
+      "location": {
+        "city": "France",
+        "region": null,
+        "country": null,
+        "workMode": "Remote"
+      },
+      "sectors": [
+        "Biology & Life Sciences",
+        "Healthcare",
+        "Operations",
+        "Sales / Business Development"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-21",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "This position is listed on behalf of a partner company, who manages all applications and next steps. Our partner is looking for a (Senior) Project Manager - Internal Medicine based in France. Take the lead in delivering complex, international clinical research…",
+      "applicationUrl": "https://www.arbeitnow.fr/jobs/companies/jobgether/senior-project-manager-internal-medicine-france-399075",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "bb06a0ff62fdf620",
+      "title": "Senior Solutions Consultant",
+      "company": "DiliTrust",
+      "employmentType": "Full-Time",
+      "location": {
+        "city": "Paris - La Défense",
+        "region": null,
+        "country": null,
+        "workMode": "Remote"
+      },
+      "sectors": [
+        "Consulting",
+        "Policy / Government",
+        "Sales / Business Development",
+        "Technology / IT"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-21",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "Want to join a hyper-growth scale-up? 🚀 For over 20 years, DiliTrust has been digitalizing the legal departments of the world's largest companies. No more contracts scattered across folders, litigation tracked on spreadsheets, or general meetings managed by ha…",
+      "applicationUrl": "https://www.arbeitnow.fr/jobs/companies/dilitrust/senior-solutions-consultant-paris-la-defense-118209",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "42fa52f10206b1bd",
+      "title": "Junior Data & Automation Engineer",
+      "company": "Pigment",
+      "employmentType": "Internship",
+      "location": {
+        "city": "Paris",
+        "region": null,
+        "country": null,
+        "workMode": "Remote"
+      },
+      "sectors": [
+        "Data & Analytics",
+        "Finance",
+        "Marketing & Communications",
+        "Operations",
+        "Sales / Business Development",
+        "Supply Chain",
+        "Technology / IT"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-21",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "Join Pigment: The AI Platform Redefining Business Planning Pigment is the AI-powered business planning and performance management platform built for agility and scale. We connect people, data, and processes in one intuitive platform, with AI agents that work a…",
+      "applicationUrl": "https://www.arbeitnow.fr/jobs/companies/pigment/junior-data-automation-engineer-paris-56956",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "c1d058a6c68445cb",
+      "title": "Internship - Software Engineer (Back, Fullstack)",
+      "company": "Pigment",
+      "employmentType": "Internship",
+      "location": {
+        "city": "Paris",
+        "region": null,
+        "country": null,
+        "workMode": "Hybrid"
+      },
+      "sectors": [
+        "Finance",
+        "Technology / IT"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-21",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "Join Pigment: Transforming Business Planning and Performance with AI Pigment is the AI-powered business planning and performance management platform built for agility and scale. We connect people, data, and processes in one intuitive platform, with AI agents t…",
+      "applicationUrl": "https://www.arbeitnow.fr/jobs/companies/pigment/internship-software-engineer-back-fullstack-paris-265598",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "68ba97037ec17473",
+      "title": "Data Scientist Internship",
+      "company": "Pigment",
+      "employmentType": "Internship",
+      "location": {
+        "city": "Paris",
+        "region": null,
+        "country": null,
+        "workMode": "Hybrid"
+      },
+      "sectors": [
+        "Data & Analytics",
+        "Finance",
+        "Sales / Business Development",
+        "Technology / IT"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-21",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "Join Pigment: The AI Platform Redefining Business Planning Pigment is a business planning platform that helps companies bring their data and teams together to make decisions. Finance, HR, sales, and other teams use it to build models that connect business data…",
+      "applicationUrl": "https://www.arbeitnow.fr/jobs/companies/pigment/data-scientist-internship-paris-43380",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "718e88e947e84b56",
+      "title": "Talent Acquisition Specialist",
+      "company": "MARGO",
+      "employmentType": "Internship",
+      "location": {
+        "city": "Paris",
+        "region": null,
+        "country": null,
+        "workMode": "On-site"
+      },
+      "sectors": [
+        "Consulting"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-21",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "MARGO MARGO est une société de consulting en Data, IA et Ingénierie logicielle créée en 2005. Présente en France et à l’international, nous réunissons les meilleurs experts pour répondre aux missions techniques les plus intéressantes auprès des clients les plu…",
+      "applicationUrl": "https://www.arbeitnow.fr/jobs/companies/margo/talent-acquisition-specialist-paris-62447",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "b46963eb6bc34dad",
+      "title": "Responsable de compte | Business Developer Senior",
+      "company": "MARGO",
+      "employmentType": "Internship",
+      "location": {
+        "city": "Paris",
+        "region": null,
+        "country": null,
+        "workMode": "On-site"
+      },
+      "sectors": [
+        "Consulting",
+        "Sales / Business Development",
+        "Sports",
+        "Technology / IT"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-21",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "REJOINDRE MARGO MARGO est une société de consulting en Data, IA et Ingénierie logicielle créée en 2005. Présente en France et à l’international, nous réunissons les meilleurs experts pour répondre aux missions techniques les plus intéressantes auprès des clien…",
+      "applicationUrl": "https://www.arbeitnow.fr/jobs/companies/margo/responsable-de-compte-business-developer-senior-paris-464756",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "064f2f9112f021fb",
+      "title": "Lead IA Engineer | Practice IA",
+      "company": "MARGO",
+      "employmentType": "Internship",
+      "location": {
+        "city": "Paris",
+        "region": null,
+        "country": null,
+        "workMode": "On-site"
+      },
+      "sectors": [
+        "Consulting",
+        "Data & Analytics",
+        "Finance",
+        "Technology / IT"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-21",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "Qui sommes nous ? Chez MARGO, nos consultants travaillent sur ce qui compte vraiment : des projets complexes qui allient challenge intellectuel et impact business réel. C’est pourquoi nous accompagnons les plus grands acteurs de la finance, de l’industrie et d…",
+      "applicationUrl": "https://www.arbeitnow.fr/jobs/companies/margo/lead-ia-engineer-practice-ia-paris-389356",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "22cc04314888620c",
+      "title": "Architecte Solutions Data & IA | Practice IA",
+      "company": "MARGO",
+      "employmentType": "Internship",
+      "location": {
+        "city": "Paris",
+        "region": null,
+        "country": null,
+        "workMode": "On-site"
+      },
+      "sectors": [
+        "Consulting",
+        "Data & Analytics",
+        "Finance",
+        "Technology / IT"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-21",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "Qui sommes-nous ? Chez MARGO, nos consultants travaillent sur ce qui compte vraiment : des projets complexes qui allient challenge intellectuel et impact business réel. C’est pourquoi nous accompagnons les plus grands acteurs de la finance, de l’industrie et d…",
+      "applicationUrl": "https://www.arbeitnow.fr/jobs/companies/margo/architecte-solutions-data-ia-practice-ia-paris-474098",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "6b44477e47732282",
+      "title": "Solutions Engineer intern",
+      "company": "Bigblue",
+      "employmentType": "Internship",
+      "location": {
+        "city": "Paris",
+        "region": null,
+        "country": null,
+        "workMode": "On-site"
+      },
+      "sectors": [
+        "Marketing & Communications",
+        "Operations",
+        "Sales / Business Development",
+        "Supply Chain",
+        "Technology / IT"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-21",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "📍 Paris | 6-month Internship (starting in January or March) | Fluent 🇫🇷 & 🇬🇧 E-commerce is booming — but independent brands still struggle to match the seamless logistics of giants like Amazon. At Bigblue , we're on a mission to change that. We help brands by …",
+      "applicationUrl": "https://www.arbeitnow.fr/jobs/companies/bigblue/solutions-engineer-intern-paris-304655",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "e0ca0d5b9db9e733",
+      "title": "Software Engineer Intern",
+      "company": "Bigblue",
+      "employmentType": "Internship",
+      "location": {
+        "city": "Paris",
+        "region": null,
+        "country": null,
+        "workMode": "On-site"
+      },
+      "sectors": [
+        "Finance",
+        "Sales / Business Development",
+        "Technology / IT"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-21",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "📍Paris | CDI | Français 🇫🇷 & Anglais 🇬🇧 courants requis Le e-commerce explose — mais les marques indépendantes galèrent encore à offrir une logistique aussi fluide que celle d’Amazon. Chez Bigblue, on veut changer ça. Notre mission : aider les marques à scaler…",
+      "applicationUrl": "https://www.arbeitnow.fr/jobs/companies/bigblue/software-engineer-intern-paris-420568",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "632e3fc98e7455de",
+      "title": "Senior Infrastructure Solutions Architect",
+      "company": "Diabolocom",
+      "employmentType": "Internship",
+      "location": {
+        "city": "Paris",
+        "region": null,
+        "country": null,
+        "workMode": "Hybrid"
+      },
+      "sectors": [
+        "Marketing & Communications",
+        "Operations",
+        "Sales / Business Development",
+        "Supply Chain",
+        "Technology / IT"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-21",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "Diabolocom is a leading European sovereign cloud contact center (CCaaS) and customer experience platform, trusted by more than 400 companies across 60+ countries for business-critical customer operations. Our technology combines proprietary AI, a private cloud…",
+      "applicationUrl": "https://www.arbeitnow.fr/jobs/companies/diabolocom/senior-infrastructure-solutions-architect-paris-83386",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "ec046920abfbf233",
+      "title": "Adoption Specialist - Infrastructure & Agentic",
+      "company": "Jobgether",
+      "employmentType": "Internship",
+      "location": {
+        "city": "Switzerland",
+        "region": null,
+        "country": null,
+        "workMode": "Hybrid"
+      },
+      "sectors": [
+        "Technology / IT"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-21",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "This position is listed on behalf of a partner company, who manages all applications and next steps. Our partner is looking for an Adoption Specialist - Infrastructure & Agentic based in Switzerland . The Adoption Specialist - Infrastructure & Agentic will pla…",
+      "applicationUrl": "https://www.arbeitnow.ch/jobs/companies/jobgether/adoption-specialist-infrastructure-agentic-switzerland-435469",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "6b65aa6a6f92810d",
+      "title": "Front-end Developer",
+      "company": "Mendix",
+      "employmentType": "Full-Time",
+      "location": {
+        "city": "Rotterdam",
+        "region": null,
+        "country": null,
+        "workMode": "Hybrid"
+      },
+      "sectors": [
+        "Sales / Business Development",
+        "Technology / IT"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-21",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "About Us Mendix part of the Siemens Intelligence Center X (ICX) portfolio is the leading agentic application development platform. One platform to build the workflows, agents and applications your hybrid workforce runs on. Modernize what you already run, build…",
+      "applicationUrl": "https://www.arbeitnow.nl/jobs/companies/mendix/front-end-developer-rotterdam-183036",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "2ca26a1a60bda056",
+      "title": "Account Executive, Expansion, Mid-Market",
+      "company": "Jobgether",
+      "employmentType": "Internship",
+      "location": {
+        "city": "Netherlands",
+        "region": null,
+        "country": null,
+        "workMode": "Remote"
+      },
+      "sectors": [
+        "Marketing & Communications",
+        "Procurement",
+        "Sales / Business Development"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-21",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "This position is listed on behalf of a partner company, who manages all applications and next steps. Our partner is looking for an Account Executive, Expansion, Mid-Market based in Netherlands. Join a fast-growing global technology environment transforming how…",
+      "applicationUrl": "https://www.arbeitnow.nl/jobs/companies/jobgether/account-executive-expansion-mid-market-netherlands-242797",
       "source": "Arbeitnow"
     },
     {
@@ -2506,31 +3383,6 @@
       "source": "Arbeitnow"
     },
     {
-      "id": "da00871fcb7f3b43",
-      "title": "Junior Product Engineer (m/w/d) TS, React, Next.js & AI 100% Remote",
-      "company": "notara GmbH",
-      "employmentType": "Full-Time",
-      "location": {
-        "city": "Berlin",
-        "region": null,
-        "country": null,
-        "workMode": "Remote"
-      },
-      "sectors": [
-        "Sales / Business Development",
-        "Technology / IT"
-      ],
-      "deadline": null,
-      "postedDate": "2026-12-20",
-      "reportsTo": {
-        "name": null,
-        "title": null
-      },
-      "summary": "notara baut die digitale Arbeitsumgebung für das deutsche Notariat. Mandanten erfassen ihre Daten online selbst, Termine werden online gebucht, und unsere KI-Assistenz Tara unterstützt das Kanzleiteam bei Rückfragen, Entwürfen und der Vorbereitung von Vorgänge…",
-      "applicationUrl": "https://www.arbeitnow.com/jobs/companies/notara-gmbh/junior-product-engineer-ts-react-nextjs-ai-100-remote-berlin-423653",
-      "source": "Arbeitnow"
-    },
-    {
       "id": "d8173eadc385bc66",
       "title": "NÜRNBERG - Standortleitung (m/w/d)",
       "company": "Roadsurfer",
@@ -3079,6 +3931,153 @@
       },
       "summary": "At Feedzai, we're building a world of safer money. A world where financial institutions move faster than criminals. Where the payments that fund real lives through salaries, savings, and businesses are protected in real time. We use trusted AI to detect and pr…",
       "applicationUrl": "https://remoteOK.com/remote-jobs/remote-engineering-manager-performance-reliability-feedzai-1139297",
+      "source": "Remote OK"
+    },
+    {
+      "id": "9c300255040c2b15",
+      "title": "Manager, Quality Assurance",
+      "company": "Gilead",
+      "employmentType": "Internship",
+      "location": {
+        "city": "US Only",
+        "region": null,
+        "country": null,
+        "workMode": "On-site"
+      },
+      "sectors": [
+        "Technology / IT"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-20",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "Weâre here for one reason and one reason only â to cure cancer. Every moment is dedicated to developing treatments and every action moves us one step closer to our goal. Weâve made incredible scientific breakthroughs and our pioneering personalized CAR T…",
+      "applicationUrl": "https://remoteOK.com/remote-jobs/remote-manager-quality-assurance-gilead-1139316",
+      "source": "Remote OK"
+    },
+    {
+      "id": "4d02ea4465b40417",
+      "title": "Senior Specialist Legal Editor, Â Capital Markets & Corporate Governance (Startups)",
+      "company": "Thomson Reuters",
+      "employmentType": "Internship",
+      "location": {
+        "city": "US Only",
+        "region": null,
+        "country": null,
+        "workMode": "On-site"
+      },
+      "sectors": [
+        "Consulting",
+        "Finance",
+        "Healthcare",
+        "Marketing & Communications",
+        "Operations",
+        "Policy / Government",
+        "Sales / Business Development",
+        "Sustainability / ESG",
+        "Technology / IT"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-20",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "Senior Specialist Legal Editor, Â Capital Markets & Corporate Governance (Startups) Role Summary: We are seeking an experienced capital markets lawyer with significant experience advising startups to join Practical Lawâs Capital Markets & Corporate Governanc…",
+      "applicationUrl": "https://remoteOK.com/remote-jobs/remote-senior-specialist-legal-editor-capital-markets-corporate-governance-startups-thomson-reuters-1139310",
+      "source": "Remote OK"
+    },
+    {
+      "id": "c6435014be883c37",
+      "title": "Senior Specialist Legal Editor, Corp & M&A (Private Equity)",
+      "company": "Thomson Reuters",
+      "employmentType": "Internship",
+      "location": {
+        "city": "US Only",
+        "region": null,
+        "country": null,
+        "workMode": "On-site"
+      },
+      "sectors": [
+        "Consulting",
+        "Finance",
+        "Healthcare",
+        "Marketing & Communications",
+        "Operations",
+        "Policy / Government",
+        "Sales / Business Development",
+        "Sustainability / ESG",
+        "Technology / IT"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-20",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "Senior Specialist Legal Editor, Corp & M&A (Private Equity) Role Summary: We are seeking an experienced Private Equity lawyer to join the Practical Law Corporate and M&A team in the United States. About Practical Law: Practical Law is a leading online know-how…",
+      "applicationUrl": "https://remoteOK.com/remote-jobs/remote-senior-specialist-legal-editor-corp-ma-private-equity-thomson-reuters-1139309",
+      "source": "Remote OK"
+    },
+    {
+      "id": "f7136d1299be2a9a",
+      "title": "Assistant General Counsel",
+      "company": "Thomson Reuters",
+      "employmentType": "Internship",
+      "location": {
+        "city": "Europe",
+        "region": null,
+        "country": null,
+        "workMode": "On-site"
+      },
+      "sectors": [
+        "Consulting",
+        "Finance",
+        "Marketing & Communications",
+        "Operations",
+        "Policy / Government",
+        "Sales / Business Development",
+        "Supply Chain",
+        "Sustainability / ESG",
+        "Technology / IT"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-20",
+      "reportsTo": {
+        "name": null,
+        "title": "Chief Privacy Officer, this senior leadership role will be integral to advancing Thomson Reuters' gl"
+      },
+      "summary": "Job Description Thomson Reuters is seeking an experienced, commercially minded, and people-focusedÂ Assistant General Counsel Â to join our Legal & Privacy function. Reporting directly to the Chief Privacy Officer, this senior leadership role will be integral …",
+      "applicationUrl": "https://remoteOK.com/remote-jobs/remote-assistant-general-counsel-thomson-reuters-1139308",
+      "source": "Remote OK"
+    },
+    {
+      "id": "52d6afe0dfaae417",
+      "title": "Regional Sales Manager - Public Sector, QLD (Remote, AUS)",
+      "company": "CrowdStrike",
+      "employmentType": "Internship",
+      "location": {
+        "city": "Oceania",
+        "region": null,
+        "country": null,
+        "workMode": "Remote"
+      },
+      "sectors": [
+        "Humanitarian / NGO",
+        "Marketing & Communications",
+        "Sales / Business Development",
+        "Technology / IT"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-20",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "As a global leader in cybersecurity, CrowdStrike protects the people, processes and technologies that drive modern organizations. Since 2011, our mission hasnât changed â weâre here to stop breaches, and weâve redefined modern security with the worldâ…",
+      "applicationUrl": "https://remoteOK.com/remote-jobs/remote-regional-sales-manager-public-sector-qld-remote-aus-crowdstrike-1139303",
       "source": "Remote OK"
     },
     {
