@@ -1,6 +1,6 @@
 {
   "meta": {
-    "lastUpdated": "2026-12-20T22:25:29.999506+00:00",
+    "lastUpdated": "2026-12-21T02:08:29.801908+00:00",
     "sources": [
       "Arbeitnow",
       "Remotive",
@@ -8,6 +8,96 @@
     ]
   },
   "jobs": [
+    {
+      "id": "a7458431813cc03e",
+      "title": "Enterprise Account Executive - FR/BNL/SE (m/f/x)",
+      "company": "Makersite GmbH",
+      "employmentType": "Internship",
+      "location": {
+        "city": "Remote job",
+        "region": null,
+        "country": null,
+        "workMode": "Remote"
+      },
+      "sectors": [
+        "Consulting",
+        "Data & Analytics",
+        "Finance",
+        "Operations",
+        "Procurement",
+        "Sales / Business Development",
+        "Supply Chain",
+        "Sustainability / ESG",
+        "Technology / IT"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-21",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "Account Executive (m/f/x) (French Speaking) Location: EU (Remote) Comp: 120k EUR base Territories: France / Benelux / Southern Europe Who You’ll Work For: At Makersite, we're pioneering the future of sustainable product development and digital collaboration. A…",
+      "applicationUrl": "https://www.arbeitnow.com/jobs/companies/makersite-gmbh/remote-enterprise-account-executive-fr-bnl-se-berlin-326402",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "3b75fbc0c19c47d0",
+      "title": "Enterprise Account Executive - UKI/Nordics (m/f/x)",
+      "company": "Makersite GmbH",
+      "employmentType": "Internship",
+      "location": {
+        "city": "Remote job",
+        "region": null,
+        "country": null,
+        "workMode": "Remote"
+      },
+      "sectors": [
+        "Consulting",
+        "Data & Analytics",
+        "Finance",
+        "Operations",
+        "Procurement",
+        "Sales / Business Development",
+        "Supply Chain",
+        "Sustainability / ESG",
+        "Technology / IT"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-21",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "Account Executive (m/f/x) (English Speaking) Location: EU (Remote) Comp: 120k EUR base Territories: UKI/Nordics Who You’ll Work For : At Makersite, we're pioneering the future of sustainable product development and digital collaboration. As a leading platform …",
+      "applicationUrl": "https://www.arbeitnow.com/jobs/companies/makersite-gmbh/remote-enterprise-account-executive-uki-nordics-berlin-487260",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "b91b3f8720bbdfe7",
+      "title": "CENTRALE LYON - Post-Doctoral Position Ferroelectric-Based Ternary Computing: From Circuit Design to System-Level Integration Scientific Context",
+      "company": "CENTRALE LYON",
+      "employmentType": "Internship",
+      "location": {
+        "city": "Ecully",
+        "region": null,
+        "country": "France",
+        "workMode": "On-site"
+      },
+      "sectors": [
+        "Finance",
+        "Operations",
+        "Technology / IT"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-21",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "Energy efficiency remains one of the foremost challenges in modern computing, spanning from edge IoT devices to high-performance data centers. Conventional CMOS-based architectures are approaching fundamental physical limits, while the \"memory wall\" — data tra…",
+      "applicationUrl": "https://www.arbeitnow.fr/jobs/companies/centrale-lyon/centrale-lyon-post-doctoral-position-ferroelectric-based-ternary-computing-from-circuit-design-to-system-level-integration-scientific-context-ecull-55698",
+      "source": "Arbeitnow"
+    },
     {
       "id": "42f6b66aa53a2bb2",
       "title": "Staff AI Engineer, Grafana AI/ML | Germany | Remote",
@@ -2414,6 +2504,582 @@
       "summary": "At Swile, we believe that good products can help reduce friction in daily professional life and boost employee satisfaction. Today, we provide innovative solutions in various areas such as Fintech, Travel, HR, and Employee Benefits to more than 5.5 million use…",
       "applicationUrl": "https://www.arbeitnow.fr/jobs/companies/swile/senior-salesforce-developer-montpellier-montpellier-france-248159",
       "source": "Arbeitnow"
+    },
+    {
+      "id": "da00871fcb7f3b43",
+      "title": "Junior Product Engineer (m/w/d) TS, React, Next.js & AI 100% Remote",
+      "company": "notara GmbH",
+      "employmentType": "Full-Time",
+      "location": {
+        "city": "Berlin",
+        "region": null,
+        "country": null,
+        "workMode": "Remote"
+      },
+      "sectors": [
+        "Sales / Business Development",
+        "Technology / IT"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-20",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "notara baut die digitale Arbeitsumgebung für das deutsche Notariat. Mandanten erfassen ihre Daten online selbst, Termine werden online gebucht, und unsere KI-Assistenz Tara unterstützt das Kanzleiteam bei Rückfragen, Entwürfen und der Vorbereitung von Vorgänge…",
+      "applicationUrl": "https://www.arbeitnow.com/jobs/companies/notara-gmbh/junior-product-engineer-ts-react-nextjs-ai-100-remote-berlin-423653",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "d8173eadc385bc66",
+      "title": "NÜRNBERG - Standortleitung (m/w/d)",
+      "company": "Roadsurfer",
+      "employmentType": "Internship",
+      "location": {
+        "city": "Nürnberg",
+        "region": null,
+        "country": null,
+        "workMode": "On-site"
+      },
+      "sectors": [
+        "Healthcare",
+        "Sports",
+        "Sustainability / ESG"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-20",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "Du willst als Standortleitung richtig etwas bewegen, und das in einer Branche, die nach Urlaub klingt? Als Station Manager bei roadsurfer in Nürnberg führst du dein eigenes Team, hältst unsere Camper-Flotte in Topform und schickst jeden Tag Menschen auf ihren …",
+      "applicationUrl": "https://www.arbeitnow.com/jobs/companies/roadsurfer/nurnberg-standortleitung-furth-194450",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "7580f6785a274d21",
+      "title": "NÜRNBERG - Station Manager (m/w/d)",
+      "company": "Roadsurfer",
+      "employmentType": "Internship",
+      "location": {
+        "city": "Nürnberg",
+        "region": null,
+        "country": null,
+        "workMode": "On-site"
+      },
+      "sectors": [
+        "Healthcare",
+        "Sports",
+        "Sustainability / ESG"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-20",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "Du willst als Standortleitung richtig etwas bewegen, und das in einer Branche, die nach Urlaub klingt? Als Station Manager bei roadsurfer in Nürnberg führst du dein eigenes Team, hältst unsere Camper-Flotte in Topform und schickst jeden Tag Menschen auf ihren …",
+      "applicationUrl": "https://www.arbeitnow.com/jobs/companies/roadsurfer/nurnberg-station-manager-furth-381863",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "ec98142d9bdb5cb9",
+      "title": "Account Executive - KMU (all genders)",
+      "company": "Integral De",
+      "employmentType": "Internship",
+      "location": {
+        "city": "Berlin",
+        "region": null,
+        "country": null,
+        "workMode": "On-site"
+      },
+      "sectors": [
+        "Sales / Business Development",
+        "Sports",
+        "Technology / IT"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-20",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "Mission Integral wurde im Oktober 2024 gegründet und ist bereits eines der am schnellsten wachsenden Startups in Deutschland. Wir entwickeln die führende KI-native Plattform für Buchhaltung, Lohnabrechnung und Steuern für europäische KMU – und wir suchen die k…",
+      "applicationUrl": "https://www.arbeitnow.com/jobs/companies/integral-de/account-executive-kmu-all-genders-berlin-468651",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "3498c5474b6d2239",
+      "title": "Technical SAP Enterprise Architect (w/m/d)",
+      "company": "Westernacher",
+      "employmentType": "Internship",
+      "location": {
+        "city": "Heidelberg",
+        "region": null,
+        "country": "Germany",
+        "workMode": "On-site"
+      },
+      "sectors": [
+        "Consulting",
+        "Sales / Business Development",
+        "Technology / IT"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-20",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "Als Technical Enterprise Architect bei Westernacher sind Sie strategischer Sparringspartner für unsere Kunden bei der Planung und Umsetzung anspruchsvoller SAP‑S/4HANA‑Transformationen. Sie verbinden architektonische Exzellenz mit methodischem Vorgehen und unt…",
+      "applicationUrl": "https://www.arbeitnow.com/jobs/companies/westernacher/technical-sap-enterprise-architect-heidelberg-germany-349397",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "a52402e8542c187f",
+      "title": "Solution Architect SAP EWM (m/f/d)",
+      "company": "Westernacher",
+      "employmentType": "Internship",
+      "location": {
+        "city": "Heidelberg",
+        "region": null,
+        "country": "Germany",
+        "workMode": "Hybrid"
+      },
+      "sectors": [
+        "Consulting",
+        "Sales / Business Development",
+        "Supply Chain"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-20",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "Join Westernacher Consulting as a Solution Architect SAP EWM and help customers shape and deliver complex SAP warehouse and supply chain transformations. You will combine deep SAP EWM and warehouse logistics expertise with end-to-end solution architecture, wor…",
+      "applicationUrl": "https://www.arbeitnow.com/jobs/companies/westernacher/solution-architect-sap-ewm-heidelberg-germany-65030",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "2d07960c79fa0dde",
+      "title": "Senior SAP Master Data Management Consultant (m/w/d)",
+      "company": "Westernacher",
+      "employmentType": "Internship",
+      "location": {
+        "city": "Heidelberg",
+        "region": null,
+        "country": "Germany",
+        "workMode": "Hybrid"
+      },
+      "sectors": [
+        "Consulting"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-20",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "Join Westernacher Consulting as a Senior SAP Master Data Management Consultant (f/m/d) and help clients build the data foundation for successful SAP S/4HANA transformations. You will shape master data strategies, lead key workstreams and guide clients through …",
+      "applicationUrl": "https://www.arbeitnow.com/jobs/companies/westernacher/senior-sap-master-data-management-consultant-heidelberg-germany-92620",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "728f819f2b8c250e",
+      "title": "Security Engineer (EU Remote)",
+      "company": "Gurobioptimization",
+      "employmentType": "Full-Time",
+      "location": {
+        "city": "Germany",
+        "region": null,
+        "country": null,
+        "workMode": "Remote"
+      },
+      "sectors": [
+        "Finance",
+        "Technology / IT"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-20",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "At Gurobi Optimization, we're on a mission! A mission that focuses on mathematical optimization. We empower our customers to expand their use of mathematical optimization technology in order to make smarter decisions and solve some of the world's toughest and …",
+      "applicationUrl": "https://www.arbeitnow.com/jobs/companies/gurobioptimization/security-engineer-eu-remote-germany-137267",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "ab32c0b9f453bb01",
+      "title": "Working Student - Talent Acquisition",
+      "company": "Netlight",
+      "employmentType": "Internship",
+      "location": {
+        "city": "Hamburg",
+        "region": null,
+        "country": null,
+        "workMode": "On-site"
+      },
+      "sectors": [
+        "Consulting",
+        "Sales / Business Development"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-20",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "Please read the required qualifications carefully and note that full business-level fluency in German & English is a requirement. Your role The industry is referring to a \"war for talent\". There has never been a time when the right people were more in demand a…",
+      "applicationUrl": "https://www.arbeitnow.com/jobs/companies/netlight/working-student-talent-acquisition-hamburg-161661",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "b840bdab2c770b1a",
+      "title": "Backend Developer (Java/Spring Boot, AWS) – Internal (m/f/d) | Munich | Hybrid",
+      "company": "Netlight",
+      "employmentType": "Internship",
+      "location": {
+        "city": "Munich",
+        "region": null,
+        "country": null,
+        "workMode": "Hybrid"
+      },
+      "sectors": [
+        "Consulting",
+        "Operations",
+        "Technology / IT"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-20",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "YOUR ROLE You want to help us modernize and create the services our colleagues rely on and you like to see immediate impact across Netlight’s operations? Join our international Tech organization and help build the internal products thousands of colleagues work…",
+      "applicationUrl": "https://www.arbeitnow.com/jobs/companies/netlight/backend-developer-java-spring-boot-aws-internal-munich-hybrid-218480",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "229ab59123456a9f",
+      "title": "IT Infrastructure Engineer",
+      "company": "Frontier",
+      "employmentType": "Internship",
+      "location": {
+        "city": "Cambridge / Hybrid",
+        "region": null,
+        "country": null,
+        "workMode": "Hybrid"
+      },
+      "sectors": [
+        "Healthcare",
+        "Operations",
+        "Technology / IT"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-20",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "Frontier is an independent video game developer and publisher, crafting immersive gaming experiences with fun gameplay and unparalleled artistic quality. Renowned for its iconic creative management simulation games, Frontier captivates players worldwide with i…",
+      "applicationUrl": "https://www.arbeitnow.co.uk/jobs/companies/frontier/it-infrastructure-engineer-cambridge-hybrid-196602",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "eb81866aee0e34f2",
+      "title": "Senior Product Designer",
+      "company": "Theodo",
+      "employmentType": "Internship",
+      "location": {
+        "city": "London",
+        "region": null,
+        "country": null,
+        "workMode": "Hybrid"
+      },
+      "sectors": [
+        "Operations",
+        "Policy / Government",
+        "Sales / Business Development",
+        "Technology / IT"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-20",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "Senior Product Designer LONDON / PRODUCT & DESIGN / FULL-TIME Theodo UK builds digital products with cross-functional teams of engineers and product managers embedded directly with clients. Until now, design support mostly came from other entities in the Theod…",
+      "applicationUrl": "https://www.arbeitnow.co.uk/jobs/companies/theodo/senior-product-designer-london-63930",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "c1f067f92695cf9d",
+      "title": "Full Stack Engineer - London - Theodo UK",
+      "company": "Theodo",
+      "employmentType": "Full-Time",
+      "location": {
+        "city": "London",
+        "region": null,
+        "country": null,
+        "workMode": "Hybrid"
+      },
+      "sectors": [
+        "Policy / Government",
+        "Technology / IT"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-20",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "Role Mission From day one, you will be given the opportunity to engage directly with clients including CEO’s and co-founders to understand their needs and deliver bespoke solutions. You’ll dive straight into hands-on learning, guided by experienced developers …",
+      "applicationUrl": "https://www.arbeitnow.co.uk/jobs/companies/theodo/full-stack-engineer-london-theodo-uk-102534",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "767c405245fccdb8",
+      "title": "Senior Technical Account Manager - France",
+      "company": "Camunda",
+      "employmentType": "Internship",
+      "location": {
+        "city": "France",
+        "region": null,
+        "country": null,
+        "workMode": "Remote"
+      },
+      "sectors": [
+        "Consulting",
+        "Finance",
+        "Healthcare",
+        "Humanitarian / NGO",
+        "Marketing & Communications",
+        "Operations",
+        "Policy / Government",
+        "Sales / Business Development",
+        "Technology / IT"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-20",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "Camunda is the enterprise platform for agentic orchestration , enabling organizations to coordinate AI agents, people, and systems across complex, end-to-end business processes. With built-in governance, auditability, and human oversight, Camunda gives enterpr…",
+      "applicationUrl": "https://www.arbeitnow.fr/jobs/companies/camunda/senior-technical-account-manager-france-238267",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "d1fb1cd5bc0b19c8",
+      "title": "[ VO2 FORCE ] - Développeur(se) IA / AI Engineer",
+      "company": "VO2 Group",
+      "employmentType": "Internship",
+      "location": {
+        "city": "Paris",
+        "region": null,
+        "country": "France",
+        "workMode": "On-site"
+      },
+      "sectors": [
+        "Consulting",
+        "Sales / Business Development",
+        "Technology / IT"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-20",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "🌟 VO2 GROUP : Leader français indépendant en conseil Tech et Digital Entre conseil stratégique et réalisation technologique, nous cultivons un esprit \"boutique\" : de l'excellence, de l'humain et une forte culture de l'innovation. Nous sommes présents à Paris, …",
+      "applicationUrl": "https://www.arbeitnow.fr/jobs/companies/vo2-group/vo2-force-developpeurse-ia-ai-engineer-paris-france-487189",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "54bf26524c5d03c9",
+      "title": "Stage 3 Mois - 35H - Conseiller De Vente (H/F) - Montaigne",
+      "company": "JACQUEMUS",
+      "employmentType": "Internship",
+      "location": {
+        "city": "Boutique Montaigne",
+        "region": null,
+        "country": "Île de France",
+        "workMode": "On-site"
+      },
+      "sectors": [
+        "Operations"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-20",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "LA MAISON Jacquemus a été fondé par Simon Porte Jacquemus en 2009 à Paris, en France. Dédiée à la mémoire de la mère du créateur, la marque puise son inspiration dans une passion pour la culture. Les collections femme et homme font référence à l’art de vivre à…",
+      "applicationUrl": "https://www.arbeitnow.fr/jobs/companies/jacquemus/stage-3-mois-35h-conseiller-de-vente-h-f-montaigne-boutique-montaigne-paris-ile-de-france-345394",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "b8dd60db9136f1b2",
+      "title": "Stage 3 Mois - 35H - Conseiller De Vente (H/F) - La Vallee Village",
+      "company": "JACQUEMUS",
+      "employmentType": "Internship",
+      "location": {
+        "city": "La Vallée Village",
+        "region": null,
+        "country": null,
+        "workMode": "On-site"
+      },
+      "sectors": [
+        "Operations"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-20",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "LA MAISON Jacquemus a été fondé par Simon Porte Jacquemus en 2009 à Paris, en France. Dédiée à la mémoire de la mère du créateur, la marque puise son inspiration dans une passion pour la culture. Les collections femme et homme font référence à l’art de vivre à…",
+      "applicationUrl": "https://www.arbeitnow.fr/jobs/companies/jacquemus/stage-3-mois-35h-conseiller-de-vente-h-f-la-vallee-village-la-vallee-village-430485",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "71597be75749b242",
+      "title": "Stage 3 Mois - 35H - Conseiller De Vente (H/F) - Galeries Lafayette Paris",
+      "company": "JACQUEMUS",
+      "employmentType": "Internship",
+      "location": {
+        "city": "Grands Magasins",
+        "region": null,
+        "country": "Île de France",
+        "workMode": "On-site"
+      },
+      "sectors": [
+        "Operations"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-20",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "LA MAISON Jacquemus a été fondé par Simon Porte Jacquemus en 2009 à Paris, en France. Dédiée à la mémoire de la mère du créateur, la marque puise son inspiration dans une passion pour la culture. Les collections femme et homme font référence à l’art de vivre à…",
+      "applicationUrl": "https://www.arbeitnow.fr/jobs/companies/jacquemus/stage-3-mois-35h-conseiller-de-vente-h-f-galeries-lafayette-paris-grands-magasins-paris-ile-de-france-499790",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "62baae446bd032ad",
+      "title": "IT System Engineer",
+      "company": "Contentsquare",
+      "employmentType": "Internship",
+      "location": {
+        "city": "Paris Area",
+        "region": null,
+        "country": "France",
+        "workMode": "Hybrid"
+      },
+      "sectors": [
+        "Data & Analytics",
+        "Marketing & Communications",
+        "Operations",
+        "Policy / Government",
+        "Technology / IT"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-20",
+      "reportsTo": {
+        "name": null,
+        "title": "IT System Engineering Manager and contribute to the design, deployment, maintenance, and continuous"
+      },
+      "summary": "Contentsquare is the all-in-one experience intelligence platform designed to be easily used by anyone who cares about digital journeys. With our flexible and scalable platform, organizations quickly get a deep understanding of their customers’ whole online jou…",
+      "applicationUrl": "https://www.arbeitnow.fr/jobs/companies/contentsquare/it-system-engineer-paris-area-france-357254",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "3db38503291ba77f",
+      "title": "Robot Foundation Models Engineer (VLA & VLM)",
+      "company": "Gravis Robotics",
+      "employmentType": "Full-Time",
+      "location": {
+        "city": "Zurich",
+        "region": null,
+        "country": null,
+        "workMode": "Remote"
+      },
+      "sectors": [
+        "Sales / Business Development",
+        "Technology / IT"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-20",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "Gravis Robotics is a high-growth Series A start-up backed by SoftBank, bringing Physical AI to the construction industry, turning heavy construction machines into autonomous robots. Gravis began as an ETH Zurich spin-out, and our unique combination of learning…",
+      "applicationUrl": "https://www.arbeitnow.ch/jobs/companies/gravis-robotics/robot-foundation-models-engineer-vla-vlm-zurich-430374",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "cd9e4e282dce39ef",
+      "title": "Backend Engineer III, User Safety",
+      "company": "Reddit",
+      "employmentType": "Internship",
+      "location": {
+        "city": "US Only",
+        "region": null,
+        "country": null,
+        "workMode": "Remote"
+      },
+      "sectors": [
+        "Data & Analytics",
+        "Healthcare",
+        "Marketing & Communications",
+        "Operations",
+        "Policy / Government",
+        "Sales / Business Development",
+        "Technology / IT"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-20",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "Reddit is a community of communities. Itâs built on shared interests, passion, and trust, and is home to the most open and authentic conversations on the internet. Every day, Reddit users submit, vote, and comment on the topics they care most about. With 100…",
+      "applicationUrl": "https://remoteOK.com/remote-jobs/remote-backend-engineer-iii-user-safety-reddit-1139298",
+      "source": "Remote OK"
+    },
+    {
+      "id": "2c6f654e7cf83454",
+      "title": "Engineering Manager - Performance & Reliability",
+      "company": "Feedzai",
+      "employmentType": "Full-Time",
+      "location": {
+        "city": "UK Only",
+        "region": null,
+        "country": null,
+        "workMode": "Remote"
+      },
+      "sectors": [
+        "Data & Analytics",
+        "Marketing & Communications",
+        "Operations",
+        "Policy / Government",
+        "Sales / Business Development",
+        "Sustainability / ESG",
+        "Technology / IT"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-20",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "At Feedzai, we're building a world of safer money. A world where financial institutions move faster than criminals. Where the payments that fund real lives through salaries, savings, and businesses are protected in real time. We use trusted AI to detect and pr…",
+      "applicationUrl": "https://remoteOK.com/remote-jobs/remote-engineering-manager-performance-reliability-feedzai-1139297",
+      "source": "Remote OK"
     },
     {
       "id": "7c19ed59b283da7d",
