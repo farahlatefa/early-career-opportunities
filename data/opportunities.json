@@ -1,6 +1,6 @@
 {
   "meta": {
-    "lastUpdated": "2026-12-24T17:46:16.469357+00:00",
+    "lastUpdated": "2026-12-24T22:57:27.427896+00:00",
     "sources": [
       "Arbeitnow",
       "Remotive",
@@ -4182,8 +4182,8 @@
       "source": "Arbeitnow"
     },
     {
-      "id": "492875dfa2e5286e",
-      "title": "Financial Controller (mwd)",
+      "id": "eee73c61fe1a8f09",
+      "title": "Financial Controller, 80 - 100%",
       "company": "two.jobs",
       "employmentType": "Internship",
       "location": {
@@ -4201,7 +4201,7 @@
         "name": null,
         "title": null
       },
-      "summary": "Im Auftrag unseres Kunden Stanzwerk AG suchen wir einen Financial Controller (mwd) Die Stanzwerk AG ist ein dynamisches, international tätiges Unternehmen, das mit rund 170 Mitarbeitenden qualitativ hochwertige Produkte und Dienstleistungen für den Bau von Ele…",
+      "summary": "Im Auftrag unseres Kunden Stanzwerk AG suchen wir einen Financial Controller, 80 - 100% Die Stanzwerk AG ist ein dynamisches, international tätiges Unternehmen, das mit rund 170 Mitarbeitenden qualitativ hochwertige Produkte und Dienstleistungen für den Bau vo…",
       "applicationUrl": "https://www.arbeitnow.ch/jobs/companies/twojobs/financial-controller-mwd-unterentfelden-276974",
       "source": "Arbeitnow"
     },
@@ -4759,6 +4759,553 @@
       },
       "summary": "About Mistral Mistral provides full-stack AI solutions: from frontier models to developer tools, applications, and compute. We partner with enterprises tackling the hardest problems across high-stakes industries like finance, manufacturing, defense, healthcare…",
       "applicationUrl": "https://www.arbeitnow.co.uk/jobs/companies/mistralai/partner-solution-architect-london-427608",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "124ea16c8e500ea7",
+      "title": "Customer Success Internship",
+      "company": "Andercore",
+      "employmentType": "Internship",
+      "location": {
+        "city": "Berlin",
+        "region": null,
+        "country": null,
+        "workMode": "On-site"
+      },
+      "sectors": [
+        "Finance",
+        "Operations",
+        "Procurement",
+        "Sales / Business Development",
+        "Supply Chain"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-24",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "About Andercore Andercore is the AI-native supplier of industrial materials and goods for energy and infrastructure. We execute trade and distribution end-to-end, on our own account, at the speed of compute - and we are becoming the supplier of record for the …",
+      "applicationUrl": "https://www.arbeitnow.com/jobs/companies/andercore/customer-success-internship-berlin-334019",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "b0a6cf7ebcc0bc5e",
+      "title": "Senior Product Engineer (m/f/x)",
+      "company": "Makersite GmbH",
+      "employmentType": "Internship",
+      "location": {
+        "city": "Remote job",
+        "region": null,
+        "country": null,
+        "workMode": "Remote"
+      },
+      "sectors": [
+        "Operations",
+        "Sales / Business Development",
+        "Supply Chain",
+        "Sustainability / ESG",
+        "Technology / IT"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-24",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "Senior Product Engineer (m/f/x) Location: EU/UK (Remote) EUR 70,000 – EUR 100,000 Who You’ll Work For : At Makersite, we're pioneering the future of sustainable product development and digital collaboration. As a leading platform for product lifecycle intellig…",
+      "applicationUrl": "https://www.arbeitnow.com/jobs/companies/makersite-gmbh/remote-senior-product-engineer-germany-133291",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "97ee8a6a8340e3f3",
+      "title": "Fullstack Engineer with Frontend Focus (f/m/d)",
+      "company": "Spread Group",
+      "employmentType": "Internship",
+      "location": {
+        "city": "Leipzig",
+        "region": null,
+        "country": "Germany",
+        "workMode": "On-site"
+      },
+      "sectors": [
+        "Marketing & Communications",
+        "Sales / Business Development",
+        "Sustainability / ESG",
+        "Technology / IT"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-24",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "Who We Are Spread Group is a renowned global provider of customized apparel and lifestyle products, distinguished by our commitment to made-to-order technology. Our core business model revolves around producing precisely what our customers desire, precisely wh…",
+      "applicationUrl": "https://www.arbeitnow.com/jobs/companies/spread-group/fullstack-engineer-with-frontend-focus-leipzig-485390",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "80d909b70cca055f",
+      "title": "System Engineer (f/m/d)",
+      "company": "Spread Group",
+      "employmentType": "Internship",
+      "location": {
+        "city": "Leipzig",
+        "region": null,
+        "country": "Germany",
+        "workMode": "On-site"
+      },
+      "sectors": [
+        "Marketing & Communications",
+        "Operations",
+        "Sales / Business Development",
+        "Sustainability / ESG",
+        "Technology / IT"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-24",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "Who We Are Spread Group is a renowned global provider of customized apparel and lifestyle products, distinguished by our commitment to made-to-order technology. Our core business model revolves around producing precisely what our customers desire, precisely wh…",
+      "applicationUrl": "https://www.arbeitnow.com/jobs/companies/spread-group/system-engineer-leipzig-444121",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "e1313c60a5dfcf45",
+      "title": "Technical Services Engineer - Interoperabilität (x/f/m)",
+      "company": "Doctolib",
+      "employmentType": "Internship",
+      "location": {
+        "city": "Berlin",
+        "region": null,
+        "country": null,
+        "workMode": "Hybrid"
+      },
+      "sectors": [
+        "Healthcare",
+        "Sales / Business Development",
+        "Sports",
+        "Technology / IT"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-24",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "Gemeinsam gestalten wir die Gesundheitsversorgung der Zukunft Du hast ein starkes technisches Wissen und Lust, Dich tief in die deutsche Healthcare-IT einzuarbeiten? Dann bist Du hier richtig. Im Technical Services arbeitest Du an der Schnittstelle zwischen un…",
+      "applicationUrl": "https://www.arbeitnow.com/jobs/companies/doctolib/technical-services-engineer-interoperabilitat-berlin-29886",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "3aa121de11882a3e",
+      "title": "Commercial Account Executive",
+      "company": "Techary",
+      "employmentType": "Internship",
+      "location": {
+        "city": "London",
+        "region": null,
+        "country": null,
+        "workMode": "On-site"
+      },
+      "sectors": [
+        "Finance",
+        "Operations",
+        "Policy / Government",
+        "Procurement",
+        "Sales / Business Development",
+        "Technology / IT"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-24",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "Techary redefines the way customers procure, implement, and support their organisations' technology, providing an innovative alternative to the traditional Managed Service Provider (MSP) / Value-Added Reseller (VAR) approach. Our concept, “Technology, done dif…",
+      "applicationUrl": "https://www.arbeitnow.co.uk/jobs/companies/techary/commercial-account-executive-london-288911",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "a95e975c0a4683be",
+      "title": "Software Engineer",
+      "company": "nCino, Inc.",
+      "employmentType": "Internship",
+      "location": {
+        "city": null,
+        "region": null,
+        "country": null,
+        "workMode": "Hybrid"
+      },
+      "sectors": [
+        "Policy / Government",
+        "Sports",
+        "Technology / IT"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-24",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "Curious Minds. Bold Ideas. Extraordinary Impact . We're transforming financial services through bold innovation and relentless execution. You bring the ideas and drive. We'll build what's next — together. As a Software Engineer at nCino, you'll help design, bu…",
+      "applicationUrl": "https://www.arbeitnow.co.uk/jobs/companies/ncino-inc/software-engineer-106173",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "29514f9617e62d7f",
+      "title": "Product Manager",
+      "company": "nCino, Inc.",
+      "employmentType": "Internship",
+      "location": {
+        "city": null,
+        "region": null,
+        "country": null,
+        "workMode": "On-site"
+      },
+      "sectors": [
+        "Data & Analytics",
+        "Finance",
+        "Policy / Government",
+        "Sales / Business Development",
+        "Technology / IT"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-24",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "Curious Minds. Bold Ideas. Extraordinary Impact . We're transforming financial services through bold innovation and relentless execution. You bring the ideas and drive. We'll build what's next — together. Essential Functions Ideate - Own the roadmap. Identify …",
+      "applicationUrl": "https://www.arbeitnow.co.uk/jobs/companies/ncino-inc/product-manager-290939",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "8c1be8d384e7a8a2",
+      "title": "Founder’s Associate",
+      "company": "Condukt",
+      "employmentType": "Full-Time",
+      "location": {
+        "city": "London",
+        "region": null,
+        "country": null,
+        "workMode": "On-site"
+      },
+      "sectors": [
+        "Consulting",
+        "Finance",
+        "Marketing & Communications",
+        "Operations",
+        "Policy / Government",
+        "Sales / Business Development",
+        "Technology / IT"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-24",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "About Us Condukt is the next-generation compliance platform for financial services, offering an agentic solution powered by real-time data for business identity. Always-on and policy-aware, Condukt enables financial institutions and fintechs to gain actionable…",
+      "applicationUrl": "https://www.arbeitnow.co.uk/jobs/companies/condukt/founders-associate-london-20356",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "9c680c08e46c4111",
+      "title": "Founding GTM Associate",
+      "company": "Condukt",
+      "employmentType": "Full-Time",
+      "location": {
+        "city": "London",
+        "region": null,
+        "country": null,
+        "workMode": "Hybrid"
+      },
+      "sectors": [
+        "Operations",
+        "Policy / Government",
+        "Sales / Business Development",
+        "Technology / IT"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-24",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "About Us Condukt is the next-generation compliance platform for financial services, offering an agentic solution powered by real-time data for business identity. Always-on and policy-aware, Condukt enables financial institutions and fintechs to gain actionable…",
+      "applicationUrl": "https://www.arbeitnow.co.uk/jobs/companies/condukt/founding-gtm-associate-london-18715",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "878faf54601073f7",
+      "title": "Senior AV Technician - Iconic client site (central London)",
+      "company": "Kinly",
+      "employmentType": "Internship",
+      "location": {
+        "city": "London",
+        "region": null,
+        "country": "United Kingdom",
+        "workMode": "On-site"
+      },
+      "sectors": [
+        "Marketing & Communications",
+        "Operations"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-24",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "Role: Senior AV Technician Contract Type: Full-time, Permanent Hours: Shift pattern based upon a 40hr working week between the hours of 07:00 & 19:00 ensuring coverage throughout the period, some flexibility may, on occasion, be required Location: London, UK (…",
+      "applicationUrl": "https://www.arbeitnow.co.uk/jobs/companies/kinly/senior-av-technician-iconic-client-site-central-london-74256",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "3e58bfd501277943",
+      "title": "Senior AI Engineer",
+      "company": "Paddle",
+      "employmentType": "Internship",
+      "location": {
+        "city": "UK",
+        "region": null,
+        "country": null,
+        "workMode": "On-site"
+      },
+      "sectors": [
+        "Data & Analytics",
+        "Finance",
+        "Healthcare",
+        "Operations",
+        "Technology / IT"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-24",
+      "reportsTo": {
+        "name": null,
+        "title": "AI Enablement Lead"
+      },
+      "summary": "What do we do? Paddle is the Merchant of Record for digital product businesses, from apps and SaaS to AI. More than 10,000 companies, including Codeway, GeoGuessr, HubX, MacPaw, n8n, and Runna, trust Paddle to sell globally, scale faster, and operate with conf…",
+      "applicationUrl": "https://www.arbeitnow.co.uk/jobs/companies/paddle/senior-ai-engineer-uk-203282",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "bbf37c1a2df1bd17",
+      "title": "INTESCIA - Responsable activation marketing / Growth Marketing (H/F) - CDI",
+      "company": "INTESCIA GROUP",
+      "employmentType": "Full-Time",
+      "location": {
+        "city": "CARQUEFOU",
+        "region": null,
+        "country": "France",
+        "workMode": "On-site"
+      },
+      "sectors": [
+        "Data & Analytics",
+        "Marketing & Communications",
+        "Sales / Business Development"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-24",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "Responsable Activation Marketing / Growth Marketing (H/F) CDI Rejoignez le Groupe INTESCIA, leader de la Business Intelligence en Europe ! Qui sommes-nous ? Chez Intescia, nous transformons la donnée en levier de croissance. Leader européen de la Data Intellig…",
+      "applicationUrl": "https://www.arbeitnow.fr/jobs/companies/intescia-group/intescia-responsable-activation-marketing-growth-marketing-h-f-cdi-carquefou-324402",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "24e5fbfc27b68e5a",
+      "title": "AI Translation Quality Reviewer - French & Italian (Independent Contractor)",
+      "company": "Cloudfactory",
+      "employmentType": "Internship",
+      "location": {
+        "city": "France",
+        "region": null,
+        "country": null,
+        "workMode": "Remote"
+      },
+      "sectors": [
+        "Marketing & Communications",
+        "Procurement",
+        "Sales / Business Development",
+        "Technology / IT"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-24",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "Who we are At CloudFactory, we are a mission-driven team passionate about unlocking the disruptive potential of AI for the world. By combining advanced technology with a global network of talented experts, we make unusable data usable and inference reliable an…",
+      "applicationUrl": "https://www.arbeitnow.fr/jobs/companies/cloudfactory/remote-ai-translation-quality-reviewer-french-italian-independent-contractor-france-356286",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "faabcfeabe63792b",
+      "title": "Platform / DevOps / SRE Engineer",
+      "company": "European Dynamics",
+      "employmentType": "Internship",
+      "location": {
+        "city": "Paris",
+        "region": null,
+        "country": "France",
+        "workMode": "Remote"
+      },
+      "sectors": [
+        "Consulting",
+        "Humanitarian / NGO",
+        "Operations",
+        "Policy / Government",
+        "Technology / IT"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-24",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "We currently have a vacancy for a Platform / DevOps / SRE Engineer fluent in English, to offer his/her services as an expert remotely (within EU) . In the context of the first assignment, the successful candidate will be integrated in the Development team of t…",
+      "applicationUrl": "https://www.arbeitnow.fr/jobs/companies/european-dynamics/remote-platform-devops-sre-engineer-paris-322007",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "7bea1f3ecde8aa03",
+      "title": "Data Engineer",
+      "company": "European Dynamics",
+      "employmentType": "Internship",
+      "location": {
+        "city": "Paris",
+        "region": null,
+        "country": "France",
+        "workMode": "Remote"
+      },
+      "sectors": [
+        "Consulting",
+        "Operations",
+        "Policy / Government",
+        "Technology / IT"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-24",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "We currently have a vacancy for a Data Engineer fluent in English, to offer his/her services as an expert remotely (within EU) . In the context of the first assignment, the successful candidate will be integrated in the Development team of the company that wil…",
+      "applicationUrl": "https://www.arbeitnow.fr/jobs/companies/european-dynamics/remote-data-engineer-paris-60367",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "317427eaab09daa5",
+      "title": "Software Engineer, Web Crawling",
+      "company": "Exa",
+      "employmentType": "Internship",
+      "location": {
+        "city": "Zurich",
+        "region": null,
+        "country": null,
+        "workMode": "On-site"
+      },
+      "sectors": [
+        "Healthcare",
+        "Marketing & Communications",
+        "Supply Chain",
+        "Technology / IT"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-24",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "About Exa Exa is going beyond the web to organize all of the world’s information. We built our own search index and retrieval models from scratch. Today, more than 1,000,000 developers and 8,000 customers build on Exa, including Cursor and Cognition. In Octobe…",
+      "applicationUrl": "https://www.arbeitnow.ch/jobs/companies/exa/software-engineer-web-crawling-zurich-56042",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "553651b5b9cc3804",
+      "title": "Go-to-Market Manager - Ad Manager",
+      "company": "DPG Media",
+      "employmentType": "Internship",
+      "location": {
+        "city": "Amsterdam",
+        "region": null,
+        "country": "Nederland",
+        "workMode": "On-site"
+      },
+      "sectors": [
+        "Marketing & Communications",
+        "Sales / Business Development"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-24",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "* Excellent command of Dutch, both spoken and written, is required* Amsterdam - Inspireren, entertainen en informeren… Dat zit bij DPG Media in ons DNA! Onze mediamerken raken elke dag miljoenen lezers en kijkers met sterke content. Maar ook in de advertising …",
+      "applicationUrl": "https://www.arbeitnow.nl/jobs/companies/dpg-media/go-to-market-manager-ad-manager-amsterdam-246376",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "e17f8487a1fd337b",
+      "title": "Mid-Market Account Executive (CEE)",
+      "company": "Datadog",
+      "employmentType": "Internship",
+      "location": {
+        "city": "Amsterdam",
+        "region": null,
+        "country": null,
+        "workMode": "Hybrid"
+      },
+      "sectors": [
+        "Policy / Government",
+        "Sales / Business Development",
+        "Technology / IT"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-24",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "As an Account Executive on our Mid-Market Sales team, you will assist in Datadog’s overall business growth by strategically engaging and closing net-new customers across mid-to-large size organizations. Sellers follow a well-defined methodology, collaborate wi…",
+      "applicationUrl": "https://www.arbeitnow.nl/jobs/companies/datadog/mid-market-account-executive-cee-amsterdam-154607",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "2beb2d9675c61e1f",
+      "title": "Engineering Manager, Alwin Agent Runtime",
+      "company": "Datasnipper",
+      "employmentType": "Internship",
+      "location": {
+        "city": "Amsterdam",
+        "region": null,
+        "country": null,
+        "workMode": "Hybrid"
+      },
+      "sectors": [
+        "Finance",
+        "Marketing & Communications",
+        "Operations",
+        "Policy / Government",
+        "Sales / Business Development",
+        "Sustainability / ESG",
+        "Technology / IT"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-24",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "We are looking for a skilled and passionate Engineering Manager to join our Alwin Agents Runtime Team in the Amsterdam office. Working in a bootstrapped and profitable scaleup, you'll have the unique opportunity to lead a team building the intelligence layer t…",
+      "applicationUrl": "https://www.arbeitnow.nl/jobs/companies/datasnipper/engineering-manager-alwin-agent-runtime-amsterdam-200103",
       "source": "Arbeitnow"
     },
     {
@@ -13173,6 +13720,87 @@
       },
       "summary": "Pr Statistical Programmer(SDTM, ADAM, TLF) Syneos HealthÂ® is a leading fully integrated biopharmaceutical solutions organization built to accelerate customer success. We translate unique clinical, medical affairs and commercial insights into outcomes to addre…",
       "applicationUrl": "https://remoteOK.com/remote-jobs/remote-pr-statistical-programmersdtm-adam-tlf-syneos-health-1139461",
+      "source": "Remote OK"
+    },
+    {
+      "id": "c3669073c33d11f1",
+      "title": "Senior Employee Relations Partner",
+      "company": "Guidewire",
+      "employmentType": "Internship",
+      "location": {
+        "city": "US Only",
+        "region": null,
+        "country": null,
+        "workMode": "On-site"
+      },
+      "sectors": [
+        "Data & Analytics",
+        "Policy / Government",
+        "Technology / IT"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-23",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "Summary The Global People Relations team at Guidewire is seeking a senior Employee Relations practitioner to support our business and colleagues across AMER with critical employee lifecycle interventions. The key aim of Guidewire's Global Employee Relations te…",
+      "applicationUrl": "https://remoteOK.com/remote-jobs/remote-senior-employee-relations-partner-guidewire-1139483",
+      "source": "Remote OK"
+    },
+    {
+      "id": "2f33ff79a42c9956",
+      "title": "Associate Systems Admin",
+      "company": "Unisys",
+      "employmentType": "Full-Time",
+      "location": {
+        "city": "US Only",
+        "region": null,
+        "country": null,
+        "workMode": "Remote"
+      },
+      "sectors": [
+        "Operations",
+        "Policy / Government"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-23",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "What success looks like in this role: Systems Administration Familiarity : Gain familiarity with systems administration concepts, practices, and methodologies. Standard Duties : Perform standard systems administration duties with guidance, including: Performin…",
+      "applicationUrl": "https://remoteOK.com/remote-jobs/remote-associate-systems-admin-unisys-1139481",
+      "source": "Remote OK"
+    },
+    {
+      "id": "ed648578926448fe",
+      "title": "Senior Research Analyst",
+      "company": "NielsenIQ",
+      "employmentType": "Internship",
+      "location": {
+        "city": "US Only",
+        "region": null,
+        "country": null,
+        "workMode": "Remote"
+      },
+      "sectors": [
+        "Consulting",
+        "Data & Analytics",
+        "Humanitarian / NGO",
+        "Marketing & Communications",
+        "Operations",
+        "Research",
+        "Sales / Business Development"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-23",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "Company Description Location: US-Remote, must be based in US at time of application. Â About this jobÂ Innovation matters. With best-in-class research and predictive analytical tools, BASES is at the core of our client's new product ideas, product messaging th…",
+      "applicationUrl": "https://remoteOK.com/remote-jobs/remote-senior-research-analyst-nielseniq-1139477",
       "source": "Remote OK"
     },
     {
