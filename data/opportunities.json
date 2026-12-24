@@ -1,6 +1,6 @@
 {
   "meta": {
-    "lastUpdated": "2026-12-23T22:58:36.290606+00:00",
+    "lastUpdated": "2026-12-24T03:17:04.041250+00:00",
     "sources": [
       "Arbeitnow",
       "Remotive",
@@ -8,6 +8,882 @@
     ]
   },
   "jobs": [
+    {
+      "id": "28a4631ded6e640a",
+      "title": "Forward Deployed Robotics Engineer – Hardware, Software & Customer Installations (m/f/d)",
+      "company": "Batch Robotics GmbH",
+      "employmentType": "Internship",
+      "location": {
+        "city": "Munich",
+        "region": null,
+        "country": null,
+        "workMode": "On-site"
+      },
+      "sectors": [
+        "Sales / Business Development",
+        "Supply Chain",
+        "Technology / IT"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-24",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "Batch Robotics is revolutionizing how robots operate in factories — not through rigid programming or teaching by human demonstration, but with smart perception and AI intelligence. We are a team of 8 motivated people with 50 years of experience in industry and…",
+      "applicationUrl": "https://www.arbeitnow.com/jobs/companies/batch-robotics-gmbh/forward-deployed-robotics-engineer-hardware-software-customer-installations-munich-254856",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "840e37d7838cbd99",
+      "title": "Product Engineer (m/f/d) @Krause Automation Bremen",
+      "company": "Agilerobotsse",
+      "employmentType": "Internship",
+      "location": {
+        "city": "Munich",
+        "region": null,
+        "country": "Bavaria",
+        "workMode": "On-site"
+      },
+      "sectors": [
+        "Finance",
+        "Procurement",
+        "Sales / Business Development",
+        "Technology / IT"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-24",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "This role is based at our daughter company Krause Automation in Bremen. The Krause Automation team in Bremen is looking for a Product Engineer (m/f/d) to drive the industrialization of new products - from prototype to series production. In this role you will c…",
+      "applicationUrl": "https://www.arbeitnow.com/jobs/companies/agilerobotsse/product-engineer-at-krause-automation-bremen-munich-bavaria-247386",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "32c7323c834b87dc",
+      "title": "Forward Deployed Engineer for Robotics (m/f/d)",
+      "company": "Agilerobotsse",
+      "employmentType": "Internship",
+      "location": {
+        "city": "Munich",
+        "region": null,
+        "country": "Bavaria",
+        "workMode": "Remote"
+      },
+      "sectors": [
+        "Sales / Business Development",
+        "Technology / IT"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-24",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "About the role Agile Robots SE is an innovative company with a clear mission: bringing intelligent robotic solutions to our customers. We combine the latest AI technology with powerful robotic systems, from industrial robot arms and mobile manipulators to huma…",
+      "applicationUrl": "https://www.arbeitnow.com/jobs/companies/agilerobotsse/forward-deployed-engineer-for-robotics-munich-bavaria-97857",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "c09eba2af21a2f45",
+      "title": "Full Stack Developer - Java & React (f/m/d)",
+      "company": "ecosio",
+      "employmentType": "Internship",
+      "location": {
+        "city": "Austria",
+        "region": null,
+        "country": "Croatia - Remote",
+        "workMode": "Remote"
+      },
+      "sectors": [
+        "Humanitarian / NGO",
+        "Marketing & Communications",
+        "Operations",
+        "Technology / IT"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-24",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "Company Description ecosio is a fast-growing, innovative service company and a leading provider of B2B integration, specialising in electronic data interchange (EDI), Web EDI and e-invoicing. ecosio is part of Vertex, Inc., a leading global provider of indirec…",
+      "applicationUrl": "https://www.arbeitnow.com/jobs/companies/ecosio/remote-full-stack-developer-java-react-357658",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "945bf28f164ad0a9",
+      "title": "Business Development Working Student (German-speaking)",
+      "company": "via",
+      "employmentType": "Internship",
+      "location": {
+        "city": "Berlin",
+        "region": null,
+        "country": null,
+        "workMode": "Hybrid"
+      },
+      "sectors": [
+        "Humanitarian / NGO",
+        "Marketing & Communications",
+        "Sales / Business Development",
+        "Sports",
+        "Sustainability / ESG",
+        "Technology / IT"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-24",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "Via is using technology to transform transportation around the world. From changing a single person’s daily commute to reducing humanity’s collective environmental footprint — we’ve got huge goals. As a Business Development Working Student , you’ll play a pivo…",
+      "applicationUrl": "https://www.arbeitnow.com/jobs/companies/via/business-development-working-student-german-speaking-berlin-36175",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "bfda5771a282e1f7",
+      "title": "Working Student - Query Engine / Database Systems",
+      "company": "celonis",
+      "employmentType": "Internship",
+      "location": {
+        "city": "Munich",
+        "region": null,
+        "country": null,
+        "workMode": "Hybrid"
+      },
+      "sectors": [
+        "Operations",
+        "Policy / Government",
+        "Sales / Business Development",
+        "Sustainability / ESG",
+        "Technology / IT"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-24",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "Celonis is the trusted platform to industrialize Enterprise AI. At our core is the Celonis Context Model — which combines process data, business knowledge, and intelligence into a living digital twin of the enterprise that AI can actually understand, turning A…",
+      "applicationUrl": "https://www.arbeitnow.com/jobs/companies/celonis/working-student-query-engine-database-systems-munich-479355",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "6e155e59060f125e",
+      "title": "Security Engineer (m/f/d)",
+      "company": "Codesphere",
+      "employmentType": "Internship",
+      "location": {
+        "city": "Munich",
+        "region": null,
+        "country": null,
+        "workMode": "Hybrid"
+      },
+      "sectors": [
+        "Finance",
+        "Policy / Government",
+        "Sports",
+        "Supply Chain",
+        "Technology / IT"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-24",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "About Codesphere Codesphere is a Virtual Cloud Provider from Germany building the future of sovereign cloud infrastructure. Our platform gives enterprises and governments full sovereignty without giving up modern cloud capability – a vision recently validated …",
+      "applicationUrl": "https://www.arbeitnow.com/jobs/companies/codesphere/security-engineer-munich-414048",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "815991491ed5917d",
+      "title": "Software Engineer Operations Management (m/f/d)",
+      "company": "Codesphere",
+      "employmentType": "Internship",
+      "location": {
+        "city": "Karlsruhe",
+        "region": null,
+        "country": null,
+        "workMode": "Hybrid"
+      },
+      "sectors": [
+        "Operations",
+        "Policy / Government",
+        "Sports",
+        "Technology / IT"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-24",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "About Codesphere Codesphere is a Virtual Cloud Provider from Germany building the future of sovereign cloud infrastructure. Our platform gives enterprises and governments full sovereignty without giving up modern cloud capability – a vision recently validated …",
+      "applicationUrl": "https://www.arbeitnow.com/jobs/companies/codesphere/software-engineer-operations-management-karlsruhe-264771",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "cb5d9b5e261feefb",
+      "title": "International Expansion - Germany",
+      "company": "Axle Careers",
+      "employmentType": "Internship",
+      "location": {
+        "city": "Germany",
+        "region": null,
+        "country": null,
+        "workMode": "On-site"
+      },
+      "sectors": [
+        "Operations",
+        "Sales / Business Development",
+        "Technology / IT"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-24",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "At Axle Energy, we’re building the infrastructure that will underpin the decarbonised energy system. Our software moves energy usage to times when electricity is cheap and green, by controlling vehicle charging, heating systems, and home batteries. We control …",
+      "applicationUrl": "https://www.arbeitnow.com/jobs/companies/axle-careers/international-expansion-germany-38450",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "b05d2490cded5de2",
+      "title": "Graduate Scientist",
+      "company": "Castrol",
+      "employmentType": "Internship",
+      "location": {
+        "city": null,
+        "region": null,
+        "country": null,
+        "workMode": "On-site"
+      },
+      "sectors": [
+        "Biology & Life Sciences",
+        "Marketing & Communications",
+        "Policy / Government",
+        "Sustainability / ESG",
+        "Technology / IT"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-24",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "Castrol is one of the world’s leading lubricant brands, serving customers and consumers in the automotive, marine, industrial and energy sectors. Castrol brands are recognised globally for their premium quality and high performance, shaped by the company’s com…",
+      "applicationUrl": "https://www.arbeitnow.co.uk/jobs/companies/castrol/graduate-scientist-143151",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "4d6814cbe234810c",
+      "title": "Full Stack Developer - Java & React (f/m/d)",
+      "company": "ecosio",
+      "employmentType": "Internship",
+      "location": {
+        "city": "Austria",
+        "region": null,
+        "country": "Croatia - Remote",
+        "workMode": "Remote"
+      },
+      "sectors": [
+        "Humanitarian / NGO",
+        "Marketing & Communications",
+        "Operations",
+        "Technology / IT"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-24",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "Company Description ecosio is a fast-growing, innovative service company and a leading provider of B2B integration, specialising in electronic data interchange (EDI), Web EDI and e-invoicing. ecosio is part of Vertex, Inc., a leading global provider of indirec…",
+      "applicationUrl": "https://www.arbeitnow.co.uk/jobs/companies/ecosio/remote-full-stack-developer-java-react-262610",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "a125d1e475d49440",
+      "title": "Senior Partnerships Marketing Manager (B2C)",
+      "company": "sumup",
+      "employmentType": "Internship",
+      "location": {
+        "city": "London",
+        "region": null,
+        "country": null,
+        "workMode": "On-site"
+      },
+      "sectors": [
+        "Finance",
+        "Marketing & Communications",
+        "Policy / Government",
+        "Sales / Business Development",
+        "Supply Chain"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-24",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "Senior Partnerships Marketing Manager About the team SumUp is building a consumer financial product with a distribution advantage that almost no other fintech can replicate. More than four million merchants use SumUp, and more than a billion consumers come int…",
+      "applicationUrl": "https://www.arbeitnow.co.uk/jobs/companies/sumup/senior-partnerships-marketing-manager-b2c-london-157888",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "07021b1644b16157",
+      "title": "Staff Forward Deployed Engineer",
+      "company": "intercom",
+      "employmentType": "Internship",
+      "location": {
+        "city": "London",
+        "region": null,
+        "country": null,
+        "workMode": "Hybrid"
+      },
+      "sectors": [
+        "Marketing & Communications",
+        "Operations",
+        "Policy / Government",
+        "Sales / Business Development",
+        "Technology / IT"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-24",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "Fin , now part of Salesforce, is on a mission to help businesses provide perfect customer experiences. Our AI Agent Fin is the highest-performing AI Customer Agent on the market today, enabling businesses to deliver impeccable, always-on customer support acros…",
+      "applicationUrl": "https://www.arbeitnow.co.uk/jobs/companies/intercom/staff-forward-deployed-engineer-london-156710",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "cb70400bed6dc452",
+      "title": "Manager, Security Operations & Incident Response",
+      "company": "Sitecore",
+      "employmentType": "Internship",
+      "location": {
+        "city": "London",
+        "region": null,
+        "country": null,
+        "workMode": "On-site"
+      },
+      "sectors": [
+        "Marketing & Communications",
+        "Operations",
+        "Technology / IT"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-24",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "About Us: At Sitecore, our mission is to simplify how brands reach, engage, and serve people by delivering intelligent, personalised digital experiences that connect the world. We empower the world’s most iconic brands to build lifelong relationships with thei…",
+      "applicationUrl": "https://www.arbeitnow.co.uk/jobs/companies/sitecore/manager-security-operations-incident-response-london-219302",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "7b3e6d6a231f2781",
+      "title": "Founders Associate",
+      "company": "Axle Careers",
+      "employmentType": "Full-Time",
+      "location": {
+        "city": "London",
+        "region": null,
+        "country": null,
+        "workMode": "Hybrid"
+      },
+      "sectors": [
+        "Sales / Business Development",
+        "Technology / IT"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-24",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "At Axle Energy, we’re building the infrastructure that will underpin the decarbonised energy system. Our software moves energy usage to times when electricity is cheap and green, by controlling vehicle charging, heating systems, and home batteries. We control …",
+      "applicationUrl": "https://www.arbeitnow.co.uk/jobs/companies/axle-careers/founders-associate-london-395404",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "df98758556bee4e0",
+      "title": "International Expansion",
+      "company": "Axle Careers",
+      "employmentType": "Internship",
+      "location": {
+        "city": "London",
+        "region": null,
+        "country": null,
+        "workMode": "Hybrid"
+      },
+      "sectors": [
+        "Operations",
+        "Policy / Government",
+        "Sales / Business Development",
+        "Technology / IT"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-24",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "At Axle Energy, we’re building the infrastructure that will underpin the decarbonised energy system. Our software moves energy usage to times when electricity is cheap and green, by controlling vehicle charging, heating systems, and home batteries. We control …",
+      "applicationUrl": "https://www.arbeitnow.co.uk/jobs/companies/axle-careers/international-expansion-london-118108",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "a8f80a0a67007f56",
+      "title": "Commercial",
+      "company": "Axle Careers",
+      "employmentType": "Internship",
+      "location": {
+        "city": "London",
+        "region": null,
+        "country": null,
+        "workMode": "Hybrid"
+      },
+      "sectors": [
+        "Humanitarian / NGO",
+        "Sales / Business Development",
+        "Technology / IT"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-24",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "At Axle Energy, we’re building the infrastructure that will underpin the decarbonised energy system. Our software moves energy usage to times when electricity is cheap and green, by controlling vehicle charging, heating systems, and home batteries. We control …",
+      "applicationUrl": "https://www.arbeitnow.co.uk/jobs/companies/axle-careers/commercial-london-393094",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "66c0345b0950c1bd",
+      "title": "FIX TERM CONTRACT (40H) 6 MONTHS - SENIOR CLIENT ADVISOR - LONDON",
+      "company": "JACQUEMUS",
+      "employmentType": "Internship",
+      "location": {
+        "city": "Londres",
+        "region": null,
+        "country": "Bond Street",
+        "workMode": "On-site"
+      },
+      "sectors": [
+        "Marketing & Communications",
+        "Sales / Business Development"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-24",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "LA MAISON JACQUEMUS Jacquemus was founded by Simon Porte Jacquemus in 2009 in Paris, France. Dedicated to the memory of the designer’s late mother, the brand draws inspiration from a passion for culture. The Jacquemus ready-to-wear and accessories collections …",
+      "applicationUrl": "https://www.arbeitnow.co.uk/jobs/companies/jacquemus/fix-term-contract-40h-6-months-senior-client-advisor-london-londres-bond-street-451877",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "95bf8bc64a3e1c24",
+      "title": "Product Manager",
+      "company": "Prima",
+      "employmentType": "Internship",
+      "location": {
+        "city": "London",
+        "region": null,
+        "country": null,
+        "workMode": "Hybrid"
+      },
+      "sectors": [
+        "Data & Analytics",
+        "Finance",
+        "Healthcare",
+        "Operations",
+        "Sales / Business Development",
+        "Technology / IT"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-24",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "Are you looking for a new challenge? Fancy helping us shape the future of motor insurance? Prima could be the place for you. Since 2015, we’ve been using our love of data and tech to rethink motor insurance and bring drivers a great experience at a great price…",
+      "applicationUrl": "https://www.arbeitnow.co.uk/jobs/companies/prima/product-manager-london-497820",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "b1eafea40b84c15f",
+      "title": "Senior Software Engineer (Backend) - C&C",
+      "company": "Bazaarvoice",
+      "employmentType": "Internship",
+      "location": {
+        "city": "Belfast",
+        "region": null,
+        "country": null,
+        "workMode": "On-site"
+      },
+      "sectors": [
+        "Humanitarian / NGO",
+        "Marketing & Communications",
+        "Sales / Business Development",
+        "Technology / IT"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-24",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "At Bazaarvoice, we create smart shopping experiences. Through our expansive global network, product-passionate community & enterprise technology, we connect thousands of brands and retailers with billions of consumers. Our solutions enable brands to connect wi…",
+      "applicationUrl": "https://www.arbeitnow.co.uk/jobs/companies/bazaarvoice/senior-software-engineer-backend-cc-belfast-487867",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "5e9ab27c1539cd6a",
+      "title": "Growth Engineer, Recruiting & People",
+      "company": "Genesis",
+      "employmentType": "Internship",
+      "location": {
+        "city": "Paris",
+        "region": null,
+        "country": null,
+        "workMode": "Hybrid"
+      },
+      "sectors": [
+        "Humanitarian / NGO",
+        "Operations",
+        "Sales / Business Development",
+        "Technology / IT"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-24",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "About the role Genesis brings together AI research, simulation, and robotics to build general-purpose robots that can work in the real world. Our mission is to unlock unlimited physical labor. Our ability to grow depends on how well we find exceptional people,…",
+      "applicationUrl": "https://www.arbeitnow.fr/jobs/companies/genesis/growth-engineer-recruiting-people-paris-30084",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "e98d898c7f6eef35",
+      "title": "Software & Analytics Engineer",
+      "company": "Resilience Care",
+      "employmentType": "Internship",
+      "location": {
+        "city": "Paris",
+        "region": null,
+        "country": null,
+        "workMode": "Hybrid"
+      },
+      "sectors": [
+        "Biology & Life Sciences",
+        "Data & Analytics",
+        "Healthcare",
+        "Humanitarian / NGO",
+        "Policy / Government",
+        "Technology / IT"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-24",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "🏨 The company Resilience Care is a leading medical remote monitoring player and a clinical research partner. Founded in France in 2021, our mission is simple: improve patient care. We build remote monitoring solutions in oncology, gastroenterology and psychiat…",
+      "applicationUrl": "https://www.arbeitnow.fr/jobs/companies/resilience-care/software-analytics-engineer-paris-161183",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "b644bca53ad68149",
+      "title": "Energy Markets - France (CDD)",
+      "company": "Axle Careers",
+      "employmentType": "Internship",
+      "location": {
+        "city": "France",
+        "region": null,
+        "country": null,
+        "workMode": "On-site"
+      },
+      "sectors": [
+        "Operations",
+        "Sales / Business Development",
+        "Technology / IT"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-24",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "At Axle Energy, we’re building the infrastructure that will underpin the decarbonised energy system. Our software moves energy usage to times when electricity is cheap and green, by controlling vehicle charging, heating systems, and home batteries. We control …",
+      "applicationUrl": "https://www.arbeitnow.fr/jobs/companies/axle-careers/energy-markets-france-cdd-paris-338639",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "9cb4dec5559a69fb",
+      "title": "International Expansion - France",
+      "company": "Axle Careers",
+      "employmentType": "Internship",
+      "location": {
+        "city": "France",
+        "region": null,
+        "country": null,
+        "workMode": "On-site"
+      },
+      "sectors": [
+        "Operations",
+        "Sales / Business Development",
+        "Technology / IT"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-24",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "At Axle Energy, we’re building the infrastructure that will underpin the decarbonised energy system. Our software moves energy usage to times when electricity is cheap and green, by controlling vehicle charging, heating systems, and home batteries. We control …",
+      "applicationUrl": "https://www.arbeitnow.fr/jobs/companies/axle-careers/international-expansion-france-paris-285372",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "826255809d614639",
+      "title": "Senior Site Reliability Engineer (SRE)",
+      "company": "Swile",
+      "employmentType": "Internship",
+      "location": {
+        "city": "Paris",
+        "region": null,
+        "country": "France",
+        "workMode": "On-site"
+      },
+      "sectors": [
+        "International Development",
+        "Sales / Business Development",
+        "Technology / IT"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-24",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "At Swile, we believe that good products can help reduce friction in daily professional life and boost employee satisfaction. Today, we provide innovative solutions in various areas such as Fintech, Travel, HR, and Employee Benefits to more than 5.5 million use…",
+      "applicationUrl": "https://www.arbeitnow.fr/jobs/companies/swile/senior-site-reliability-engineer-sre-paris-france-242619",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "7bdc2d1847915ed6",
+      "title": "Cdi - Responsable Chef De Produit Chaine Et Trame Femme (H/F)",
+      "company": "JACQUEMUS",
+      "employmentType": "Internship",
+      "location": {
+        "city": "Paris HQ",
+        "region": null,
+        "country": "Île de France",
+        "workMode": "On-site"
+      },
+      "sectors": [
+        "Operations"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-24",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "LA MAISON JACQUEMUS Jacquemus a été fondée par Simon Porte Jacquemus en 2009 à Paris, en France. Dédiée à la mémoire de la mère du créateur, la marque puise son inspiration dans une passion pour la culture. Les collections femme et homme font référence à l'art…",
+      "applicationUrl": "https://www.arbeitnow.fr/jobs/companies/jacquemus/cdi-responsable-chef-de-produit-chaine-et-trame-femme-h-f-paris-hq-ile-de-france-93749",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "9544575fb7b1b41e",
+      "title": "CDI - CHEF DE PRODUIT JERSEY JUNIOR (H/F)",
+      "company": "JACQUEMUS",
+      "employmentType": "Internship",
+      "location": {
+        "city": "Paris HQ",
+        "region": null,
+        "country": "Île de France",
+        "workMode": "On-site"
+      },
+      "sectors": [
+        "Operations"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-24",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "LA MAISON JACQUEMUS Jacquemus a été fondé par Simon Porte Jacquemus en 2009 à Paris, en France. Dédiée à la mémoire de la mère du créateur, la marque puise son inspiration dans une passion pour la culture. Les collections femme et homme font référence à l’art …",
+      "applicationUrl": "https://www.arbeitnow.fr/jobs/companies/jacquemus/cdi-chef-de-produit-jersey-junior-h-f-paris-hq-ile-de-france-432764",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "6db3dab064b2aed2",
+      "title": "Responsable d'équipe Brand Support - Marketplace  H/F/X CDI",
+      "company": "Veepee",
+      "employmentType": "Internship",
+      "location": {
+        "city": "Saint-Denis",
+        "region": null,
+        "country": null,
+        "workMode": "On-site"
+      },
+      "sectors": [
+        "Marketing & Communications",
+        "Policy / Government",
+        "Sports",
+        "Technology / IT"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-24",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "Pionnier des ventes événementielles en ligne depuis 2001 et acteur incontournable du e-commerce en Europe, Veepee collabore avec plus de 7 000 marques pour proposer des produits à forte décote, disponibles sur une durée limitée. Présent dans de nombreux univer…",
+      "applicationUrl": "https://www.arbeitnow.fr/jobs/companies/veepee/responsable-dequipe-brand-support-marketplace-cdi-saint-denis-247647",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "7b4f0d4993403a10",
+      "title": "Responsable consolidation Groupe - (F/M/X)",
+      "company": "Veepee",
+      "employmentType": "Internship",
+      "location": {
+        "city": "Saint-Denis",
+        "region": null,
+        "country": null,
+        "workMode": "On-site"
+      },
+      "sectors": [
+        "Finance",
+        "Policy / Government",
+        "Sports"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-24",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "Pionnier des ventes événementielles en ligne depuis 2001 et acteur incontournable du e-commerce en Europe, Veepee collabore avec plus de 7 000 marques pour proposer des produits à forte décote, disponibles sur une durée limitée. Présent dans de nombreux univer…",
+      "applicationUrl": "https://www.arbeitnow.fr/jobs/companies/veepee/responsable-consolidation-groupe-saint-denis-256118",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "7a059168c0c4a518",
+      "title": "Key Account Manager Beverage (Vins et Spiritueux) - Marketplace F/H/X - CDI",
+      "company": "Veepee",
+      "employmentType": "Internship",
+      "location": {
+        "city": "Saint-Denis",
+        "region": null,
+        "country": null,
+        "workMode": "On-site"
+      },
+      "sectors": [
+        "Marketing & Communications",
+        "Policy / Government",
+        "Sports"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-24",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "Pionnier des ventes événementielles en ligne depuis 2001 et acteur incontournable du e-commerce en Europe, Veepee collabore avec plus de 7 000 marques pour proposer des produits à forte décote, disponibles sur une durée limitée. Présent dans de nombreux univer…",
+      "applicationUrl": "https://www.arbeitnow.fr/jobs/companies/veepee/key-account-manager-beverage-vins-et-spiritueux-marketplace-cdi-saint-denis-335003",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "b829d8dcdf402bac",
+      "title": "International Expansion - Netherlands",
+      "company": "Axle Careers",
+      "employmentType": "Internship",
+      "location": {
+        "city": "Netherlands",
+        "region": null,
+        "country": null,
+        "workMode": "On-site"
+      },
+      "sectors": [
+        "Operations",
+        "Sales / Business Development",
+        "Technology / IT"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-24",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "At Axle Energy, we’re building the infrastructure that will underpin the decarbonised energy system. Our software moves energy usage to times when electricity is cheap and green, by controlling vehicle charging, heating systems, and home batteries. We control …",
+      "applicationUrl": "https://www.arbeitnow.nl/jobs/companies/axle-careers/international-expansion-netherlands-433449",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "0bd2d4cf5fb0b3c0",
+      "title": "Senior Financial Operations Specialist",
+      "company": "My Jewellery",
+      "employmentType": "Internship",
+      "location": {
+        "city": "'s-Hertogenbosch",
+        "region": null,
+        "country": "Nederland",
+        "workMode": "On-site"
+      },
+      "sectors": [
+        "Finance",
+        "Operations"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-24",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "Met steeds meer Boutiques, internationale markten en een groeiende e-commerce business wordt ook onze financiële organisatie steeds complexer. Hoe zorgen we ervoor dat onze financiële administratie meegroeit met onze ambities? Daar speel jij als Senior Financi…",
+      "applicationUrl": "https://www.arbeitnow.nl/jobs/companies/my-jewellery/senior-financial-operations-specialist-s-hertogenbosch-453069",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "16a40b74dcad6df4",
+      "title": "Senior Financial Accountant",
+      "company": "My Jewellery",
+      "employmentType": "Internship",
+      "location": {
+        "city": "'s-Hertogenbosch",
+        "region": null,
+        "country": "Nederland",
+        "workMode": "On-site"
+      },
+      "sectors": [
+        "Finance",
+        "Operations"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-24",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "Met steeds meer Boutiques, internationale markten en een groeiende e-commerce business wordt ook onze financiële organisatie steeds complexer. Hoe zorgen we ervoor dat onze financiële administratie meegroeit met onze ambities? Daar speel jij als Senior Financi…",
+      "applicationUrl": "https://www.arbeitnow.nl/jobs/companies/my-jewellery/senior-financial-accountant-s-hertogenbosch-181429",
+      "source": "Arbeitnow"
+    },
     {
       "id": "e0c5ef994ac3c9b2",
       "title": "Senior Business Operations Manager - all genders",
@@ -6214,32 +7090,6 @@
       "source": "Arbeitnow"
     },
     {
-      "id": "28a4631ded6e640a",
-      "title": "Forward Deployed Robotics Engineer – Hardware, Software & Customer Installations (m/f/d)",
-      "company": "Batch Robotics GmbH",
-      "employmentType": "Internship",
-      "location": {
-        "city": "Munich",
-        "region": null,
-        "country": null,
-        "workMode": "On-site"
-      },
-      "sectors": [
-        "Sales / Business Development",
-        "Supply Chain",
-        "Technology / IT"
-      ],
-      "deadline": null,
-      "postedDate": "2026-12-23",
-      "reportsTo": {
-        "name": null,
-        "title": null
-      },
-      "summary": "Batch Robotics is revolutionizing how robots operate in factories — not through rigid programming or teaching by human demonstration, but with smart perception and AI intelligence. We are a team of 8 motivated people with 50 years of experience in industry and…",
-      "applicationUrl": "https://www.arbeitnow.com/jobs/companies/batch-robotics-gmbh/forward-deployed-robotics-engineer-hardware-software-customer-installations-munich-254856",
-      "source": "Arbeitnow"
-    },
-    {
       "id": "5664f3fef3f0d636",
       "title": "Technischer Produktmanager (m/w/d) Energiesysteme",
       "company": "Laszlo & Kollegen Personalberatung GmbH",
@@ -8228,6 +9078,114 @@
       "summary": "Cyclomedia heeft een sterke positie bij de Nederlandse overheid. Vrijwel alle Nederlandse overheidsorganisaties gebruiken onze beelddata in tal van werkprocessen. Als Senior Accountmanager Overheid gebruik je die positie om nieuwe opdrachten te winnen bij klan…",
       "applicationUrl": "https://www.arbeitnow.nl/jobs/companies/cyclomedia-technology/senior-accountmanager-overheid-new-business-zaltbommel-237213",
       "source": "Arbeitnow"
+    },
+    {
+      "id": "5f55f63a78c05309",
+      "title": "Communications Engineer [M/F/D)",
+      "company": "SMAROBIX",
+      "employmentType": "Internship",
+      "location": {
+        "city": "Dresden",
+        "region": null,
+        "country": null,
+        "workMode": "Hybrid"
+      },
+      "sectors": [
+        "Marketing & Communications",
+        "Technology / IT"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-23",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "About SMAROBIX AI models define what a robot should do. Whether it can do it reliably depends on the underlying system: sensors, AI models, middleware, and compute must work together within strict timing, safety, and energy limits. At SMAROBIX, we are building…",
+      "applicationUrl": "https://www.arbeitnow.com/jobs/companies/smarobix/communications-engineer-dresden-137473",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "e85a11bc89ca7c1c",
+      "title": "Senior Staff Software Engineer (R14418)",
+      "company": "Oportun",
+      "employmentType": "Internship",
+      "location": {
+        "city": "Asia",
+        "region": null,
+        "country": null,
+        "workMode": "Remote"
+      },
+      "sectors": [
+        "Finance",
+        "Operations",
+        "Technology / IT"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-23",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "Who We Are Oportun (Nasdaq: OPRT) is a mission-driven financial services company that puts its members' financial goals within reach. With intelligent borrowing, savings, and budgeting capabilities, Oportun empowers members with the confidence to build a bette…",
+      "applicationUrl": "https://remoteOK.com/remote-jobs/remote-senior-staff-software-engineer-r14418-oportun-1139447",
+      "source": "Remote OK"
+    },
+    {
+      "id": "a0aebb09404a9ed1",
+      "title": "Regional Sales Manager, Enterprise Install Base (Remote, East)",
+      "company": "Glean",
+      "employmentType": "Internship",
+      "location": {
+        "city": "US Only",
+        "region": null,
+        "country": null,
+        "workMode": "Remote"
+      },
+      "sectors": [
+        "Humanitarian / NGO",
+        "Marketing & Communications",
+        "Policy / Government",
+        "Sales / Business Development"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-23",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "About Glean: Â Glean is the Work AI platform that helps everyone work smarter with AI. What began as the industryâs most advanced enterprise search has evolved into a full-scale Work AI ecosystem, powering intelligent Search, an AI Assistant, and scalable AI…",
+      "applicationUrl": "https://remoteOK.com/remote-jobs/remote-regional-sales-manager-enterprise-install-base-remote-east-glean-1139442",
+      "source": "Remote OK"
+    },
+    {
+      "id": "5408e2fc3d50f81c",
+      "title": "Senior Data Scientist, Marketing Analytics (copy)",
+      "company": "TTEC Digital",
+      "employmentType": "Full-Time",
+      "location": {
+        "city": "US Only",
+        "region": null,
+        "country": null,
+        "workMode": "Remote"
+      },
+      "sectors": [
+        "Consulting",
+        "Data & Analytics",
+        "Marketing & Communications",
+        "Operations",
+        "Sales / Business Development",
+        "Supply Chain",
+        "Technology / IT"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-23",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "At TTEC Digital, we coach clients to ensure their employees feel valued, and fully supported, because an amazing customer experience is an employee first process. Our vision is the same, a place where employees know they can thrive. The Senior Data Scientist, …",
+      "applicationUrl": "https://remoteOK.com/remote-jobs/remote-senior-data-scientist-marketing-analytics-copy-ttec-digital-1139439",
+      "source": "Remote OK"
     },
     {
       "id": "774f1fa03c850045",
