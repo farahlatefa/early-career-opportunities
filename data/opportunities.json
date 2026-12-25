@@ -1,6 +1,6 @@
 {
   "meta": {
-    "lastUpdated": "2026-12-24T22:57:27.427896+00:00",
+    "lastUpdated": "2026-12-25T03:09:20.817786+00:00",
     "sources": [
       "Arbeitnow",
       "Remotive",
@@ -8,6 +8,429 @@
     ]
   },
   "jobs": [
+    {
+      "id": "f8d4b550a1c44a1e",
+      "title": "Client Services Manager",
+      "company": "Ogury",
+      "employmentType": "Internship",
+      "location": {
+        "city": "Cologne",
+        "region": null,
+        "country": null,
+        "workMode": "Hybrid"
+      },
+      "sectors": [
+        "Humanitarian / NGO",
+        "Marketing & Communications",
+        "Operations",
+        "Sales / Business Development",
+        "Sports",
+        "Technology / IT"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-25",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "The persona intelligence engine. Client Services Manager Cologne Client Services - / Full-Time / Hybrid About Ogury Ogury is a global adtech company powered by Persona Intelligence , its proprietary technology that enables brands and agencies to activate consi…",
+      "applicationUrl": "https://www.arbeitnow.com/jobs/companies/ogury/client-services-manager-cologne-144479",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "aea081f6b0d22a68",
+      "title": "Growth Associate Intern (all genders)",
+      "company": "Lio",
+      "employmentType": "Internship",
+      "location": {
+        "city": "Munich Office",
+        "region": null,
+        "country": null,
+        "workMode": "On-site"
+      },
+      "sectors": [
+        "Consulting",
+        "Marketing & Communications",
+        "Procurement",
+        "Sales / Business Development"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-25",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "Growth Associate Intern (Munich) AI is fundamentally changing how enterprises operate. For decades, procurement teams have relied on spreadsheets, emails and fragmented processes to manage billions in spend. As AI agents take over increasingly complex workflow…",
+      "applicationUrl": "https://www.arbeitnow.com/jobs/companies/lio/growth-associate-intern-all-genders-munich-340220",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "79b75029779a89b9",
+      "title": "Founders Associate Internship - CEO Office (all genders)",
+      "company": "Lio",
+      "employmentType": "Internship",
+      "location": {
+        "city": "Munich Office",
+        "region": null,
+        "country": null,
+        "workMode": "On-site"
+      },
+      "sectors": [
+        "Consulting",
+        "Operations",
+        "Sales / Business Development"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-25",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "You’re not just supporting leadership; you’re amplifying the impact of the CEO and shaping the initiatives that drive Lio’s growth. As a Founders Associate Intern in the CEO Office, you’ll work hands-on with the Go-to-Market team and across the company to turn…",
+      "applicationUrl": "https://www.arbeitnow.com/jobs/companies/lio/founders-associate-internship-ceo-office-all-genders-munich-460909",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "e7bd998104e89ff8",
+      "title": "Founders Associate Internship - COO Office (all genders)",
+      "company": "Lio",
+      "employmentType": "Internship",
+      "location": {
+        "city": "Munich Office",
+        "region": null,
+        "country": null,
+        "workMode": "On-site"
+      },
+      "sectors": [
+        "Consulting",
+        "Operations",
+        "Sales / Business Development",
+        "Technology / IT"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-25",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "You’re not just supporting leadership; you’re amplifying the impact of the COO and shaping the operations that keep Lio running at scale. As a Founders Associate in the COO Office, you’ll work hands-on across operations, processes, and cross-functional initiat…",
+      "applicationUrl": "https://www.arbeitnow.com/jobs/companies/lio/founders-associate-internship-coo-office-all-genders-munich-246957",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "951860ebfd03b2da",
+      "title": "AFC & KYC Operations Specialist (f/m/x)",
+      "company": "Lemon Markets",
+      "employmentType": "Internship",
+      "location": {
+        "city": "Berlin (Hybrid)",
+        "region": null,
+        "country": null,
+        "workMode": "Hybrid"
+      },
+      "sectors": [
+        "Finance",
+        "Humanitarian / NGO",
+        "Operations",
+        "Technology / IT"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-25",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "About lemon.markets 🍋 We enable anyone to be an investor. Our mission is to grow investing opportunities for all European customers and businesses. By empowering FinTechs, banks, and wealth managers to offer investment products, we help create financial well-b…",
+      "applicationUrl": "https://www.arbeitnow.com/jobs/companies/lemon-markets/afc-kyc-operations-specialist-berlin-199174",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "35aed7093e583078",
+      "title": "Customer Success Manager (DACH)",
+      "company": "Emidat GmbH",
+      "employmentType": "Internship",
+      "location": {
+        "city": "Munich",
+        "region": null,
+        "country": null,
+        "workMode": "On-site"
+      },
+      "sectors": [
+        "Sales / Business Development",
+        "Sports",
+        "Sustainability / ESG",
+        "Technology / IT"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-25",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "👷🏻‍♀️ What we do 👷🏻‍♀️ At Emidat, we get manufacturers back to manufacturing. Why it matters. Today, only 11% of employees in Germany are engaged at work , and knowledge workers spend 58% of their day on work about work . We want to live in a world where peopl…",
+      "applicationUrl": "https://www.arbeitnow.com/jobs/companies/emidat-gmbh/customer-success-manager-dach-munich-404044",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "619e92177071dee6",
+      "title": "Attendee Data Coordinator",
+      "company": "Firstglobalmanagementservicesinc",
+      "employmentType": "Internship",
+      "location": {
+        "city": null,
+        "region": null,
+        "country": null,
+        "workMode": "Hybrid"
+      },
+      "sectors": [
+        "Healthcare",
+        "Marketing & Communications",
+        "Operations",
+        "Sales / Business Development",
+        "Sports",
+        "Sustainability / ESG"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-25",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "Building a Brand Starts with a Story FIRST is a leading global brand experience agency providing Content, Creative, Digital Technology, Management & Delivery, and Data & Insights services. For 30 years, we have utilized three flexible delivery models: Embedded…",
+      "applicationUrl": "https://www.arbeitnow.co.uk/jobs/companies/firstglobalmanagementservicesinc/attendee-data-coordinator-363809",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "87206958a3040168",
+      "title": "AI Evangelist - EMEA",
+      "company": "Kong",
+      "employmentType": "Internship",
+      "location": {
+        "city": "England",
+        "region": null,
+        "country": "United Kingdom",
+        "workMode": "On-site"
+      },
+      "sectors": [
+        "Procurement",
+        "Sales / Business Development",
+        "Technology / IT"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-25",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "Help the world move AI. At Kong, we're building the connectivity layer that brings AI, APIs, and applications together. Our work helps organizations innovate faster, more securely, and more efficiently. We're looking for people who think boldly, lead with purp…",
+      "applicationUrl": "https://www.arbeitnow.co.uk/jobs/companies/kong/ai-evangelist-emea-england-105994",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "ca92f4e1baaaa28e",
+      "title": "Senior operations analyst - Transfers",
+      "company": "Seccl",
+      "employmentType": "Full-Time",
+      "location": {
+        "city": "Edinburgh",
+        "region": null,
+        "country": null,
+        "workMode": "Hybrid"
+      },
+      "sectors": [
+        "Finance",
+        "Marketing & Communications",
+        "Operations",
+        "Sales / Business Development",
+        "Technology / IT"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-25",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "Edinburgh, Hybrid working model with 2 days a week on-site About us Seccl is the Octopus-owned embedded investment platform, on a mission to help more people invest, and invest well. We’re building the infrastructure behind the next generation of investing. Ou…",
+      "applicationUrl": "https://www.arbeitnow.co.uk/jobs/companies/seccl/senior-operations-analyst-transfers-edinburgh-132833",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "dcbe602232bff1e4",
+      "title": "Unity Intern",
+      "company": "Wearebeyondsports",
+      "employmentType": "Internship",
+      "location": {
+        "city": "Alkmaar",
+        "region": null,
+        "country": null,
+        "workMode": "On-site"
+      },
+      "sectors": [
+        "Sports",
+        "Technology / IT"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-25",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "Join Our Team as a Unity Developer Intern at Beyond Sports! Hi, I’m Leon, part of the team here at Beyond Sports, and I’d love to invite you to consider joining us as a Unity Developer Intern! Beyond Sports is a visualization company that is changing the way t…",
+      "applicationUrl": "https://www.arbeitnow.nl/jobs/companies/wearebeyondsports/unity-intern-alkmaar-193581",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "a54542d630d96ea9",
+      "title": "Senior Marketingcommunicatieadviseur",
+      "company": "Movares",
+      "employmentType": "Internship",
+      "location": {
+        "city": "Utrecht",
+        "region": null,
+        "country": "Nederland",
+        "workMode": "On-site"
+      },
+      "sectors": [
+        "Marketing & Communications"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-25",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "Jouw impact bij Movares Jij zorgt dat de expertise van Movares niet alleen wordt gezien, maar ook leidt tot een sterkere marktpositie, hechtere klantrelaties en nieuwe opdrachten. Dit ga je doen bij Movares Jij bent strategisch businesspartner voor directies e…",
+      "applicationUrl": "https://www.arbeitnow.nl/jobs/companies/movares/senior-marketingcommunicatieadviseur-utrecht-102244",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "8bbfc6d0cbfac438",
+      "title": "Data & AI Governance Consultant",
+      "company": "adesso Netherlands",
+      "employmentType": "Internship",
+      "location": {
+        "city": "Utrecht",
+        "region": null,
+        "country": "Nederland",
+        "workMode": "Hybrid"
+      },
+      "sectors": [
+        "Consulting",
+        "Technology / IT"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-25",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "Help organisaties om data en AI verantwoord, betrouwbaar en effectief in te zetten. Data- en AI-governance is meer dan beleid en procedures. Het zorgt ervoor dat organisaties grip krijgen op hun data, betere beslissingen nemen en AI op een verantwoorde manier …",
+      "applicationUrl": "https://www.arbeitnow.nl/jobs/companies/adesso-netherlands/data-ai-governance-consultant-utrecht-59698",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "b0fc784f99802f1f",
+      "title": "Medior AI Engineer",
+      "company": "adesso Netherlands",
+      "employmentType": "Internship",
+      "location": {
+        "city": "Utrecht",
+        "region": null,
+        "country": "Nederland",
+        "workMode": "Hybrid"
+      },
+      "sectors": [
+        "Consulting",
+        "Finance",
+        "Technology / IT"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-25",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "Van slimme AI-modellen naar oplossingen die écht werken. Een AI-model bouwen is één ding. Zorgen dat het betrouwbaar draait, gekoppeld is aan echte data en waarde toevoegt bij een klant: daar wordt het interessant. Bij adesso werk je aan AI-oplossingen die ver…",
+      "applicationUrl": "https://www.arbeitnow.nl/jobs/companies/adesso-netherlands/medior-ai-engineer-utrecht-267516",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "c69dfd9a52e3104f",
+      "title": "Senior AI Engineer",
+      "company": "adesso Netherlands",
+      "employmentType": "Internship",
+      "location": {
+        "city": "Utrecht",
+        "region": null,
+        "country": "Nederland",
+        "workMode": "Hybrid"
+      },
+      "sectors": [
+        "Consulting",
+        "Finance",
+        "Sales / Business Development",
+        "Technology / IT"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-25",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "Jij zet AI-projecten op vanuit de inhoud en leidt ze tot een tevreden klant. Een sterk model bouwen is één ding. Een klant laten zien wat AI voor hem kan doen, de juiste oplossing bedenken en die betrouwbaar in productie krijgen: dat is jouw vak. Als Senior AI…",
+      "applicationUrl": "https://www.arbeitnow.nl/jobs/companies/adesso-netherlands/senior-ai-engineer-utrecht-313300",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "a5734c7cbe2e3918",
+      "title": "Data & AI Strategic Consultant",
+      "company": "adesso Netherlands",
+      "employmentType": "Internship",
+      "location": {
+        "city": "Utrecht",
+        "region": null,
+        "country": "Nederland",
+        "workMode": "Hybrid"
+      },
+      "sectors": [
+        "Consulting",
+        "Sales / Business Development",
+        "Technology / IT"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-25",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "Functieomschrijving Organisaties willen meer met data en AI, maar de weg ernaartoe is vaak onduidelijk. Als consultant help jij onze klanten om het volledige potentieel van hun data te benutten, van strategie tot werkende praktijk. Je overbrugt de kloof tussen…",
+      "applicationUrl": "https://www.arbeitnow.nl/jobs/companies/adesso-netherlands/data-ai-strategic-consultant-utrecht-262786",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "8d958aff7bd0a558",
+      "title": "Meewerk Stage Marketing & Communicatie",
+      "company": "Heras B.V.",
+      "employmentType": "Internship",
+      "location": {
+        "city": "Oirschot",
+        "region": null,
+        "country": "Nederland",
+        "workMode": "On-site"
+      },
+      "sectors": [
+        "Marketing & Communications"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-25",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "Wij zoeken voor onze afdeling marketing en communicatie een enthousiaste en pro actieve stagiaire die zich gaat focussen op ondersteuning van campagnes en creëren van content. Lijkt je dit iets? Solliciteer dan nu! Let op: de stageperiode waarvoor wij zoeken i…",
+      "applicationUrl": "https://www.arbeitnow.nl/jobs/companies/heras-bv/meewerk-stage-marketing-communicatie-oirschot-466292",
+      "source": "Arbeitnow"
+    },
     {
       "id": "28a4631ded6e640a",
       "title": "Forward Deployed Robotics Engineer – Hardware, Software & Customer Installations (m/f/d)",
@@ -5307,6 +5730,85 @@
       "summary": "We are looking for a skilled and passionate Engineering Manager to join our Alwin Agents Runtime Team in the Amsterdam office. Working in a bootstrapped and profitable scaleup, you'll have the unique opportunity to lead a team building the intelligence layer t…",
       "applicationUrl": "https://www.arbeitnow.nl/jobs/companies/datasnipper/engineering-manager-alwin-agent-runtime-amsterdam-200103",
       "source": "Arbeitnow"
+    },
+    {
+      "id": "adfa53d5eb23910e",
+      "title": "Stage - Technicien(ne) mise en service robotique (F/H)",
+      "company": "Exotec",
+      "employmentType": "Internship",
+      "location": {
+        "city": "Ajaccio",
+        "region": null,
+        "country": "France",
+        "workMode": "On-site"
+      },
+      "sectors": [
+        "Marketing & Communications"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-24",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "Chez Exotec, nous concevons des solutions robotiques d'automatisation d'entrepôts complètes, fiables et faciles à déployer. En tant que concepteur, fabricant et intégrateur de nos propres solutions, nous accompagnons certaines des plus grandes marques mondiale…",
+      "applicationUrl": "https://www.arbeitnow.fr/jobs/companies/exotec/stage-technicienne-mise-en-service-robotique-f-h-ajaccio-187421",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "7d1e5d42fd176566",
+      "title": "Senior Security Engineer",
+      "company": "Think Ahead",
+      "employmentType": "Internship",
+      "location": {
+        "city": "US Only",
+        "region": null,
+        "country": null,
+        "workMode": "On-site"
+      },
+      "sectors": [
+        "Data & Analytics",
+        "Operations",
+        "Sales / Business Development",
+        "Technology / IT"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-24",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "AHEAD builds platforms for digital business. By weaving together advances in cloud infrastructure, automation and analytics, and software delivery, we help enterprises deliver on the promise of digital transformation. Â AtÂ AHEAD, we prioritize creating a cult…",
+      "applicationUrl": "https://remoteOK.com/remote-jobs/remote-senior-security-engineer-think-ahead-1139489",
+      "source": "Remote OK"
+    },
+    {
+      "id": "1449eecbad9ca640",
+      "title": "Solution Architect - US",
+      "company": "Stardog",
+      "employmentType": "Full-Time",
+      "location": {
+        "city": "US Only",
+        "region": null,
+        "country": null,
+        "workMode": "Remote"
+      },
+      "sectors": [
+        "Consulting",
+        "Data & Analytics",
+        "Operations",
+        "Sales / Business Development",
+        "Technology / IT"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-24",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "Stardog, the leading Enterprise Knowledge Graph platform, turns data into knowledge to power more effective digital transformations. Industry leaders including Bosch, NASA, and Raytheon use Stardog to create a flexible data layer that can support countless app…",
+      "applicationUrl": "https://remoteOK.com/remote-jobs/remote-solution-architect-us-stardog-1139488",
+      "source": "Remote OK"
     },
     {
       "id": "e0c5ef994ac3c9b2",
