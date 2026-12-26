@@ -1,6 +1,6 @@
 {
   "meta": {
-    "lastUpdated": "2026-12-25T22:57:32.466222+00:00",
+    "lastUpdated": "2026-12-26T03:02:57.293778+00:00",
     "sources": [
       "Arbeitnow",
       "Remotive",
@@ -8,6 +8,355 @@
     ]
   },
   "jobs": [
+    {
+      "id": "db862909569410e5",
+      "title": "Founders Associate, Growth (Munich Office)",
+      "company": "Dataleap",
+      "employmentType": "Full-Time",
+      "location": {
+        "city": "Munich",
+        "region": null,
+        "country": null,
+        "workMode": "On-site"
+      },
+      "sectors": [
+        "Consulting",
+        "Sales / Business Development"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-26",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "About Dataleap Dataleap is the agentic operating system for the enterprise: a coding agent for business users. With Dataleap, teams build, scale and manage agentic systems, where agents, apps and chat work as one connected system. Agents do the grunt work, and…",
+      "applicationUrl": "https://www.arbeitnow.com/jobs/companies/dataleap/founders-associate-growth-munich-office-195277",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "d1841823bbf87ac2",
+      "title": "Senior Sales Engineer - UK",
+      "company": "Samsara",
+      "employmentType": "Internship",
+      "location": {
+        "city": null,
+        "region": null,
+        "country": null,
+        "workMode": "Hybrid"
+      },
+      "sectors": [
+        "Consulting",
+        "Marketing & Communications",
+        "Operations",
+        "Sales / Business Development",
+        "Sports",
+        "Supply Chain",
+        "Sustainability / ESG",
+        "Technology / IT"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-26",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "Who we are Samsara (NYSE: IOT) is the pioneer of the Connected Operations™ Cloud, which is a platform that enables organizations that depend on physical operations to harness Internet of Things (IoT) data to develop actionable insights and improve their operat…",
+      "applicationUrl": "https://www.arbeitnow.co.uk/jobs/companies/samsara/senior-sales-engineer-uk-176100",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "55d251aa406faaea",
+      "title": "Customer Success Manager, SMB",
+      "company": "Hiya",
+      "employmentType": "Internship",
+      "location": {
+        "city": "London",
+        "region": null,
+        "country": "UK",
+        "workMode": "Hybrid"
+      },
+      "sectors": [
+        "Marketing & Communications",
+        "Sales / Business Development"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-26",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "About Hiya At Hiya, we’re making business calls more trusted, useful, and effective. Voice remains one of the most important ways businesses communicate with their customers, but the value of a call depends on trust. When customers do not recognize who is call…",
+      "applicationUrl": "https://www.arbeitnow.co.uk/jobs/companies/hiya/customer-success-manager-smb-london-254526",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "ebf14e5a7600dce7",
+      "title": "Account Executive, Mid-Market (Billing)",
+      "company": "Airwallex",
+      "employmentType": "Internship",
+      "location": {
+        "city": "UK - London",
+        "region": null,
+        "country": null,
+        "workMode": "On-site"
+      },
+      "sectors": [
+        "Finance",
+        "Operations",
+        "Policy / Government",
+        "Sales / Business Development",
+        "Sports"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-26",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "About Airwallex Airwallex is the AI-native financial operating system for a real-time, intelligent economy. More than 675,000 businesses, including McLaren Racing, Qantas, SHEIN, and TikTok, use us, directly or through our platform partners, to run their finan…",
+      "applicationUrl": "https://www.arbeitnow.co.uk/jobs/companies/airwallex/account-executive-mid-market-billing-london-71412",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "bce2eb46964571b9",
+      "title": "Enterprise Core Sales Engineer - France",
+      "company": "Samsara",
+      "employmentType": "Internship",
+      "location": {
+        "city": null,
+        "region": null,
+        "country": null,
+        "workMode": "Hybrid"
+      },
+      "sectors": [
+        "Consulting",
+        "Marketing & Communications",
+        "Operations",
+        "Sales / Business Development",
+        "Sports",
+        "Supply Chain",
+        "Sustainability / ESG",
+        "Technology / IT"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-26",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "Who we are Samsara (NYSE: IOT) is the pioneer of the Connected Operations™ Cloud, which is a platform that enables organizations that depend on physical operations to harness Internet of Things (IoT) data to develop actionable insights and improve their operat…",
+      "applicationUrl": "https://www.arbeitnow.fr/jobs/companies/samsara/enterprise-core-sales-engineer-france-386680",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "0d898831a04ec262",
+      "title": "Hôte(sse) d'accueil - Corporate",
+      "company": "Alta Ares",
+      "employmentType": "Internship",
+      "location": {
+        "city": "Paris",
+        "region": null,
+        "country": null,
+        "workMode": "On-site"
+      },
+      "sectors": [
+        "Healthcare",
+        "Operations",
+        "Technology / IT"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-26",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "About Alta Ares Alta Ares is an air defense Neoprime. We build AI-guided interceptors to counter drones and cruise missiles, along with the software platform that powers them. Our customers are NATO-aligned militaries and defense institutions, and our systems …",
+      "applicationUrl": "https://www.arbeitnow.fr/jobs/companies/alta-ares/hotesse-daccueil-corporate-paris-359393",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "15f9d22d95b6f473",
+      "title": "Agent de sécurité et sûreté",
+      "company": "Alta Ares",
+      "employmentType": "Internship",
+      "location": {
+        "city": "Paris",
+        "region": null,
+        "country": null,
+        "workMode": "On-site"
+      },
+      "sectors": [
+        "Operations",
+        "Technology / IT"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-26",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "About Alta Ares Alta Ares is an air defense Neoprime. We build AI-guided interceptors to counter drones and cruise missiles, along with the software platform that powers them. Our customers are NATO-aligned militaries and defense institutions, and our systems …",
+      "applicationUrl": "https://www.arbeitnow.fr/jobs/companies/alta-ares/agent-de-securite-et-surete-paris-81533",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "bb25ba3ed520b5dd",
+      "title": "Marketing & Communication - Internship (6 months)",
+      "company": "Alta Ares",
+      "employmentType": "Internship",
+      "location": {
+        "city": "Paris",
+        "region": null,
+        "country": null,
+        "workMode": "On-site"
+      },
+      "sectors": [
+        "Data & Analytics",
+        "Marketing & Communications",
+        "Operations",
+        "Sales / Business Development",
+        "Supply Chain",
+        "Technology / IT"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-26",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "About Alta Ares Alta Ares is an air defense Neoprime. We build AI-guided interceptors to counter drones and cruise missiles, along with the software platform that powers them. Our customers are NATO-aligned militaries and defense institutions, and our systems …",
+      "applicationUrl": "https://www.arbeitnow.fr/jobs/companies/alta-ares/marketing-communication-internship-6-months-paris-15368",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "924f7e655270a169",
+      "title": "Experienced Data Engineer",
+      "company": "Backmarket",
+      "employmentType": "Internship",
+      "location": {
+        "city": "Paris",
+        "region": null,
+        "country": null,
+        "workMode": "Hybrid"
+      },
+      "sectors": [
+        "Data & Analytics",
+        "Marketing & Communications",
+        "Operations",
+        "Sales / Business Development",
+        "Supply Chain",
+        "Sustainability / ESG",
+        "Technology / IT"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-26",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "Hi, we’re Back Market. We’re here to help make tech reliable, affordable, and better than new . We're a global marketplace for refurbished devices, helping lower our collective environmental impact by providing trustworthy, affordable tech with 92% less carbon…",
+      "applicationUrl": "https://www.arbeitnow.fr/jobs/companies/backmarket/experienced-data-engineer-paris-247755",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "f9baa17ae3aea287",
+      "title": "Software Project Manager (Warehouse Management)",
+      "company": "SwissPeak Partners GmbH",
+      "employmentType": "Internship",
+      "location": {
+        "city": "Zurich",
+        "region": null,
+        "country": "Switzerland",
+        "workMode": "On-site"
+      },
+      "sectors": [
+        "Supply Chain",
+        "Technology / IT"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-26",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "Für unseren Kunden, ein international tätiges Schweizer Unternehmen im Bereich Intralogistik und Automation, suchen wir einen Software Project Manager, der die Softwareseite von Kundenprojekten vom Projektstart bis zur Endabnahme verantwortet. Ihre Aufgaben Le…",
+      "applicationUrl": "https://www.arbeitnow.ch/jobs/companies/swisspeak-partners-gmbh/software-project-manager-warehouse-management-zurich-53400",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "e170bd6c32816710",
+      "title": "Senior IT & Cybersecurity Auditor",
+      "company": "SwissPeak Partners GmbH",
+      "employmentType": "Internship",
+      "location": {
+        "city": "Basel",
+        "region": null,
+        "country": "Switzerland",
+        "workMode": "On-site"
+      },
+      "sectors": [
+        "Finance",
+        "Operations",
+        "Technology / IT"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-26",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "We are currently looking for an experienced Senior IT & Cybersecurity Auditor to join an international financial services environment and contribute to strengthening its technology, cybersecurity and risk management landscape. In this role, you will combine yo…",
+      "applicationUrl": "https://www.arbeitnow.ch/jobs/companies/swisspeak-partners-gmbh/senior-it-cybersecurity-auditor-basel-408062",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "aa924439f69a2149",
+      "title": "Senior Platform Engineer",
+      "company": "SwissPeak Partners GmbH",
+      "employmentType": "Internship",
+      "location": {
+        "city": "Basel",
+        "region": null,
+        "country": "Switzerland",
+        "workMode": "On-site"
+      },
+      "sectors": [
+        "Technology / IT"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-26",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "For one of our clients, an established Swiss Bank with an international presence, we are looking for a Senior Platform Engineer with experience in OpenShift and infrastructure automation tools. In this role, you would join an experienced team responsible for t…",
+      "applicationUrl": "https://www.arbeitnow.ch/jobs/companies/swisspeak-partners-gmbh/senior-platform-engineer-basel-127216",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "6f0c7efc3c08c64a",
+      "title": "Senior adviseur geotechniek",
+      "company": "Movares",
+      "employmentType": "Full-Time",
+      "location": {
+        "city": "Utrecht",
+        "region": null,
+        "country": "Nederland",
+        "workMode": "On-site"
+      },
+      "sectors": [
+        "Technology / IT"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-26",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "Jouw impact bij Movares Jij zorgt met jouw geotechnisch advies dat civiele projecten veilig, uitvoerbaar en toekomstbestendig gerealiseerd kunnen worden. Dit ga je doen bij Movares Je werkt aan geotechnische analyses, adviezen en ontwerpen voor civiele en infr…",
+      "applicationUrl": "https://www.arbeitnow.nl/jobs/companies/movares/senior-adviseur-geotechniek-utrecht-168374",
+      "source": "Arbeitnow"
+    },
     {
       "id": "f8d4b550a1c44a1e",
       "title": "Client Services Manager",
@@ -3343,6 +3692,57 @@
       "summary": "Wij zijn Urban Arrow. Het iconische merk voor elektrische bakfietsen. Samen streven we onze ambitie na om elektrische bakfietsen verder de wereld over te brengen en maken we steden schoner, stiller én leefbaarder. Bovendien zijn we met trots onderdeel van Pon,…",
       "applicationUrl": "https://www.arbeitnow.nl/jobs/companies/urban-arrow/stage-supply-chain-at-urban-arrow-amsterdam-499274",
       "source": "Arbeitnow"
+    },
+    {
+      "id": "d919eaf82dab3517",
+      "title": "Praktikum Newsletter schreiben Medical Writing & Content Marketing – Ästhetische Medizin (m/w/d)",
+      "company": "GETHR",
+      "employmentType": "Internship",
+      "location": {
+        "city": "Berlin",
+        "region": null,
+        "country": null,
+        "workMode": "Hybrid"
+      },
+      "sectors": [
+        "Biology & Life Sciences",
+        "Healthcare",
+        "Marketing & Communications",
+        "Sales / Business Development"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-25",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "The future of health needs better storytelling. Du möchtest nicht einfach nur Texte schreiben, sondern medizinisches Wissen vermitteln, komplexe wissenschaftliche Themen verständlich machen und mit deinen Inhalten etwas bewegen? Du interessierst dich für ästhe…",
+      "applicationUrl": "https://www.arbeitnow.com/jobs/companies/gethr/praktikum-newsletter-schreiben-medical-writing-content-marketing-asthetische-medizin-berlin-192328",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "d29950cf0e610b42",
+      "title": "Senior Product Strategist (Freelance | Mat Leave)",
+      "company": "Current",
+      "employmentType": "Internship",
+      "location": {
+        "city": "US Only",
+        "region": null,
+        "country": null,
+        "workMode": "On-site"
+      },
+      "sectors": [
+        "Marketing & Communications"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-25",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "ABOUT THE ROLE Current is looking for a Senior Product Strategist to develop digital product strategies that connect client business objectives, audience needs, and technology capabilities. Working closely with product designers, producers, and technology lead…",
+      "applicationUrl": "https://remoteOK.com/remote-jobs/remote-senior-product-strategist-freelance-mat-leave-current-1139523",
+      "source": "Remote OK"
     },
     {
       "id": "28a4631ded6e640a",
