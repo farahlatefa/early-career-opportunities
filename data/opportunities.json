@@ -1,6 +1,6 @@
 {
   "meta": {
-    "lastUpdated": "2026-12-27T00:51:36.040950+00:00",
+    "lastUpdated": "2026-12-27T07:17:34.200988+00:00",
     "sources": [
       "Arbeitnow",
       "Remotive",
@@ -8,6 +8,423 @@
     ]
   },
   "jobs": [
+    {
+      "id": "a9141bf256c58cde",
+      "title": "Werkstudent: Strategie, Ausschreibungen & Projektorganisation (m/w/d)",
+      "company": "VitaForst International Management of Forest & Landscape e.K.",
+      "employmentType": "Internship",
+      "location": {
+        "city": "Zülpich",
+        "region": null,
+        "country": "Deutschland",
+        "workMode": "Remote"
+      },
+      "sectors": [
+        "Marketing & Communications",
+        "Sports",
+        "Technology / IT"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-27",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "Als Werkstudent unterstützt du die Geschäftsführung von VitaForst bei der Recherche, Vorbereitung und Organisation von Projekten, Ausschreibungen und strategischen Entwicklungen. Ziel der Tätigkeit ist es, diese organisatorisch zu entlasten und gleichzeitig Ei…",
+      "applicationUrl": "https://www.arbeitnow.com/jobs/companies/vitaforst-international-management-of-forest-landscape-ek/werkstudent-strategie-ausschreibungen-projektorganisation-zulpich-448939",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "13a44dcaf96482ff",
+      "title": "Senior Group Accountant (m/f/d)",
+      "company": "SGB-SMIT Group",
+      "employmentType": "Internship",
+      "location": {
+        "city": "Regensburg",
+        "region": null,
+        "country": "Germany",
+        "workMode": "Hybrid"
+      },
+      "sectors": [
+        "Finance",
+        "Supply Chain",
+        "Sustainability / ESG"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-27",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "Transform with us the future of energy ⚡ The SGB‑SMIT Group is an international transformer manufacturer with locations in Europe, Asia and America . With reliable transformer technology, the company actively supports the global energy transition in areas such…",
+      "applicationUrl": "https://www.arbeitnow.com/jobs/companies/sgb-smit-group/senior-group-accountant-regensburg-435505",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "c00c3f18e716a287",
+      "title": "Mitarbeiter Prozess- und Qualitätsmanagement (m/w/d)",
+      "company": "FLC-GROUP",
+      "employmentType": "Internship",
+      "location": {
+        "city": "Essen",
+        "region": null,
+        "country": null,
+        "workMode": "Hybrid"
+      },
+      "sectors": [
+        "Finance"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-27",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "Über die FLC-GROUP Die FLC-GROUP vereint Catering, Gemeinschaftsverpflegung und verschiedene Dienstleistungen in einer Unternehmensgruppe. Mit mehreren eigenständigen Gesellschaften versorgt die FLC-GROUP Kitas, Schulen, soziale Einrichtungen und Großveranstal…",
+      "applicationUrl": "https://www.arbeitnow.com/jobs/companies/flc-group/mitarbeiter-prozess-und-qualitatsmanagement-essen-112123",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "6105d5697a17eb8a",
+      "title": "Forward Deployed Engineer - ML (London)",
+      "company": "Modal",
+      "employmentType": "Internship",
+      "location": {
+        "city": "London",
+        "region": null,
+        "country": null,
+        "workMode": "On-site"
+      },
+      "sectors": [
+        "Marketing & Communications",
+        "Sales / Business Development",
+        "Technology / IT"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-27",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "About Us: AI needs a new infrastructure layer. We're building it at Modal. Every era of computing brought new workloads that previous infrastructure couldn't support: mainframes, databases, and the cloud. Each time, the company that rebuilt the layer underneat…",
+      "applicationUrl": "https://www.arbeitnow.co.uk/jobs/companies/modal/forward-deployed-engineer-ml-london-326418",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "8bb19009d325a555",
+      "title": "Software Engineer, ML Ops",
+      "company": "Cohere",
+      "employmentType": "Internship",
+      "location": {
+        "city": "London",
+        "region": null,
+        "country": null,
+        "workMode": "Remote"
+      },
+      "sectors": [
+        "Marketing & Communications",
+        "Technology / IT"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-27",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "Who are we? Cohere is the leading security-first enterprise AI company. We build cutting-edge foundation AI models and end-to-end products that are designed to solve real-world business problems. We’re training and deploying frontier models for enterprises who…",
+      "applicationUrl": "https://www.arbeitnow.co.uk/jobs/companies/cohere/software-engineer-ml-ops-london-27369",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "7d05ecbd56e5c879",
+      "title": "Activation Specialist (London)",
+      "company": "LangChain",
+      "employmentType": "Internship",
+      "location": {
+        "city": "London",
+        "region": null,
+        "country": null,
+        "workMode": "On-site"
+      },
+      "sectors": [
+        "Data & Analytics",
+        "Technology / IT"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-27",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "About Us At LangChain, our mission is to enable every company to own its intelligence. We believe agents will transform how companies operate, and we're building the foundation to make that future possible. Our open-source harnesses and LangSmith platform give…",
+      "applicationUrl": "https://www.arbeitnow.co.uk/jobs/companies/langchain/activation-specialist-london-224111",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "594928999238a7f7",
+      "title": "AWS Cloud Security Engineer",
+      "company": "Jobgether",
+      "employmentType": "Internship",
+      "location": {
+        "city": "UK",
+        "region": null,
+        "country": null,
+        "workMode": "Hybrid"
+      },
+      "sectors": [
+        "Operations",
+        "Technology / IT"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-27",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "This position is listed on behalf of a partner company, who manages all applications and next steps. Our partner is looking for an AWS Cloud Security Engineer based in Manchester, United Kingdom. As an AWS Cloud Security Engineer, you will play a key role in p…",
+      "applicationUrl": "https://www.arbeitnow.co.uk/jobs/companies/jobgether/aws-cloud-security-engineer-uk-57025",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "418acb03928153c7",
+      "title": "Market Data Analyst - Dry Bulk",
+      "company": "Kpler",
+      "employmentType": "Internship",
+      "location": {
+        "city": "United Kingdom",
+        "region": null,
+        "country": null,
+        "workMode": "On-site"
+      },
+      "sectors": [
+        "Data & Analytics",
+        "Operations",
+        "Policy / Government",
+        "Sales / Business Development",
+        "Supply Chain"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-27",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "At Kpler, we are dedicated to helping our clients navigate complex markets with ease. By simplifying global trade information and providing valuable insights, we empower organisations to make informed decisions in commodities, energy, and maritime sectors. Sin…",
+      "applicationUrl": "https://www.arbeitnow.co.uk/jobs/companies/kpler/market-data-analyst-dry-bulk-united-kingdom-203562",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "a9327043d8ac9451",
+      "title": "Data Analyst",
+      "company": "Avepoint",
+      "employmentType": "Full-Time",
+      "location": {
+        "city": "London",
+        "region": null,
+        "country": null,
+        "workMode": "On-site"
+      },
+      "sectors": [
+        "Data & Analytics",
+        "Finance",
+        "Marketing & Communications",
+        "Sales / Business Development"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-27",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "Job Summary: AvePoint is seeking a highly analytical Data Analyst to support and scale our global partner business. In this role, you will analyze data across our partner ecosystem—including sales performance, customer usage, licensing, and marketing—to provid…",
+      "applicationUrl": "https://www.arbeitnow.co.uk/jobs/companies/avepoint/data-analyst-london-308956",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "3574ce70e0861ffa",
+      "title": "Junior Financial Controller",
+      "company": "Nivoda",
+      "employmentType": "Internship",
+      "location": {
+        "city": "Remote - European timezone",
+        "region": null,
+        "country": null,
+        "workMode": "Remote"
+      },
+      "sectors": [
+        "Finance",
+        "Operations",
+        "Sales / Business Development",
+        "Supply Chain"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-27",
+      "reportsTo": {
+        "name": null,
+        "title": "a Group Controller and work closely with our accounting team in India, FinOps and Tax"
+      },
+      "summary": "About Nivoda 💎 Nivoda is the B2B marketplace rebuilding how the jewellery industry works. We connect independent jewellery retailers with a global network of diamond and gemstone suppliers, so a jeweller in Denver or Devon can source from anywhere in the world…",
+      "applicationUrl": "https://www.arbeitnow.co.uk/jobs/companies/nivoda/junior-financial-controller-amsterdam-247608",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "4caf6b8c69b195bd",
+      "title": "BI Engineer",
+      "company": "Jobgether",
+      "employmentType": "Internship",
+      "location": {
+        "city": "France",
+        "region": null,
+        "country": null,
+        "workMode": "Hybrid"
+      },
+      "sectors": [
+        "Data & Analytics",
+        "Operations",
+        "Sales / Business Development",
+        "Supply Chain",
+        "Technology / IT"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-27",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "This position is listed on behalf of a partner company, who manages all applications and next steps. Our partner is looking for a BI Engineer based in France . As a BI Engineer, you will play a key role in transforming raw data into meaningful insights that su…",
+      "applicationUrl": "https://www.arbeitnow.fr/jobs/companies/jobgether/bi-engineer-france-31343",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "c5ed03b15e79fa6f",
+      "title": "AML Customer Excellence Lead, EU",
+      "company": "Jobgether",
+      "employmentType": "Internship",
+      "location": {
+        "city": "France",
+        "region": null,
+        "country": null,
+        "workMode": "On-site"
+      },
+      "sectors": [
+        "Data & Analytics",
+        "Marketing & Communications",
+        "Operations",
+        "Sales / Business Development"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-27",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "This position is listed on behalf of a partner company, who manages all applications and next steps. Our partner is looking for an AML Customer Excellence Lead, EU based in France. The AML Customer Excellence Lead will drive customer experience and support ope…",
+      "applicationUrl": "https://www.arbeitnow.fr/jobs/companies/jobgether/aml-customer-excellence-lead-eu-france-252033",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "c57e6c12823de630",
+      "title": "Product Marketing & Growth Manager – 6-month contract (H/F)",
+      "company": "PYSAE",
+      "employmentType": "Internship",
+      "location": {
+        "city": "Paris",
+        "region": null,
+        "country": "France",
+        "workMode": "On-site"
+      },
+      "sectors": [
+        "Marketing & Communications",
+        "Sales / Business Development",
+        "Sports",
+        "Technology / IT"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-27",
+      "reportsTo": {
+        "name": null,
+        "title": "our Chief Revenue Officer (CRO), you will own product marketing and growth: generating demand throug"
+      },
+      "summary": "About Pysae Pysae is a French SaaS company building real-time fleet supervision (AVM / SAEIV) and workforce management software for public transport operators. Bus networks, coach operators and transport authorities in France and across Europe rely on our plat…",
+      "applicationUrl": "https://www.arbeitnow.fr/jobs/companies/pysae/product-marketing-growth-manager-6-month-contract-h-f-paris-95452",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "9620d8a17def5b46",
+      "title": "AML Customer Excellence Lead, EU",
+      "company": "Jobgether",
+      "employmentType": "Internship",
+      "location": {
+        "city": "Switzerland",
+        "region": null,
+        "country": null,
+        "workMode": "On-site"
+      },
+      "sectors": [
+        "Data & Analytics",
+        "Marketing & Communications",
+        "Operations",
+        "Sales / Business Development"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-27",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "This position is listed on behalf of a partner company, who manages all applications and next steps. Our partner is looking for an AML Customer Excellence Lead, EU based in Switzerland. The AML Customer Excellence Lead will drive customer experience and suppor…",
+      "applicationUrl": "https://www.arbeitnow.ch/jobs/companies/jobgether/aml-customer-excellence-lead-eu-switzerland-234024",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "e65af63f08b015aa",
+      "title": "Account Manager - EMEA",
+      "company": "Jobgether",
+      "employmentType": "Internship",
+      "location": {
+        "city": "Switzerland",
+        "region": null,
+        "country": null,
+        "workMode": "Remote"
+      },
+      "sectors": [
+        "Policy / Government",
+        "Sales / Business Development"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-27",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "This position is listed on behalf of a partner company, who manages all applications and next steps. Our partner is looking for an Account Manager - EMEA based in Switzerland. As an Account Manager, you will play a key role in building strong, long-term relati…",
+      "applicationUrl": "https://www.arbeitnow.ch/jobs/companies/jobgether/account-manager-emea-switzerland-324577",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "d70807cf096eb585",
+      "title": "AI Engineer",
+      "company": "CCS Connects",
+      "employmentType": "Internship",
+      "location": {
+        "city": "Woerden",
+        "region": null,
+        "country": "Nederland",
+        "workMode": "On-site"
+      },
+      "sectors": [
+        "Technology / IT"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-27",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "Your mission At CCS, you'll help shape how AI changes our company and the insurance software we deliver. You'll join the AmplifAI team, as an R&D team working alongside our AI Lead on the company-wide AI transformation. You'll explore which AI developments mat…",
+      "applicationUrl": "https://www.arbeitnow.nl/jobs/companies/ccs-connects/ai-engineer-woerden-165326",
+      "source": "Arbeitnow"
+    },
     {
       "id": "db862909569410e5",
       "title": "Founders Associate, Growth (Munich Office)",
@@ -2466,6 +2883,59 @@
       },
       "summary": "Software is not just vital but a strategic cornerstone of our operations. We're looking for a Full-Stack Software Engineer (Java/TypeScript) to build the software our customers rely on - from pharma cold-chain visibility that helps temperature-sensitive medici…",
       "applicationUrl": "https://remoteOK.com/remote-jobs/remote-full-stack-software-engineer-skycell-ag-1139530",
+      "source": "Remote OK"
+    },
+    {
+      "id": "58015fce83ea242b",
+      "title": "Professional Services Associate Project Manager (Remote)",
+      "company": "CrowdStrike",
+      "employmentType": "Full-Time",
+      "location": {
+        "city": "US Only",
+        "region": null,
+        "country": null,
+        "workMode": "Remote"
+      },
+      "sectors": [
+        "Humanitarian / NGO",
+        "Sales / Business Development",
+        "Technology / IT"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-26",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "As a global leader in cybersecurity, CrowdStrike protects the people, processes and technologies that drive modern organizations. Since 2011, our mission hasnât changed â weâre here to stop breaches, and weâve redefined modern security with the worldâ…",
+      "applicationUrl": "https://remoteOK.com/remote-jobs/remote-professional-services-associate-project-manager-remote-crowdstrike-1139535",
+      "source": "Remote OK"
+    },
+    {
+      "id": "2b7c21423798ec6c",
+      "title": "Professional Services Technical Operations Engineer- Agentic AI (Remote)",
+      "company": "CrowdStrike",
+      "employmentType": "Internship",
+      "location": {
+        "city": "US Only",
+        "region": null,
+        "country": null,
+        "workMode": "Remote"
+      },
+      "sectors": [
+        "Consulting",
+        "Humanitarian / NGO",
+        "Operations",
+        "Technology / IT"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-26",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "As a global leader in cybersecurity, CrowdStrike protects the people, processes and technologies that drive modern organizations. Since 2011, our mission hasnât changed â weâre here to stop breaches, and weâve redefined modern security with the worldâ…",
+      "applicationUrl": "https://remoteOK.com/remote-jobs/remote-professional-services-technical-operations-engineer-agentic-ai-remote-crowdstrike-1139534",
       "source": "Remote OK"
     },
     {
