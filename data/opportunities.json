@@ -1,6 +1,6 @@
 {
   "meta": {
-    "lastUpdated": "2026-12-28T01:07:29.279335+00:00",
+    "lastUpdated": "2026-12-28T08:08:46.208278+00:00",
     "sources": [
       "Arbeitnow",
       "Remotive",
@@ -8,6 +8,403 @@
     ]
   },
   "jobs": [
+    {
+      "id": "088696c750956e06",
+      "title": "Performance Marketing Manager (all genders)",
+      "company": "Holidu",
+      "employmentType": "Internship",
+      "location": {
+        "city": "Munich",
+        "region": null,
+        "country": null,
+        "workMode": "Hybrid"
+      },
+      "sectors": [
+        "Marketing & Communications",
+        "Policy / Government",
+        "Sales / Business Development",
+        "Technology / IT"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-28",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "Holidu is one of the world’s fastest-growing holiday rental technology companies. Our mission is to make booking and hosting holiday homes free of doubt and full of joy, by helping hosts generate more bookings with less work and helping guests find a holiday h…",
+      "applicationUrl": "https://www.arbeitnow.com/jobs/companies/holidu/performance-marketing-manager-all-genders-munich-486687",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "b6395faa6892c938",
+      "title": "Praktikant (m/w/d) – Produktentwicklung & Datenaufbereitung",
+      "company": "CERTUSS GmbH",
+      "employmentType": "Internship",
+      "location": {
+        "city": "Krefeld",
+        "region": null,
+        "country": "Deutschland",
+        "workMode": "On-site"
+      },
+      "sectors": [
+        "Sustainability / ESG",
+        "Technology / IT"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-28",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "CERTUSS beschäftigt über 150 Mitarbeitende in Deutschland, Großbritannien und den USA und ist mit seinen Dampferzeugern in mehr als 90 Branchen weltweit vertreten. Besonders im Gesundheitswesen, der Chemie-, Pharma- und Automobilindustrie sowie der Hotellerie …",
+      "applicationUrl": "https://www.arbeitnow.com/jobs/companies/certuss-gmbh/praktikant-produktentwicklung-datenaufbereitung-krefeld-217333",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "488d3e35b95b6246",
+      "title": "Senior Controller  (m/w/d)",
+      "company": "SCHAEFER GmbH",
+      "employmentType": "Internship",
+      "location": {
+        "city": "Sigmaringen",
+        "region": null,
+        "country": "Deutschland",
+        "workMode": "On-site"
+      },
+      "sectors": [
+        "Data & Analytics",
+        "Finance"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-28",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "Die SCHAEFER GmbH ist ein weltweit agierendes mittelständisches Unternehmen mit Sitz in Süddeutschland. Seit über 60 Jahren entwickeln, produzieren und vertreiben wir qualitativer hochwertige Komponente und Lösungen für die globale Auszugsindustrie. Für die SC…",
+      "applicationUrl": "https://www.arbeitnow.com/jobs/companies/schaefer-gmbh/senior-controller-sigmaringen-406831",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "ba3f2766e628123d",
+      "title": "Working Student - Operations (m/f/d)",
+      "company": "Socialsweethearts",
+      "employmentType": "Internship",
+      "location": {
+        "city": "Cologne",
+        "region": null,
+        "country": "Germany",
+        "workMode": "Hybrid"
+      },
+      "sectors": [
+        "Data & Analytics",
+        "Marketing & Communications",
+        "Operations",
+        "Technology / IT"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-28",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "We are a leading global digital publisher of individualized content and games. Through quizzes, articles, and Instant Games, we have reached more than 500 million people worldwide and built a community of over 120 million Facebook fans, with content available …",
+      "applicationUrl": "https://www.arbeitnow.com/jobs/companies/socialsweethearts/working-student-operations-cologne-244761",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "c892ae08cc0ead59",
+      "title": "Legal Engineer, Product Specialist",
+      "company": "Harvey",
+      "employmentType": "Full-Time",
+      "location": {
+        "city": "Munich",
+        "region": null,
+        "country": null,
+        "workMode": "On-site"
+      },
+      "sectors": [
+        "Humanitarian / NGO",
+        "Marketing & Communications",
+        "Sales / Business Development",
+        "Technology / IT"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-28",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "Why Harvey At Harvey, we’re transforming how legal and professional services operate. By combining frontier agentic AI, an enterprise-grade platform, and deep domain expertise, we’re reshaping how critical knowledge work gets done for decades to come. This is …",
+      "applicationUrl": "https://www.arbeitnow.com/jobs/companies/harvey/legal-engineer-product-specialist-munich-84418",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "cb44fd0665a786f0",
+      "title": "Sales Development Representative - LATAM",
+      "company": "Constructor",
+      "employmentType": "Full-Time",
+      "location": {
+        "city": "Remote",
+        "region": null,
+        "country": null,
+        "workMode": "Remote"
+      },
+      "sectors": [
+        "Sales / Business Development",
+        "Technology / IT"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-28",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "About You As Constructor.io ’s Sales Development Representative (SDR), you’ll be crucial to driving lead generation activities for Constructor. You’ll be expected to become intimately familiar with Constructor’s product offering and key differentiators in the …",
+      "applicationUrl": "https://www.arbeitnow.com/jobs/companies/constructor/sales-development-representative-latam-munich-209220",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "ff5e5c9a1b7e82d7",
+      "title": "Data Scientist - Credit Risk Modelling",
+      "company": "iwoca",
+      "employmentType": "Internship",
+      "location": {
+        "city": "London",
+        "region": null,
+        "country": null,
+        "workMode": "Hybrid"
+      },
+      "sectors": [
+        "Data & Analytics",
+        "Finance",
+        "Sales / Business Development"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-28",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "Data Scientist - Credit Risk Modelling Hybrid in London or remote in the UK We’re looking for a Data Scientist to join our Credit Risk Modelling team. You'll work on the credit models that sit at the core of iwoca's lending business – the models that decide wh…",
+      "applicationUrl": "https://www.arbeitnow.co.uk/jobs/companies/iwoca/data-scientist-credit-risk-modelling-london-1310",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "502cd9cc7a6cedbb",
+      "title": "Graduate Partnership Executive",
+      "company": "Blenheimchalcot",
+      "employmentType": "Internship",
+      "location": {
+        "city": "London",
+        "region": null,
+        "country": null,
+        "workMode": "On-site"
+      },
+      "sectors": [
+        "Finance",
+        "Marketing & Communications",
+        "Sales / Business Development"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-28",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "About us Fospha is the measurement system enterprise retail and ecommerce brands run their business on. We give marketing teams one clear, daily view of what's actually working — across every channel and everywhere they sell, from their website to Amazon and T…",
+      "applicationUrl": "https://www.arbeitnow.co.uk/jobs/companies/blenheimchalcot/graduate-partnership-executive-london-309114",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "7e64084292a05ce0",
+      "title": "Senior Delivery Partner Manager, Services",
+      "company": "databricks",
+      "employmentType": "Internship",
+      "location": {
+        "city": "London",
+        "region": null,
+        "country": null,
+        "workMode": "On-site"
+      },
+      "sectors": [
+        "Consulting",
+        "Data & Analytics",
+        "Operations",
+        "Policy / Government",
+        "Technology / IT"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-28",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "At Databricks we work on some of the most complex distributed processing and machine learning problems in the world and our customers challenge us with interesting new big data and AI use cases. You will shape the future of big data and the machine learning la…",
+      "applicationUrl": "https://www.arbeitnow.co.uk/jobs/companies/databricks/senior-delivery-partner-manager-services-london-142571",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "977cdc368a7310c4",
+      "title": "Senior Campaign Operations Manager",
+      "company": "Carwow",
+      "employmentType": "Internship",
+      "location": {
+        "city": "London",
+        "region": null,
+        "country": null,
+        "workMode": "Hybrid"
+      },
+      "sectors": [
+        "Marketing & Communications",
+        "Operations",
+        "Sales / Business Development",
+        "Technology / IT"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-28",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "OUR MISSION To become the car-changing destination of choice. By combining technology, media and deep automotive expertise, we've turned how people buy, sell, advertise and lease cars on its head. What started as a simple reviews site is now one of the largest…",
+      "applicationUrl": "https://www.arbeitnow.co.uk/jobs/companies/carwow/senior-campaign-operations-manager-london-28210",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "d630cf307c9fab05",
+      "title": "Field Service Engineer",
+      "company": "Neko Health",
+      "employmentType": "Internship",
+      "location": {
+        "city": "London",
+        "region": null,
+        "country": null,
+        "workMode": "On-site"
+      },
+      "sectors": [
+        "Healthcare",
+        "Operations",
+        "Technology / IT"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-28",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "Mission Neko Health is a health technology company that opened its first clinic in Stockholm in 2018, founded by Daniel Ek and Hjalmar Nilsonne. In one hour, our scan combines radiation-free imaging, heart and circulation measurements, and same-visit blood res…",
+      "applicationUrl": "https://www.arbeitnow.co.uk/jobs/companies/neko-health/field-service-engineer-london-116003",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "3f3bd713c3505156",
+      "title": "Senior Delivery Partner Manager, Services",
+      "company": "databricks",
+      "employmentType": "Internship",
+      "location": {
+        "city": "Paris",
+        "region": null,
+        "country": null,
+        "workMode": "On-site"
+      },
+      "sectors": [
+        "Consulting",
+        "Data & Analytics",
+        "Operations",
+        "Policy / Government",
+        "Technology / IT"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-28",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "At Databricks we work on some of the most complex distributed processing and machine learning problems in the world and our customers challenge us with interesting new big data and AI use cases. You will shape the future of big data and the machine learning la…",
+      "applicationUrl": "https://www.arbeitnow.fr/jobs/companies/databricks/senior-delivery-partner-manager-services-paris-396136",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "aba77175c868f997",
+      "title": "Customer Success Manager, Enterprise",
+      "company": "Harvey",
+      "employmentType": "Internship",
+      "location": {
+        "city": "Paris",
+        "region": null,
+        "country": null,
+        "workMode": "On-site"
+      },
+      "sectors": [
+        "Consulting",
+        "Sales / Business Development"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-28",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "Why Harvey At Harvey, we’re transforming how legal and professional services operate. By combining frontier agentic AI, an enterprise-grade platform, and deep domain expertise, we’re reshaping how critical knowledge work gets done for decades to come. This is …",
+      "applicationUrl": "https://www.arbeitnow.fr/jobs/companies/harvey/customer-success-manager-enterprise-paris-304752",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "a382fc9620223d42",
+      "title": "Senior Influencer Marketing Project Manager",
+      "company": "wppmedia",
+      "employmentType": "Internship",
+      "location": {
+        "city": "Amsterdam",
+        "region": null,
+        "country": null,
+        "workMode": "Hybrid"
+      },
+      "sectors": [
+        "Data & Analytics",
+        "Finance",
+        "Marketing & Communications",
+        "Sales / Business Development"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-28",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "About WPP Media WPP is the trusted growth partner for the world’s leading brands. With exceptional talent, trusted data and intelligence, and world-class partnerships – all united by our pioneering agentic marketing platform, WPP Open – we help clients navigat…",
+      "applicationUrl": "https://www.arbeitnow.nl/jobs/companies/wppmedia/senior-influencer-marketing-project-manager-amsterdam-267584",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "d7dd1192d88e8823",
+      "title": "Brand Design Lead",
+      "company": "Mollie",
+      "employmentType": "Internship",
+      "location": {
+        "city": "Amsterdam",
+        "region": null,
+        "country": null,
+        "workMode": "On-site"
+      },
+      "sectors": [
+        "Finance",
+        "Marketing & Communications",
+        "Operations",
+        "Sales / Business Development",
+        "Supply Chain"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-28",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "Brand Design Lead Build with us Businesses deserve better from finance. Less friction, more freedom. Since 2004, Mollie has been on a mission to make payments and money management effortless for every business in Europe. Today, more than 250,000 companies trus…",
+      "applicationUrl": "https://www.arbeitnow.nl/jobs/companies/mollie/brand-design-lead-amsterdam-215751",
+      "source": "Arbeitnow"
+    },
     {
       "id": "a9141bf256c58cde",
       "title": "Werkstudent: Strategie, Ausschreibungen & Projektorganisation (m/w/d)",
