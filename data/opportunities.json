@@ -1,6 +1,6 @@
 {
   "meta": {
-    "lastUpdated": "2026-12-28T19:03:30.994726+00:00",
+    "lastUpdated": "2026-12-29T02:25:00.556547+00:00",
     "sources": [
       "Arbeitnow",
       "Remotive",
@@ -8,6 +8,696 @@
     ]
   },
   "jobs": [
+    {
+      "id": "589bb4a9ee497886",
+      "title": "Manager of Data Science & Analytics, Money Movement and Revenue Streams",
+      "company": "Vinteden",
+      "employmentType": "Internship",
+      "location": {
+        "city": "Berlin",
+        "region": null,
+        "country": null,
+        "workMode": "Hybrid"
+      },
+      "sectors": [
+        "Data & Analytics",
+        "Finance",
+        "Operations",
+        "Policy / Government",
+        "Procurement",
+        "Sports",
+        "Supply Chain",
+        "Technology / IT"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-29",
+      "reportsTo": {
+        "name": null,
+        "title": "Manager of Money Movement and Revenue Streams domain within Payments"
+      },
+      "summary": "Brief info about Vinted Our mission is to make second-hand the first choice, and we're looking for people who want to help us get there. Every day, we work together to help our members buy and sell pre-loved clothing and lifestyle items, giving each piece a se…",
+      "applicationUrl": "https://www.arbeitnow.com/jobs/companies/vinteden/manager-of-data-science-analytics-money-movement-and-revenue-streams-berlin-203150",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "27ceb563d70c9bfe",
+      "title": "Projektleiter:in DC (w/m/d)",
+      "company": "Enpal",
+      "employmentType": "Internship",
+      "location": {
+        "city": "Berlin",
+        "region": null,
+        "country": null,
+        "workMode": "Hybrid"
+      },
+      "sectors": [
+        "Operations"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-29",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "Unser Ziel ist eine Solaranlage auf jedem Dach, ein Speicher in jedem Haus und ein E-Auto in jeder Garage. Enpal macht das möglich mit einer integrierten Gesamtlösung für dezentrale Energie – von Solaranlage und Batteriespeicher über Wallbox, Smart Meter bis z…",
+      "applicationUrl": "https://www.arbeitnow.com/jobs/companies/enpal/projektleiterin-dc-berlin-164380",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "9bfdec04b7400cd3",
+      "title": "Zimmermann:in (w/m/d)",
+      "company": "Enpal",
+      "employmentType": "Internship",
+      "location": {
+        "city": "Berlin",
+        "region": null,
+        "country": null,
+        "workMode": "Hybrid"
+      },
+      "sectors": [
+        "Operations"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-29",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "Unser Ziel ist eine Solaranlage auf jedem Dach, ein Speicher in jedem Haus und ein E-Auto in jeder Garage. Enpal macht das möglich mit einer integrierten Gesamtlösung für dezentrale Energie – von Solaranlage und Batteriespeicher über Wallbox, Smart Meter bis z…",
+      "applicationUrl": "https://www.arbeitnow.com/jobs/companies/enpal/zimmermannin-berlin-184701",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "1808434edd8e04e0",
+      "title": "Gerüstbaumeister:in (w/m/d)",
+      "company": "Enpal",
+      "employmentType": "Internship",
+      "location": {
+        "city": "Berlin",
+        "region": null,
+        "country": null,
+        "workMode": "Hybrid"
+      },
+      "sectors": [
+        "Operations"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-29",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "Unser Ziel ist eine Solaranlage auf jedem Dach, ein Speicher in jedem Haus und ein E-Auto in jeder Garage. Enpal macht das möglich mit einer integrierten Gesamtlösung für dezentrale Energie – von Solaranlage und Batteriespeicher über Wallbox, Smart Meter bis z…",
+      "applicationUrl": "https://www.arbeitnow.com/jobs/companies/enpal/gerustbaumeisterin-berlin-258063",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "bf690e6d8f9112e6",
+      "title": "Dachdecker:in (w/m/d)",
+      "company": "Enpal",
+      "employmentType": "Internship",
+      "location": {
+        "city": "Berlin",
+        "region": null,
+        "country": null,
+        "workMode": "Hybrid"
+      },
+      "sectors": [
+        "Operations"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-29",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "Unser Ziel ist eine Solaranlage auf jedem Dach, ein Speicher in jedem Haus und ein E-Auto in jeder Garage. Enpal macht das möglich mit einer integrierten Gesamtlösung für dezentrale Energie – von Solaranlage und Batteriespeicher über Wallbox, Smart Meter bis z…",
+      "applicationUrl": "https://www.arbeitnow.com/jobs/companies/enpal/dachdeckerin-berlin-11652",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "2c8cccac60e8bd54",
+      "title": "Zimmermannmeister:in (w/m/d)",
+      "company": "Enpal",
+      "employmentType": "Internship",
+      "location": {
+        "city": "Berlin",
+        "region": null,
+        "country": null,
+        "workMode": "Hybrid"
+      },
+      "sectors": [
+        "Operations"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-29",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "Unser Ziel ist eine Solaranlage auf jedem Dach, ein Speicher in jedem Haus und ein E-Auto in jeder Garage. Enpal macht das möglich mit einer integrierten Gesamtlösung für dezentrale Energie – von Solaranlage und Batteriespeicher über Wallbox, Smart Meter bis z…",
+      "applicationUrl": "https://www.arbeitnow.com/jobs/companies/enpal/zimmermannmeisterin-berlin-235660",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "88edc5554bce5fe1",
+      "title": "Gerüstbauer:in (w/m/d)",
+      "company": "Enpal",
+      "employmentType": "Internship",
+      "location": {
+        "city": "Berlin",
+        "region": null,
+        "country": null,
+        "workMode": "Hybrid"
+      },
+      "sectors": [
+        "Operations"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-29",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "Unser Ziel ist eine Solaranlage auf jedem Dach, ein Speicher in jedem Haus und ein E-Auto in jeder Garage. Enpal macht das möglich mit einer integrierten Gesamtlösung für dezentrale Energie – von Solaranlage und Batteriespeicher über Wallbox, Smart Meter bis z…",
+      "applicationUrl": "https://www.arbeitnow.com/jobs/companies/enpal/gerustbauerin-berlin-367198",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "0f54c72ef11906b4",
+      "title": "Dachdeckermeister:in (w/m/d)",
+      "company": "Enpal",
+      "employmentType": "Internship",
+      "location": {
+        "city": "Berlin",
+        "region": null,
+        "country": null,
+        "workMode": "Hybrid"
+      },
+      "sectors": [
+        "Operations"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-29",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "Unser Ziel ist eine Solaranlage auf jedem Dach, ein Speicher in jedem Haus und ein E-Auto in jeder Garage. Enpal macht das möglich mit einer integrierten Gesamtlösung für dezentrale Energie – von Solaranlage und Batteriespeicher über Wallbox, Smart Meter bis z…",
+      "applicationUrl": "https://www.arbeitnow.com/jobs/companies/enpal/dachdeckermeisterin-berlin-335281",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "0fbbb67881ea0ef0",
+      "title": "Analyst CGO Office  (w/m/d)",
+      "company": "Enpal",
+      "employmentType": "Internship",
+      "location": {
+        "city": "Berlin",
+        "region": null,
+        "country": null,
+        "workMode": "Hybrid"
+      },
+      "sectors": [
+        "Marketing & Communications",
+        "Operations",
+        "Sales / Business Development"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-29",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "Unser Ziel ist eine Solaranlage auf jedem Dach, ein Speicher in jedem Haus und ein E-Auto in jeder Garage. Enpal macht das möglich mit einer integrierten Gesamtlösung für dezentrale Energie – von Solaranlage und Batteriespeicher über Wallbox, Smart Meter bis z…",
+      "applicationUrl": "https://www.arbeitnow.com/jobs/companies/enpal/analyst-cgo-office-berlin-257574",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "b593b060b51119cb",
+      "title": "Intern Strategic Projects & Business Operations (w/m/d)",
+      "company": "Enpal",
+      "employmentType": "Internship",
+      "location": {
+        "city": "Berlin",
+        "region": null,
+        "country": null,
+        "workMode": "Hybrid"
+      },
+      "sectors": [
+        "Data & Analytics",
+        "Operations",
+        "Sales / Business Development"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-29",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "Unser Ziel ist eine Solaranlage auf jedem Dach, ein Speicher in jedem Haus und ein E-Auto in jeder Garage. Enpal macht das möglich mit einer integrierten Gesamtlösung für dezentrale Energie – von Solaranlage und Batteriespeicher über Wallbox, Smart Meter bis z…",
+      "applicationUrl": "https://www.arbeitnow.com/jobs/companies/enpal/intern-strategic-projects-business-operations-berlin-250937",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "e27c7eb537f72e4d",
+      "title": "Praktikant:in für Strategische Projekte & Business Analytics (w/m/d)",
+      "company": "Enpal",
+      "employmentType": "Internship",
+      "location": {
+        "city": "Berlin",
+        "region": null,
+        "country": null,
+        "workMode": "Hybrid"
+      },
+      "sectors": [
+        "Data & Analytics",
+        "Operations",
+        "Sales / Business Development"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-29",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "Unser Ziel ist eine Solaranlage auf jedem Dach, ein Speicher in jedem Haus und ein E-Auto in jeder Garage. Enpal macht das möglich mit einer integrierten Gesamtlösung für dezentrale Energie – von Solaranlage und Batteriespeicher über Wallbox, Smart Meter bis z…",
+      "applicationUrl": "https://www.arbeitnow.com/jobs/companies/enpal/praktikantin-fur-strategische-projekte-business-analytics-berlin-237760",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "f076198505f1e57d",
+      "title": "Intern – Automation, AI & Data Analytics (w/m/d)",
+      "company": "Enpal",
+      "employmentType": "Internship",
+      "location": {
+        "city": "Berlin",
+        "region": null,
+        "country": null,
+        "workMode": "On-site"
+      },
+      "sectors": [
+        "Data & Analytics",
+        "Marketing & Communications",
+        "Operations",
+        "Sales / Business Development",
+        "Technology / IT"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-29",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "Unser Ziel ist eine Solaranlage auf jedem Dach, ein Speicher in jedem Haus und ein E-Auto in jeder Garage. Enpal macht das möglich mit einer integrierten Gesamtlösung für dezentrale Energie – von Solaranlage und Batteriespeicher über Wallbox, Smart Meter bis z…",
+      "applicationUrl": "https://www.arbeitnow.com/jobs/companies/enpal/intern-automation-ai-data-analytics-berlin-400764",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "f0f0e45db4d9707a",
+      "title": "Growth Intern (w/m/d)",
+      "company": "Enpal",
+      "employmentType": "Internship",
+      "location": {
+        "city": "Berlin",
+        "region": null,
+        "country": null,
+        "workMode": "Hybrid"
+      },
+      "sectors": [
+        "Operations",
+        "Sales / Business Development"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-29",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "Unser Ziel ist eine Solaranlage auf jedem Dach, ein Speicher in jedem Haus und ein E-Auto in jeder Garage. Enpal macht das möglich mit einer integrierten Gesamtlösung für dezentrale Energie – von Solaranlage und Batteriespeicher über Wallbox, Smart Meter bis z…",
+      "applicationUrl": "https://www.arbeitnow.com/jobs/companies/enpal/growth-intern-berlin-227568",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "b29aae1bd435db6f",
+      "title": "Associate Strategy & CGO Office (w/m/d)",
+      "company": "Enpal",
+      "employmentType": "Internship",
+      "location": {
+        "city": "Berlin",
+        "region": null,
+        "country": null,
+        "workMode": "Hybrid"
+      },
+      "sectors": [
+        "Consulting",
+        "Sales / Business Development"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-29",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "Unser Ziel ist eine Solaranlage auf jedem Dach, ein Speicher in jedem Haus und ein E-Auto in jeder Garage. Enpal macht das möglich mit einer integrierten Gesamtlösung für dezentrale Energie – von Solaranlage und Batteriespeicher über Wallbox, Smart Meter bis z…",
+      "applicationUrl": "https://www.arbeitnow.com/jobs/companies/enpal/associate-strategy-cgo-office-berlin-464063",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "4d02f146a74e5b3f",
+      "title": "Senior Forward Deployed Google Workspace Engineer (m/f/d)",
+      "company": "Zoi",
+      "employmentType": "Internship",
+      "location": {
+        "city": "Berlin",
+        "region": null,
+        "country": "Germany",
+        "workMode": "Remote"
+      },
+      "sectors": [
+        "Consulting",
+        "Technology / IT"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-29",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "YOUR BRILLIANT FUTURE IN TECH IS NOW Welcome to the world of Zoi! We transform manufacturing and retail enterprises through AI-first strategies that deliver measurable business value. We don't just advise: we implement, operate, and scale solutions that turn A…",
+      "applicationUrl": "https://www.arbeitnow.com/jobs/companies/zoi/senior-forward-deployed-google-workspace-engineer-berlin-307839",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "c2c4666ef2a63864",
+      "title": "Senior Product Engineer (m/f/x)",
+      "company": "Makersite GmbH",
+      "employmentType": "Internship",
+      "location": {
+        "city": "Remote job",
+        "region": null,
+        "country": null,
+        "workMode": "Remote"
+      },
+      "sectors": [
+        "Operations",
+        "Sales / Business Development",
+        "Supply Chain",
+        "Sustainability / ESG",
+        "Technology / IT"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-29",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "Senior Product Engineer (m/f/x) Location: EU/UK (Remote) EUR 70,000 – EUR 100,000 Who You’ll Work For : At Makersite, we're pioneering the future of sustainable product development and digital collaboration. As a leading platform for product lifecycle intellig…",
+      "applicationUrl": "https://www.arbeitnow.com/jobs/companies/makersite-gmbh/remote-senior-product-engineer-germany-76337",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "cfc012b1dcf4427f",
+      "title": "Customer Success Manager",
+      "company": "Legal 500",
+      "employmentType": "Internship",
+      "location": {
+        "city": "Bristol",
+        "region": null,
+        "country": null,
+        "workMode": "Hybrid"
+      },
+      "sectors": [
+        "Sales / Business Development"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-29",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "About Legal 500 Legal 500 is a global legal market research, data and intelligence business. Our research helps corporate clients make informed decisions about legal representation and gives law firms insight into their market position, performance, and client…",
+      "applicationUrl": "https://www.arbeitnow.co.uk/jobs/companies/legal-500/customer-success-manager-bristol-493231",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "8d9fab0e24871c74",
+      "title": "Sales Team Lead (BDR / Small / Mid-market)",
+      "company": "Alan",
+      "employmentType": "Internship",
+      "location": {
+        "city": "Paris",
+        "region": null,
+        "country": "France",
+        "workMode": "On-site"
+      },
+      "sectors": [
+        "Finance",
+        "Healthcare",
+        "Humanitarian / NGO",
+        "Marketing & Communications",
+        "Policy / Government",
+        "Sales / Business Development",
+        "Sports",
+        "Technology / IT"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-29",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "Health can’t wait . Not for symptoms to get worse. Not for a six‑month appointment. Not for a system to catch up. But that’s exactly how healthcare works today. You wait, until you can’t. Alan exists to end the wait. Health is a universal right, and we believe…",
+      "applicationUrl": "https://www.arbeitnow.fr/jobs/companies/alan/sales-team-lead-bdr-small-mid-market-paris-france-bordeaux-france-lyon-france-marseille-france-biarritz-france-nantes-france-annecy-288833",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "805bdd6b925a875f",
+      "title": "Sales Team Lead (BDR / Small / Mid-market)",
+      "company": "Alan",
+      "employmentType": "Internship",
+      "location": {
+        "city": "Paris",
+        "region": null,
+        "country": "France",
+        "workMode": "On-site"
+      },
+      "sectors": [
+        "Finance",
+        "Healthcare",
+        "Humanitarian / NGO",
+        "Marketing & Communications",
+        "Policy / Government",
+        "Sales / Business Development",
+        "Sports",
+        "Technology / IT"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-29",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "Health can’t wait . Not for symptoms to get worse. Not for a six‑month appointment. Not for a system to catch up. But that’s exactly how healthcare works today. You wait, until you can’t. Alan exists to end the wait. Health is a universal right, and we believe…",
+      "applicationUrl": "https://www.arbeitnow.fr/jobs/companies/alan/sales-team-lead-bdr-small-mid-market-paris-france-428228",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "3917a1e9e0213be2",
+      "title": "Inbound Sales 🇫🇷",
+      "company": "Alan",
+      "employmentType": "Full-Time",
+      "location": {
+        "city": "Paris",
+        "region": null,
+        "country": "France",
+        "workMode": "Hybrid"
+      },
+      "sectors": [
+        "Healthcare",
+        "Policy / Government",
+        "Sales / Business Development",
+        "Sports"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-29",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "Health can’t wait . Not for symptoms to get worse. Not for a six‑month appointment. Not for a system to catch up. But that’s exactly how healthcare works today. You wait, until you can’t. Alan exists to end the wait. Health is a universal right, and we believe…",
+      "applicationUrl": "https://www.arbeitnow.fr/jobs/companies/alan/inbound-sales-paris-france-357730",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "f59be6ff5c59468f",
+      "title": "GTM Associate - Paris",
+      "company": "Legora",
+      "employmentType": "Full-Time",
+      "location": {
+        "city": "Paris",
+        "region": null,
+        "country": null,
+        "workMode": "On-site"
+      },
+      "sectors": [
+        "Consulting",
+        "Marketing & Communications",
+        "Operations",
+        "Procurement",
+        "Sales / Business Development"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-29",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "About Us Legora is redefining how legal work gets done. Not built for lawyers, built with them. We work alongside the world’s best legal teams, who expect excellence, precision, and speed, and we hold ourselves to the same bar. Our AI-native workspace lets leg…",
+      "applicationUrl": "https://www.arbeitnow.fr/jobs/companies/legora/gtm-associate-paris-320786",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "7f60498417945344",
+      "title": "Spontaneous Application - Other Roles",
+      "company": "Owkin",
+      "employmentType": "Internship",
+      "location": {
+        "city": "Paris",
+        "region": null,
+        "country": null,
+        "workMode": "On-site"
+      },
+      "sectors": [
+        "Biology & Life Sciences",
+        "Finance",
+        "Healthcare",
+        "Marketing & Communications",
+        "Operations",
+        "Policy / Government",
+        "Procurement",
+        "Sales / Business Development",
+        "Technology / IT"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-29",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "About us Owkin is an agentic AI company pioneering Biological Artificial Superintelligence to solve problems in biology where human researchers alone have failed. Owkin builds K Pro - an AI scientist for pharmaceutical research and strategic decision-making. K…",
+      "applicationUrl": "https://www.arbeitnow.fr/jobs/companies/owkin/spontaneous-application-other-roles-paris-278965",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "0514f9e06779b9d9",
+      "title": "Spontaneous Application - Engineering",
+      "company": "Owkin",
+      "employmentType": "Internship",
+      "location": {
+        "city": "Paris",
+        "region": null,
+        "country": null,
+        "workMode": "On-site"
+      },
+      "sectors": [
+        "Biology & Life Sciences",
+        "Technology / IT"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-29",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "About us Owkin is an agentic AI company pioneering Biological Artificial Superintelligence to solve problems in biology where human researchers alone have failed. Owkin builds K Pro - an AI scientist for pharmaceutical research and strategic decision-making. K…",
+      "applicationUrl": "https://www.arbeitnow.fr/jobs/companies/owkin/spontaneous-application-engineering-paris-349134",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "2a385cfddbf75232",
+      "title": "Spontaneous Application - Biomedical",
+      "company": "Owkin",
+      "employmentType": "Internship",
+      "location": {
+        "city": "Paris",
+        "region": null,
+        "country": null,
+        "workMode": "On-site"
+      },
+      "sectors": [
+        "Biology & Life Sciences",
+        "Healthcare"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-29",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "About us Owkin is an agentic AI company pioneering Biological Artificial Superintelligence to solve problems in biology where human researchers alone have failed. Owkin builds K Pro - an AI scientist for pharmaceutical research and strategic decision-making. K…",
+      "applicationUrl": "https://www.arbeitnow.fr/jobs/companies/owkin/spontaneous-application-biomedical-paris-111708",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "9c3fbe7ee051d8df",
+      "title": "Customer Success Specialist",
+      "company": "Payflows",
+      "employmentType": "Internship",
+      "location": {
+        "city": "Paris",
+        "region": null,
+        "country": "France",
+        "workMode": "On-site"
+      },
+      "sectors": [
+        "Consulting",
+        "Finance",
+        "Humanitarian / NGO",
+        "Operations",
+        "Procurement",
+        "Sales / Business Development",
+        "Technology / IT"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-29",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "AI is rewriting how enterprises run. Payflows is the platform making it happen. The world’s largest companies are held back by complexity — disconnected systems, slow approvals, and manual workflows across Finance, Procurement, and Operations. Payflows is buil…",
+      "applicationUrl": "https://www.arbeitnow.fr/jobs/companies/payflows/customer-success-specialist-paris-320053",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "8195d83f9736f857",
+      "title": "Customer Success Manager",
+      "company": "Payflows",
+      "employmentType": "Internship",
+      "location": {
+        "city": "Paris",
+        "region": null,
+        "country": "France",
+        "workMode": "On-site"
+      },
+      "sectors": [
+        "Consulting",
+        "Finance",
+        "Operations",
+        "Procurement",
+        "Sales / Business Development",
+        "Technology / IT"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-29",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "AI is rewriting how enterprises run. Payflows is the platform making it happen. The world’s largest companies are held back by complexity — disconnected systems, slow approvals, and manual workflows across Finance, Procurement, and Operations. Payflows is buil…",
+      "applicationUrl": "https://www.arbeitnow.fr/jobs/companies/payflows/customer-success-manager-paris-114954",
+      "source": "Arbeitnow"
+    },
     {
       "id": "088696c750956e06",
       "title": "Performance Marketing Manager (all genders)",
@@ -501,7 +1191,7 @@
         "name": null,
         "title": null
       },
-      "summary": "Über uns Die NDI – Neue Deutsche Infrastruktur GmbH ist ein Berliner Technologieunternehmen, das digitale Infrastruktur für ein resilientes und souveränes Deutschland aufbaut. Wir entwickeln, integrieren und betreiben Softwarelösungen, die den Zugang zu Verwal…",
+      "summary": "Über uns Die NDI – Neue Deutsche Infrastruktur GmbH ist ein Berliner Technologieunternehmen, das digitale Infrastrukturen für ein resilientes und souveränes Deutschland baut. Wir entwickeln, integrieren und betreiben Softwarelösungen, die den Zugang zu Verwalt…",
       "applicationUrl": "https://www.arbeitnow.com/jobs/companies/ndi-neue-deutsche-infrastruktur-gmbh/senior-produktmanager-berlin-497592",
       "source": "Arbeitnow"
     },
@@ -1821,6 +2511,643 @@
       },
       "summary": "Customs Support Group is Europa’s toonaangevende, onafhankelijke en digitaal gedreven douanepartner. Met een internationaal netwerk van douanespecialisten ondersteunen wij bedrijven bij het slimmer, sneller en efficiënter organiseren van hun internationale han…",
       "applicationUrl": "https://www.arbeitnow.nl/jobs/companies/customs-support-group/senior-customs-declarant-agf-planten-bloemen-capelle-a-d-ijssel-14794",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "7b05c2bd3265c568",
+      "title": "Brand Consultant (m/w/d)",
+      "company": "Stagetime X 2H2B GmbH",
+      "employmentType": "Internship",
+      "location": {
+        "city": "Berlin",
+        "region": null,
+        "country": null,
+        "workMode": "Hybrid"
+      },
+      "sectors": [
+        "Consulting",
+        "Marketing & Communications"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-28",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "Stagetime ist eine innovative Agentur, die sich auf kreative Werbe- und Marketingstrategien spezialisiert hat. Unser Fokus liegt darauf, Markenidentitäten zu entwickeln, die nicht nur nachhaltig beeindrucken, sondern auch langfristig erfolgreich sind. Zur Vers…",
+      "applicationUrl": "https://www.arbeitnow.com/jobs/companies/stagetime-x-2h2b-gmbh/brand-consultant-berlin-327639",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "6a9c2292171d1bd0",
+      "title": "Recruiting Assistenz (m/w/d) - Minijob",
+      "company": "Clementine Media",
+      "employmentType": "Internship",
+      "location": {
+        "city": "Munich",
+        "region": null,
+        "country": null,
+        "workMode": "Remote"
+      },
+      "sectors": [
+        "Operations"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-28",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "Wir sind Clementine Media – ein kleines, modernes Startup, das Stadt- und Gemeindeverwaltungen dabei hilft, trotz Fachkräftemangel die richtigen Mitarbeiter zu gewinnen. 🚀 Unser Ansatz: Neuro-Recruiting, smarte Psychologie und komplett digitale Prozesse. Und g…",
+      "applicationUrl": "https://www.arbeitnow.com/jobs/companies/clementine-media/recruiting-assistenz-minijob-munich-224867",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "98cba2703816dd0f",
+      "title": "Growth Marketing Manager – HealthTech & AI (w/m/d)",
+      "company": "Medudy GmbH",
+      "employmentType": "Internship",
+      "location": {
+        "city": "Berlin",
+        "region": null,
+        "country": null,
+        "workMode": "Hybrid"
+      },
+      "sectors": [
+        "Marketing & Communications",
+        "Sales / Business Development"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-28",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "Wie wird aus der ersten Podcastfolge eine Fortbildung, zu der Ärzt:innen regelmäßig zurückkehren? Als Growth Marketing Manager entwickelst du mit unseren Gründern die Strategie dafür und setzt sie selbst um. Dein Ziel ist, mehr Ärzt:innen für Medudy zu gewinne…",
+      "applicationUrl": "https://www.arbeitnow.com/jobs/companies/medudy-gmbh/growth-marketing-manager-healthtech-ai-berlin-336838",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "ebe97f3a14be7c66",
+      "title": "Founder’s Associate – AI & Business Operations (w/m/d)",
+      "company": "Medudy GmbH",
+      "employmentType": "Internship",
+      "location": {
+        "city": "Berlin",
+        "region": null,
+        "country": null,
+        "workMode": "Hybrid"
+      },
+      "sectors": [
+        "Operations",
+        "Technology / IT"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-28",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "Eine Idee entsteht im Gespräch mit unserem COO. Du entwickelst mit einem Redakteur einen ersten Prototyp, testest ihn an einer Fortbildungsreihe und sorgst dafür, dass die Redaktion ihn bei der nächsten Reihe selbst einsetzen kann. Als Founder’s Associate arbe…",
+      "applicationUrl": "https://www.arbeitnow.com/jobs/companies/medudy-gmbh/founders-associate-ai-business-operations-berlin-495184",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "2e05b319299c3ecd",
+      "title": "R&D Werkstudent, Kassel",
+      "company": "Axon",
+      "employmentType": "Full-Time",
+      "location": {
+        "city": "Kassel",
+        "region": null,
+        "country": "Hesse",
+        "workMode": "Hybrid"
+      },
+      "sectors": [
+        "Sustainability / ESG",
+        "Technology / IT"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-28",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "Join Axon and be a Force for Good. At Axon, we’re on a mission to Protect Life. We’re explorers, pursuing society’s most critical safety and justice issues with our ecosystem of devices and cloud software. Like our products, we work better together. We connect…",
+      "applicationUrl": "https://www.arbeitnow.com/jobs/companies/axon/rd-werkstudent-kassel-kassel-hesse-292150",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "e081d59a917266a4",
+      "title": "Client Delivery Lead - Payments (f/m/d)",
+      "company": "Kraken",
+      "employmentType": "Internship",
+      "location": {
+        "city": "Berlin",
+        "region": null,
+        "country": "Germany",
+        "workMode": "On-site"
+      },
+      "sectors": [
+        "Consulting",
+        "Finance",
+        "Humanitarian / NGO",
+        "International Development",
+        "Marketing & Communications",
+        "Operations",
+        "Policy / Government",
+        "Sustainability / ESG",
+        "Technology / IT"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-28",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "Help us use technology to make a big green dent in the universe! Kraken powers some of the most innovative global developments in energy. We create the technology that redefines utilities and unlocks a new energy system of the future. By optimising renewable g…",
+      "applicationUrl": "https://www.arbeitnow.com/jobs/companies/kraken/client-delivery-lead-payments-berlin-301029",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "f1d545385be597b5",
+      "title": "Client Delivery Lead - Payments (f/m/d)",
+      "company": "Kraken",
+      "employmentType": "Internship",
+      "location": {
+        "city": "Remote",
+        "region": null,
+        "country": null,
+        "workMode": "Remote"
+      },
+      "sectors": [
+        "Consulting",
+        "Finance",
+        "Humanitarian / NGO",
+        "International Development",
+        "Marketing & Communications",
+        "Operations",
+        "Policy / Government",
+        "Sustainability / ESG",
+        "Technology / IT"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-28",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "Help us use technology to make a big green dent in the universe! Kraken powers some of the most innovative global developments in energy. We create the technology that redefines utilities and unlocks a new energy system of the future. By optimising renewable g…",
+      "applicationUrl": "https://www.arbeitnow.com/jobs/companies/kraken/remote-client-delivery-lead-payments-177189",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "5746c6805303006f",
+      "title": "Senior Customer Success Manager (all genders)",
+      "company": "Foodji GmbH",
+      "employmentType": "Internship",
+      "location": {
+        "city": "München",
+        "region": null,
+        "country": "Deutschland",
+        "workMode": "On-site"
+      },
+      "sectors": [
+        "Marketing & Communications",
+        "Sales / Business Development",
+        "Technology / IT"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-28",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "Gestalte das perfekte Foodji-Erlebnis Ein großartiges Produkt allein reicht nicht – echte Kundenzufriedenheit entsteht durch starke Beziehungen und einen klaren Blick auf die Entwicklung des Kundenportfolios. Du machst den konkreten Nutzen und Mehrwert von Foo…",
+      "applicationUrl": "https://www.arbeitnow.com/jobs/companies/foodji-gmbh/senior-customer-success-manager-all-genders-munchen-393449",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "5b0be331df15e2d2",
+      "title": "(Senior) Business Performance Analyst (all genders)",
+      "company": "Foodji GmbH",
+      "employmentType": "Full-Time",
+      "location": {
+        "city": "München",
+        "region": null,
+        "country": "Deutschland",
+        "workMode": "On-site"
+      },
+      "sectors": [
+        "Data & Analytics",
+        "Finance",
+        "Marketing & Communications",
+        "Operations",
+        "Sales / Business Development",
+        "Supply Chain",
+        "Technology / IT"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-28",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "Foodji macht frisches, gutes Essen im Büro jederzeit verfügbar. Unsere autonomen Foodjis stehen in bald tausend Unternehmen in Deutschland, jede Transaktion, jede Lieferung und jedes Gericht erzeugt Daten. Diesen Datenschatz wollen wir noch konsequenter nutzen…",
+      "applicationUrl": "https://www.arbeitnow.com/jobs/companies/foodji-gmbh/senior-business-performance-analyst-all-genders-munchen-15287",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "10774ad953a438cb",
+      "title": "D365 F&O Senior Functional Specialist",
+      "company": "Emma – The Sleep Company",
+      "employmentType": "Internship",
+      "location": {
+        "city": "Frankfurt",
+        "region": null,
+        "country": null,
+        "workMode": "Hybrid"
+      },
+      "sectors": [
+        "Finance",
+        "Marketing & Communications",
+        "Operations",
+        "Policy / Government",
+        "Sales / Business Development",
+        "Supply Chain"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-28",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "Ready to lead, disrupt and reinvent the sleep industry? We are Emma – The Sleep Company . Founded in 2015, we have grown into the world’s largest direct-to-consumer (D2C) sleep brand, with a presence in over 20 markets and more than 35 Emma stores across Europ…",
+      "applicationUrl": "https://www.arbeitnow.com/jobs/companies/emma-the-sleep-company/d365-fo-senior-functional-specialist-frankfurt-167126",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "0112b657004595fe",
+      "title": "Senior Machine Learning Engineer",
+      "company": "Faculty",
+      "employmentType": "Full-Time",
+      "location": {
+        "city": "London",
+        "region": null,
+        "country": null,
+        "workMode": "On-site"
+      },
+      "sectors": [
+        "Operations",
+        "Policy / Government",
+        "Sales / Business Development",
+        "Technology / IT"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-28",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "Why Faculty? For the last 12 years, we have deployed AI in mission critical settings where failure is not an option, and helped leading AI labs – including OpenAI, Anthropic and Google Deepmind – to make sure their large language models are safe. In 2026, Facu…",
+      "applicationUrl": "https://www.arbeitnow.co.uk/jobs/companies/faculty/senior-machine-learning-engineer-london-291696",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "68bf1e84fda15d15",
+      "title": "Sales Manager - FlexiPay",
+      "company": "Fundingcircle",
+      "employmentType": "Internship",
+      "location": {
+        "city": "London",
+        "region": null,
+        "country": null,
+        "workMode": "Hybrid"
+      },
+      "sectors": [
+        "Data & Analytics",
+        "Sales / Business Development",
+        "Technology / IT"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-28",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "We’re on a mission to back the UK’s small businesses like no one else 🚀 Small businesses are the backbone of the economy, and we’re here to help them win. We’ve built a platform that uses clever data to get them the funding they need in minutes, not weeks. At …",
+      "applicationUrl": "https://www.arbeitnow.co.uk/jobs/companies/fundingcircle/sales-manager-flexipay-london-324598",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "f219317bc0b2026d",
+      "title": "Event Marketing Manager (EMEA)",
+      "company": "Coder",
+      "employmentType": "Internship",
+      "location": {
+        "city": "London",
+        "region": null,
+        "country": null,
+        "workMode": "On-site"
+      },
+      "sectors": [
+        "Finance",
+        "Marketing & Communications",
+        "Operations",
+        "Procurement",
+        "Sales / Business Development",
+        "Supply Chain",
+        "Technology / IT"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-28",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "As Event Marketing Manager, EMEA, you will help shape how developers, platform teams, and open-source communities experience Coder in person and online. You will plan and execute events that build awareness, create pipeline, and turn technical interest into me…",
+      "applicationUrl": "https://www.arbeitnow.co.uk/jobs/companies/coder/event-marketing-manager-emea-london-22294",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "ef6cd6a6510e4fc4",
+      "title": "Associate Product Manager | London",
+      "company": "LawAdvisor Ventures Ltd.",
+      "employmentType": "Internship",
+      "location": {
+        "city": "London",
+        "region": null,
+        "country": "United Kingdom",
+        "workMode": "Remote"
+      },
+      "sectors": [
+        "Marketing & Communications",
+        "Sales / Business Development",
+        "Technology / IT"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-28",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "We Are Breaking The Law LawAdvisor was founded in 2015 in Melbourne, Australia with a fearless and ambitious belief: that everybody should have access to justice. We hypothesised that the high costs, inefficiencies, and difficulties of obtaining legal help cou…",
+      "applicationUrl": "https://www.arbeitnow.co.uk/jobs/companies/lawadvisor-ventures-ltd/associate-product-manager-london-158741",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "98b5939b03613f2a",
+      "title": "Staff Product Test Engineer",
+      "company": "Cirrus",
+      "employmentType": "Full-Time",
+      "location": {
+        "city": "Edinburgh",
+        "region": null,
+        "country": "Scotland",
+        "workMode": "On-site"
+      },
+      "sectors": [
+        "Marketing & Communications",
+        "Technology / IT"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-28",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "For over four decades, Cirrus Logic has been propelled by the top engineers in mixed-signal processing. Our rockstar team thrives on solving complex challenges with innovative end-user solutions for the world's top consumer brands. Cirrus Logic is also known f…",
+      "applicationUrl": "https://www.arbeitnow.co.uk/jobs/companies/cirrus/staff-product-test-engineer-edinburgh-scotland-447354",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "a425569b882ed9b9",
+      "title": "Senior Software Engineer (Backend, Python)",
+      "company": "Octopus Energy Group",
+      "employmentType": "Internship",
+      "location": {
+        "city": "London (GB)",
+        "region": null,
+        "country": null,
+        "workMode": "On-site"
+      },
+      "sectors": [
+        "Humanitarian / NGO",
+        "Marketing & Communications",
+        "Operations",
+        "Technology / IT"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-28",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "About Octopus Electroverse We’re making electric vehicle ownership as smart and as simple as possible, by building the giant, virtual charging platform of the future. In just five years, Octopus Electroverse has grown to become one of the largest eMobility pla…",
+      "applicationUrl": "https://www.arbeitnow.co.uk/jobs/companies/octopus-energy-group/senior-software-engineer-backend-python-london-gb-261585",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "118e118b417b2fc8",
+      "title": "Senior Full Stack Software Engineer",
+      "company": "Octopus Energy Group",
+      "employmentType": "Internship",
+      "location": {
+        "city": "London (GB)",
+        "region": null,
+        "country": null,
+        "workMode": "On-site"
+      },
+      "sectors": [
+        "Finance",
+        "Healthcare",
+        "Technology / IT"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-28",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "What we do. Electric Car Leasing Why we do it. Greener. Fairer. Future. We’re looking for a Senior Fullstack Software Engineer (Python and React) to join our product and engineering team building the systems that power our ability to revolutionize the electric…",
+      "applicationUrl": "https://www.arbeitnow.co.uk/jobs/companies/octopus-energy-group/senior-full-stack-software-engineer-london-gb-7973",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "981a3cd9fda10290",
+      "title": "Senior Data Systems Lead",
+      "company": "Octopus Energy Group",
+      "employmentType": "Internship",
+      "location": {
+        "city": "London (GB)",
+        "region": null,
+        "country": null,
+        "workMode": "Hybrid"
+      },
+      "sectors": [
+        "Finance",
+        "Operations",
+        "Technology / IT"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-28",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "Help us make a big green dent in the universe. We're on a mission to drive the global renewable energy revolution, and we need many more people to help us make our vision a reality. Octopus Energy Generation (OEGEN) is a leader in sourcing, investing in, and m…",
+      "applicationUrl": "https://www.arbeitnow.co.uk/jobs/companies/octopus-energy-group/senior-data-systems-lead-london-gb-15557",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "b032d8c95caadb17",
+      "title": "Software R&D Manager",
+      "company": "Exotec",
+      "employmentType": "Internship",
+      "location": {
+        "city": "Lyon",
+        "region": null,
+        "country": "France",
+        "workMode": "On-site"
+      },
+      "sectors": [
+        "Technology / IT"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-28",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "Chez Exotec, nous mettons l’excellence technologique au service de la redéfinition des relations entre humains et robots. A travers le monde, nos solutions révolutionnent la façon dont nos client·e·s délivrent leurs produits aux personnes consommatrices finale…",
+      "applicationUrl": "https://www.arbeitnow.fr/jobs/companies/exotec/software-rd-manager-lyon-215878",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "d507d4f1bfa2bfe6",
+      "title": "Senior Hardware DevOps Engineer (Linux & Bare Metal)",
+      "company": "Exotec",
+      "employmentType": "Internship",
+      "location": {
+        "city": "Lille",
+        "region": null,
+        "country": "France",
+        "workMode": "On-site"
+      },
+      "sectors": [
+        "Marketing & Communications",
+        "Technology / IT"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-28",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "Votre mission Vous aimez comprendre les systèmes de bout en bout, du matériel jusqu’aux services Linux, et résoudre des problématiques techniques complexes ? Au sein de l’équipe Infra Core d’Exotec, vous concevez, déployez et fiabilisez les infrastructures qui…",
+      "applicationUrl": "https://www.arbeitnow.fr/jobs/companies/exotec/senior-hardware-devops-engineer-linux-bare-metal-lille-264128",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "05bd4bbf6e07e814",
+      "title": "[VO2 Force] - Product Owner Clienteling",
+      "company": "VO2 Group",
+      "employmentType": "Internship",
+      "location": {
+        "city": "Paris",
+        "region": null,
+        "country": "France",
+        "workMode": "On-site"
+      },
+      "sectors": [
+        "Consulting",
+        "Sales / Business Development"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-28",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "🌟 VO2 GROUP : Leader français indépendant en conseil Tech et Digital Entre conseil stratégique et réalisation technologique, nous cultivons un esprit \"boutique\" : de l'excellence, de l'humain et une forte culture de l'innovation. Nous sommes présents à Paris, …",
+      "applicationUrl": "https://www.arbeitnow.fr/jobs/companies/vo2-group/vo2-force-product-owner-clienteling-paris-france-199317",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "7877cb098800f388",
+      "title": "Finance & Accounting Advisory - Manager",
+      "company": "Cfgi",
+      "employmentType": "Internship",
+      "location": {
+        "city": "Paris",
+        "region": null,
+        "country": "France",
+        "workMode": "On-site"
+      },
+      "sectors": [
+        "Consulting",
+        "Finance"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-28",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "Manager – Conseil Comptable et Support Opérationnel CFGI se développe et embauche des candidats passionnés par l’opérationnel, le conseil comptable et financier, et ayant une expérience dans un “Big 4”, pour rejoindre son équipe française en pleine croissance.…",
+      "applicationUrl": "https://www.arbeitnow.fr/jobs/companies/cfgi/finance-accounting-advisory-manager-paris-france-482163",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "92546e88180b35eb",
+      "title": "Senior Projectmanager Industriële Sloop bij Van Vliet Demolition",
+      "company": "Maximizd",
+      "employmentType": "Internship",
+      "location": {
+        "city": "Gorinchem",
+        "region": null,
+        "country": "Nederland",
+        "workMode": "On-site"
+      },
+      "sectors": [
+        "Operations"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-28",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "Geef leiding aan industriële miljoenenprojecten door heel Europa. 🌍 Als Senior Projectmanager Industriële Sloop bij Van Vliet Demolition draag je de volledige financiële en operationele eindverantwoordelijkheid voor complexe sloopprojecten. Van mobilisatie tot…",
+      "applicationUrl": "https://www.arbeitnow.nl/jobs/companies/maximizd/senior-projectmanager-industriele-sloop-bij-van-vliet-demolition-gorinchem-243130",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "a71039998b7440ad",
+      "title": "Product Engineer, Shop",
+      "company": "Insify",
+      "employmentType": "Internship",
+      "location": {
+        "city": "Amsterdam",
+        "region": null,
+        "country": null,
+        "workMode": "Hybrid"
+      },
+      "sectors": [
+        "Operations",
+        "Policy / Government",
+        "Sales / Business Development",
+        "Sports",
+        "Technology / IT"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-28",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "ABOUT INSIFY We sell a mix of insurance products to small businesses (SME's) in the Netherlands, Germany and France, and we are in the process of scaling into more markets. Insurance infrastructure is brutal to get right. Every carrier has its own spec, every …",
+      "applicationUrl": "https://www.arbeitnow.nl/jobs/companies/insify/product-engineer-shop-amsterdam-285585",
       "source": "Arbeitnow"
     },
     {
