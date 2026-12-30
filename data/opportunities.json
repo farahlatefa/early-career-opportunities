@@ -1,6 +1,6 @@
 {
   "meta": {
-    "lastUpdated": "2026-12-30T00:40:06.462555+00:00",
+    "lastUpdated": "2026-12-30T07:55:38.958817+00:00",
     "sources": [
       "Arbeitnow",
       "Remotive",
@@ -8,6 +8,803 @@
     ]
   },
   "jobs": [
+    {
+      "id": "94d612409e46c666",
+      "title": "Founder's Associate (f/m/x)",
+      "company": "Lemon Markets",
+      "employmentType": "Internship",
+      "location": {
+        "city": "Berlin Office",
+        "region": null,
+        "country": null,
+        "workMode": "Hybrid"
+      },
+      "sectors": [
+        "Consulting",
+        "Finance",
+        "Operations",
+        "Sales / Business Development"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-30",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "About lemon.markets 🍋 We enable anyone to be an investor. Our mission is to grow investing opportunities for all European customers and businesses. By empowering FinTechs, banks, and wealth managers to offer investment products, we help create financial well-b…",
+      "applicationUrl": "https://www.arbeitnow.com/jobs/companies/lemon-markets/founders-associate-berlin-310463",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "2b2ae58030b7cc88",
+      "title": "Software Engineer - Simulation Platform",
+      "company": "Proxima Fusion GmbH",
+      "employmentType": "Internship",
+      "location": {
+        "city": "Munich",
+        "region": null,
+        "country": null,
+        "workMode": "On-site"
+      },
+      "sectors": [
+        "Technology / IT"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-30",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "WHO WE ARE Proxima Fusion is Europe’s fastest-growing fusion company and the continent’s best-funded fusion player, as well as the first spin-out from the Max Planck Institute for Plasma Physics (IPP). Backed by over €650M and powered by a growing team across …",
+      "applicationUrl": "https://www.arbeitnow.com/jobs/companies/proxima-fusion-gmbh/software-engineer-simulation-platform-munich-53324",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "ab9705af1d9b4b6e",
+      "title": "Full Stack Software Engineer - AI Finance Agent",
+      "company": "Bjak",
+      "employmentType": "Internship",
+      "location": {
+        "city": "Germany",
+        "region": null,
+        "country": null,
+        "workMode": "Remote"
+      },
+      "sectors": [
+        "Data & Analytics",
+        "Finance",
+        "Operations",
+        "Technology / IT"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-30",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "About BJAK The original mission of BJAK is we believe people deserve smarter ways to plan, save and grow their money. This is the origin of our name. Started in 2019, we built the first mobile-first, insurance platform, enabling insurance to be accessible onli…",
+      "applicationUrl": "https://www.arbeitnow.com/jobs/companies/bjak/full-stack-software-engineer-ai-finance-agent-germany-38935",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "ae4e7edef2428ad2",
+      "title": "Applied AI Engineer - AI Finance Agent",
+      "company": "Bjak",
+      "employmentType": "Internship",
+      "location": {
+        "city": "Germany",
+        "region": null,
+        "country": null,
+        "workMode": "Remote"
+      },
+      "sectors": [
+        "Finance",
+        "Operations",
+        "Technology / IT"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-30",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "About BJAK The original mission of BJAK is we believe people deserve smarter ways to plan, save and grow their money. This is the origin of our name. Started in 2019, we built the first mobile-first, insurance platform, enabling insurance to be accessible onli…",
+      "applicationUrl": "https://www.arbeitnow.com/jobs/companies/bjak/applied-ai-engineer-ai-finance-agent-germany-419228",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "ae8747ded8e6cc47",
+      "title": "Full Stack Engineer",
+      "company": "Bjak",
+      "employmentType": "Internship",
+      "location": {
+        "city": "Germany",
+        "region": null,
+        "country": null,
+        "workMode": "Remote"
+      },
+      "sectors": [
+        "Operations",
+        "Technology / IT"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-30",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "About BJAK The original mission of BJAK is we believe people deserve smarter ways to plan, save and grow their money. This is the origin of our name. Started in 2019, we built the first mobile-first, insurance platform, enabling insurance to be accessible onli…",
+      "applicationUrl": "https://www.arbeitnow.com/jobs/companies/bjak/full-stack-engineer-germany-139064",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "bf483fa09c0d0fe8",
+      "title": "Backend Developer",
+      "company": "Bjak",
+      "employmentType": "Internship",
+      "location": {
+        "city": "Germany",
+        "region": null,
+        "country": null,
+        "workMode": "Remote"
+      },
+      "sectors": [
+        "Operations",
+        "Technology / IT"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-30",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "About BJAK The original mission of BJAK is we believe people deserve smarter ways to plan, save and grow their money. This is the origin of our name. Started in 2019, we built the first mobile-first, insurance platform, enabling insurance to be accessible onli…",
+      "applicationUrl": "https://www.arbeitnow.com/jobs/companies/bjak/backend-developer-germany-336240",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "e8284554624e8c02",
+      "title": "Bilanzbuchhalter (m/w/d)",
+      "company": "Viessmann",
+      "employmentType": "Internship",
+      "location": {
+        "city": "Battenberg Office",
+        "region": null,
+        "country": null,
+        "workMode": "On-site"
+      },
+      "sectors": [
+        "Finance",
+        "Sustainability / ESG"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-30",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "Du sorgst für finanzielle Klarheit, Stabilität und Transparenz im Herzen unserer Organisation. Als Bilanzbuchhalter:in (m/w/d) bei der Viessmann Generations Group übernimmst du Verantwortung für die korrekte Buchführung und die Erstellung von Jahresabschlüssen…",
+      "applicationUrl": "https://www.arbeitnow.com/jobs/companies/viessmann/bilanzbuchhalter-battenberg-eder-285906",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "25cb12caac2edb96",
+      "title": "Marketing Planning & Operations Manager (m/w/d)",
+      "company": "CUJU",
+      "employmentType": "Internship",
+      "location": {
+        "city": "Hamburg",
+        "region": null,
+        "country": null,
+        "workMode": "Hybrid"
+      },
+      "sectors": [
+        "Marketing & Communications",
+        "Operations",
+        "Sports"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-30",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "Internationales Marketing – Strukturen schaffen, Märkte entwickeln, Wachstum begleiten ⚽Über die Position Bei CUJU verbinden wir Fußball mit Technologie und wollen Talente überall auf der Welt sichtbar machen und auf ihrem Weg nach vorn unterstützen. Unser Mar…",
+      "applicationUrl": "https://www.arbeitnow.com/jobs/companies/cuju/marketing-planning-operations-manager-hamburg-268765",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "408dc41dbb606287",
+      "title": "Entry-level: Business Development Representative (BDR) – Sales Development (w/m/d)",
+      "company": "Kubermatic",
+      "employmentType": "Internship",
+      "location": {
+        "city": "Germany",
+        "region": null,
+        "country": null,
+        "workMode": "Hybrid"
+      },
+      "sectors": [
+        "Sales / Business Development",
+        "Technology / IT"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-30",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "Location: Deutschland oder Barcelona (Wohnsitz zwingend erforderlich). Remote-first innerhalb Deutschlands/ Barcelona oder on-site/hybrid in Hamburg. Starte deine Karriere im Sales – bei Kubermatic Du möchtest in den Vertrieb einsteigen, suchst einen klaren un…",
+      "applicationUrl": "https://www.arbeitnow.com/jobs/companies/kubermatic/entry-level-business-development-representative-bdr-sales-development-germany-420773",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "14c7ed5f6d0c2ae0",
+      "title": "Build Your Own Internship – m/f/d (min. 6 Months)",
+      "company": "Langdock",
+      "employmentType": "Internship",
+      "location": {
+        "city": "Berlin",
+        "region": null,
+        "country": null,
+        "workMode": "On-site"
+      },
+      "sectors": [
+        "Technology / IT"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-30",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "Help Us Change the Way the World Works Build something that matters. Langdock exists to change the way the world works, bridging the gap between what technology can do and what people actually do with it. We bring all leading AI models into one secure, model-a…",
+      "applicationUrl": "https://www.arbeitnow.com/jobs/companies/langdock/build-your-own-internship-min-6-months-berlin-167613",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "885094962d720550",
+      "title": "Build Your Own Role – m/f/d",
+      "company": "Langdock",
+      "employmentType": "Internship",
+      "location": {
+        "city": "Berlin",
+        "region": null,
+        "country": null,
+        "workMode": "On-site"
+      },
+      "sectors": [
+        "Operations",
+        "Technology / IT"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-30",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "Help Us Change the Way the World Works Build something that matters. Langdock exists to change the way the world works, bridging the gap between what technology can do and what people actually do with it. We bring all leading AI models into one secure, model-a…",
+      "applicationUrl": "https://www.arbeitnow.com/jobs/companies/langdock/build-your-own-role-berlin-224261",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "8334048a36bb1181",
+      "title": "Account Executive DACH - SMB (m/f/d)",
+      "company": "Agicap",
+      "employmentType": "Internship",
+      "location": {
+        "city": "Düsseldorf 🇩🇪",
+        "region": null,
+        "country": null,
+        "workMode": "On-site"
+      },
+      "sectors": [
+        "Consulting",
+        "Finance",
+        "Marketing & Communications",
+        "Sales / Business Development",
+        "Technology / IT"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-30",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "About Agicap Created in Lyon in 2016 by three French entrepreneurs, Agicap is one of the fastest scale-ups in Europe, with over 8000 customers, 700 employees and fast revenue growth (7x between 2021 and 2024). Agicap is part of the French Tech 120, rewarding t…",
+      "applicationUrl": "https://www.arbeitnow.com/jobs/companies/agicap/account-executive-dach-smb-dusseldorf-240835",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "8f74e0b20cd5fb7d",
+      "title": "Account Executive DACH - Mid-Market (m/f/d)",
+      "company": "Agicap",
+      "employmentType": "Internship",
+      "location": {
+        "city": "Berlin 🇩🇪",
+        "region": null,
+        "country": null,
+        "workMode": "On-site"
+      },
+      "sectors": [
+        "Consulting",
+        "Finance",
+        "Marketing & Communications",
+        "Sales / Business Development",
+        "Technology / IT"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-30",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "About Agicap Created in Lyon in 2016 by three French entrepreneurs, Agicap is one of the fastest scale-ups in Europe, with over 8000 customers, 700 employees and fast revenue growth (7x between 2021 and 2024). Agicap is part of the French Tech 120, rewarding t…",
+      "applicationUrl": "https://www.arbeitnow.com/jobs/companies/agicap/account-executive-dach-mid-market-berlin-2918",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "7a54ec2e34dbd84f",
+      "title": "Account Executive DACH - Mid-Market (m/f/d)",
+      "company": "Agicap",
+      "employmentType": "Internship",
+      "location": {
+        "city": "Düsseldorf 🇩🇪",
+        "region": null,
+        "country": null,
+        "workMode": "On-site"
+      },
+      "sectors": [
+        "Consulting",
+        "Finance",
+        "Marketing & Communications",
+        "Sales / Business Development",
+        "Technology / IT"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-30",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "About Agicap Created in Lyon in 2016 by three French entrepreneurs, Agicap is one of the fastest scale-ups in Europe, with over 8000 customers, 700 employees and fast revenue growth (7x between 2021 and 2024). Agicap is part of the French Tech 120, rewarding t…",
+      "applicationUrl": "https://www.arbeitnow.com/jobs/companies/agicap/account-executive-dach-mid-market-dusseldorf-336659",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "f3527e8ff07407e6",
+      "title": "Techniker (m/w/d)",
+      "company": "Rohlik",
+      "employmentType": "Internship",
+      "location": {
+        "city": "Schönefeld bei Berlin",
+        "region": null,
+        "country": "Germany",
+        "workMode": "On-site"
+      },
+      "sectors": [
+        "Technology / IT"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-30",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "Unternehmensübersicht Rohlik wurde 2014 in der Tschechischen Republik gegründet und ist heute der führende Online-Lebensmittelhändler in Mitteleuropa. Das Unternehmen ist bereits in mehreren Märkten aktiv, darunter Tschechien ( Rohlik.cz ), Ungarn ( Kifli.hu )…",
+      "applicationUrl": "https://www.arbeitnow.com/jobs/companies/rohlik/techniker-schonefeld-204533",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "95750e218d6323f5",
+      "title": "Technical Onboarding Engineer (x/f/m) - Praxissoftware",
+      "company": "Doctolib",
+      "employmentType": "Full-Time",
+      "location": {
+        "city": "Berlin",
+        "region": null,
+        "country": null,
+        "workMode": "Hybrid"
+      },
+      "sectors": [
+        "Sales / Business Development",
+        "Sports",
+        "Technology / IT"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-30",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "Werde Teil unserer Mission, werde Teil von Doctolib! Wir suchen dich als Technical Onboarding Engineer als Unterstützung für das Technical Onboarding Team in Berlin . Du bringst Leidenschaft für Technik, Service und die Zufriedenheit unserer Kund:innen mit – u…",
+      "applicationUrl": "https://www.arbeitnow.com/jobs/companies/doctolib/technical-onboarding-engineer-praxissoftware-berlin-81745",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "278b64fad4cf8f3d",
+      "title": "Operational Service Excellence Manager",
+      "company": "Radiant",
+      "employmentType": "Internship",
+      "location": {
+        "city": "United Kingdom - Remote *",
+        "region": null,
+        "country": null,
+        "workMode": "Remote"
+      },
+      "sectors": [
+        "Finance",
+        "Marketing & Communications",
+        "Operations",
+        "Technology / IT"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-30",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "About Radiant Radiant is building AI native cloud infrastructure for the most demanding compute workloads. Our platform combines high density GPU compute, high performance networking, storage, data centre operations and cloud software. We design and operate in…",
+      "applicationUrl": "https://www.arbeitnow.co.uk/jobs/companies/radiant/remote-operational-service-excellence-manager-476133",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "dc56d2a0013fb32f",
+      "title": "Infrastructure Tooling & Observability Engineer (UK)",
+      "company": "Radiant",
+      "employmentType": "Internship",
+      "location": {
+        "city": "Gloucester",
+        "region": null,
+        "country": null,
+        "workMode": "On-site"
+      },
+      "sectors": [
+        "Operations",
+        "Supply Chain",
+        "Technology / IT"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-30",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "About Us We’re a fast-growing GPU-as-a-Service provider, delivering scalable, high-performance compute infrastructure purpose-built for AI and HPC workloads. Operating across global data centres, we run mission-critical environments where uptime, throughput, a…",
+      "applicationUrl": "https://www.arbeitnow.co.uk/jobs/companies/radiant/infrastructure-tooling-observability-engineer-uk-gloucester-344023",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "e7156d939b23962d",
+      "title": "Founder’s Associate",
+      "company": "Condukt",
+      "employmentType": "Full-Time",
+      "location": {
+        "city": "London",
+        "region": null,
+        "country": null,
+        "workMode": "On-site"
+      },
+      "sectors": [
+        "Consulting",
+        "Finance",
+        "Marketing & Communications",
+        "Operations",
+        "Policy / Government",
+        "Sales / Business Development",
+        "Technology / IT"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-30",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "About Us Condukt is the next-generation compliance platform for financial services, offering an agentic solution powered by real-time data for business identity. Always-on and policy-aware, Condukt enables financial institutions and fintechs to gain actionable…",
+      "applicationUrl": "https://www.arbeitnow.co.uk/jobs/companies/condukt/founders-associate-london-79781",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "8942d80a72e3b47a",
+      "title": "Founding GTM Associate",
+      "company": "Condukt",
+      "employmentType": "Full-Time",
+      "location": {
+        "city": "London",
+        "region": null,
+        "country": null,
+        "workMode": "Hybrid"
+      },
+      "sectors": [
+        "Operations",
+        "Policy / Government",
+        "Sales / Business Development",
+        "Technology / IT"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-30",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "About Us Condukt is the next-generation compliance platform for financial services, offering an agentic solution powered by real-time data for business identity. Always-on and policy-aware, Condukt enables financial institutions and fintechs to gain actionable…",
+      "applicationUrl": "https://www.arbeitnow.co.uk/jobs/companies/condukt/founding-gtm-associate-london-90996",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "8019460fe89f4cd8",
+      "title": "Security Engineer II",
+      "company": "Zilch",
+      "employmentType": "Internship",
+      "location": {
+        "city": "Zilch UK",
+        "region": null,
+        "country": null,
+        "workMode": "Hybrid"
+      },
+      "sectors": [
+        "Finance",
+        "Marketing & Communications",
+        "Operations",
+        "Policy / Government",
+        "Technology / IT"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-30",
+      "reportsTo": {
+        "name": null,
+        "title": "Chief Information Security Officer, with technical guidance from the Level 3 Security Engineer, you’"
+      },
+      "summary": "Who we are: We're one of Europe's fastest-growing fintech companies – on a mission to create the world's most empowering way to pay. We launched the product in 2020 and achieved double unicorn status, valued at $2 billion, and since then have taken on more tha…",
+      "applicationUrl": "https://www.arbeitnow.co.uk/jobs/companies/zilch/security-engineer-ii-london-322716",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "de406bf5870558ee",
+      "title": "Senior PCB Designer",
+      "company": "CesiumAstro",
+      "employmentType": "Full-Time",
+      "location": {
+        "city": "Cambridge",
+        "region": null,
+        "country": "United Kingdom",
+        "workMode": "On-site"
+      },
+      "sectors": [
+        "Technology / IT"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-30",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "At CesiumAstro , we are developers and pioneers of out-of-the-box communication systems for satellites, UAVs, launch vehicles, and other space and airborne platforms. We take pride in our dynamic and cross-functional work environment, which allows us to learn,…",
+      "applicationUrl": "https://www.arbeitnow.co.uk/jobs/companies/cesiumastro/senior-pcb-designer-cambridge-united-kingdom-271445",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "707a8984a3a85e7d",
+      "title": "Senior DSP/FPGA Engineer",
+      "company": "CesiumAstro",
+      "employmentType": "Internship",
+      "location": {
+        "city": "Milton Keynes",
+        "region": null,
+        "country": "United Kingdom",
+        "workMode": "On-site"
+      },
+      "sectors": [
+        "Biology & Life Sciences",
+        "Marketing & Communications",
+        "Sales / Business Development",
+        "Technology / IT"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-30",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "At CesiumAstro , we are developers and pioneers of out-of-the-box communication systems for satellites, UAVs, launch vehicles, and other space and airborne platforms. We take pride in our dynamic and cross-functional work environment, which allows us to learn,…",
+      "applicationUrl": "https://www.arbeitnow.co.uk/jobs/companies/cesiumastro/senior-dsp-fpga-engineer-milton-keynes-united-kingdom-299845",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "71bfa050862ce891",
+      "title": "Communications Test Engineer II",
+      "company": "CesiumAstro",
+      "employmentType": "Full-Time",
+      "location": {
+        "city": "Milton Keynes",
+        "region": null,
+        "country": "United Kingdom",
+        "workMode": "On-site"
+      },
+      "sectors": [
+        "Marketing & Communications",
+        "Technology / IT"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-30",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "At CesiumAstro , we are developers and pioneers of out-of-the-box communication systems for satellites, UAVs, launch vehicles, and other space and airborne platforms. We take pride in our dynamic and cross-functional work environment, which allows us to learn,…",
+      "applicationUrl": "https://www.arbeitnow.co.uk/jobs/companies/cesiumastro/communications-test-engineer-ii-milton-keynes-united-kingdom-493037",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "413701aa466ba39b",
+      "title": "Senior Consultant (Data Engineer)",
+      "company": "Coeo",
+      "employmentType": "Internship",
+      "location": {
+        "city": "Reading",
+        "region": null,
+        "country": null,
+        "workMode": "Hybrid"
+      },
+      "sectors": [
+        "Consulting",
+        "Data & Analytics",
+        "Finance",
+        "Humanitarian / NGO",
+        "Marketing & Communications",
+        "Operations",
+        "Policy / Government",
+        "Sales / Business Development",
+        "Sports",
+        "Supply Chain",
+        "Technology / IT"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-30",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "Job Title: Senior Consultant (Data Engineer) Location: Reading, UK (Hybrid) Company: Coeo Ltd Please Note : You must have a UK passport or be able to live and work in the UK without employer sponsorship. At Coeo, we believe data has the power to transform orga…",
+      "applicationUrl": "https://www.arbeitnow.co.uk/jobs/companies/coeo/senior-consultant-data-engineer-reading-195946",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "3dcf38d614f7553c",
+      "title": "Manager - Business data scientist marketing & Commercial Effectiveness (H/F/N)",
+      "company": "Ekimetrics",
+      "employmentType": "Internship",
+      "location": {
+        "city": "Paris",
+        "region": null,
+        "country": null,
+        "workMode": "On-site"
+      },
+      "sectors": [
+        "Data & Analytics",
+        "Finance",
+        "Marketing & Communications",
+        "Operations",
+        "Sports",
+        "Sustainability / ESG"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-30",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "Ekimetrics est un leader mondial de l'efficacité marketing et commerciale et des solutions d'IA à l'échelle. Depuis 2006, nous aidons les entreprises à optimiser leur marketing et leurs opérations en combinant IA avec expertise business et technologique dans 4…",
+      "applicationUrl": "https://www.arbeitnow.fr/jobs/companies/ekimetrics/manager-business-data-scientist-marketing-commercial-effectiveness-paris-271374",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "eda2365b2cfda8d5",
+      "title": "Stage - Technicien(ne) mise en service robotique (F/H)",
+      "company": "Exotec",
+      "employmentType": "Internship",
+      "location": {
+        "city": "Ajaccio",
+        "region": null,
+        "country": "France",
+        "workMode": "On-site"
+      },
+      "sectors": [
+        "Marketing & Communications"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-30",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "Chez Exotec, nous concevons des solutions robotiques d'automatisation d'entrepôts complètes, fiables et faciles à déployer. En tant que concepteur, fabricant et intégrateur de nos propres solutions, nous accompagnons certaines des plus grandes marques mondiale…",
+      "applicationUrl": "https://www.arbeitnow.fr/jobs/companies/exotec/stage-technicienne-mise-en-service-robotique-f-h-ajaccio-414510",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "63b65cec8f46f37c",
+      "title": "Production Quality Control Specialist (Software/Electronics)",
+      "company": "Wingtra 2",
+      "employmentType": "Internship",
+      "location": {
+        "city": "Zürich",
+        "region": null,
+        "country": null,
+        "workMode": "On-site"
+      },
+      "sectors": [
+        "Humanitarian / NGO",
+        "Supply Chain",
+        "Sustainability / ESG",
+        "Technology / IT"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-30",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "Join the Wingtra team and become part of this venture-backed robotics scaleup with a global and international team of 125+ dedicated Wingtranauts who want to see their actions have a positive and lasting impact on the world. Founded more than 8 years ago at ET…",
+      "applicationUrl": "https://www.arbeitnow.ch/jobs/companies/wingtra-2/production-quality-control-specialist-software-electronics-zurich-216316",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "3b15af9802f90e7e",
+      "title": "Product Manager - Surveying & Mapping Drone",
+      "company": "Wingtra 2",
+      "employmentType": "Internship",
+      "location": {
+        "city": "Zürich",
+        "region": null,
+        "country": null,
+        "workMode": "On-site"
+      },
+      "sectors": [
+        "Humanitarian / NGO",
+        "Marketing & Communications",
+        "Operations",
+        "Sales / Business Development",
+        "Sustainability / ESG",
+        "Technology / IT"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-30",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "Join the Wingtra team and become part of this venture-backed robotics scaleup with a global and international team of 125+ dedicated Wingtranauts who want to see their actions have a positive and lasting impact on the world. Founded more than 8 years ago at ET…",
+      "applicationUrl": "https://www.arbeitnow.ch/jobs/companies/wingtra-2/product-manager-surveying-mapping-drone-zurich-315057",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "a14913d9eb594c25",
+      "title": "Senior Applied Scientist",
+      "company": "Tomtom",
+      "employmentType": "Full-Time",
+      "location": {
+        "city": "Amsterdam",
+        "region": null,
+        "country": "The Netherlands",
+        "workMode": "On-site"
+      },
+      "sectors": [
+        "Data & Analytics",
+        "Marketing & Communications",
+        "Supply Chain",
+        "Technology / IT"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-30",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "You’ll join the Traffic Control Features team within TomTom’s Automated Driving organization . The team builds the technology that turns real-world observations into reliable map information about traffic signs, traffic lights, stop lines and road markings . Y…",
+      "applicationUrl": "https://www.arbeitnow.nl/jobs/companies/tomtom/senior-applied-scientist-amsterdam-the-netherlands-109643",
+      "source": "Arbeitnow"
+    },
     {
       "id": "589bb4a9ee497886",
       "title": "Manager of Data Science & Analytics, Money Movement and Revenue Streams",
@@ -3955,6 +4752,34 @@
       "summary": "Niet faciliteren om te faciliteren. Maar teams helpen slimmer samen te werken. AI verandert de manier waarop we software ontwikkelen. Maar nieuwe technologie alleen maakt een team nog niet beter. Daarvoor heb je iemand nodig die mensen verbindt, samenwerking v…",
       "applicationUrl": "https://www.arbeitnow.nl/jobs/companies/adesso-netherlands/senior-scrum-master-utrecht-105084",
       "source": "Arbeitnow"
+    },
+    {
+      "id": "003029ed05e5e171",
+      "title": "Product Manager - AI Inference & Model Serving",
+      "company": "Mirantis",
+      "employmentType": "Full-Time",
+      "location": {
+        "city": "US Only",
+        "region": null,
+        "country": null,
+        "workMode": "Remote"
+      },
+      "sectors": [
+        "Operations",
+        "Policy / Government",
+        "Procurement",
+        "Supply Chain",
+        "Technology / IT"
+      ],
+      "deadline": null,
+      "postedDate": "2026-12-29",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "Company Description Mirantis is the Kubernetes-native AI infrastructure company, enabling organizations to build and operate scalable, secure, and sovereign infrastructure for modern AI, machine learning, and data-intensive applications. By combining open sour…",
+      "applicationUrl": "https://remoteOK.com/remote-jobs/remote-product-manager-ai-inference-model-serving-mirantis-1139563",
+      "source": "Remote OK"
     },
     {
       "id": "088696c750956e06",
