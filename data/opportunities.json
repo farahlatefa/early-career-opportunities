@@ -1,6 +1,6 @@
 {
   "meta": {
-    "lastUpdated": "2027-01-01T00:38:29.352613+00:00",
+    "lastUpdated": "2027-01-01T08:22:52.008389+00:00",
     "sources": [
       "Arbeitnow",
       "Remotive",
@@ -8,6 +8,915 @@
     ]
   },
   "jobs": [
+    {
+      "id": "7a64f592fcf73c0b",
+      "title": "AI Automation Engineer (m/w/d)",
+      "company": "VanSprint GmbH",
+      "employmentType": "Internship",
+      "location": {
+        "city": "Darmstadt",
+        "region": null,
+        "country": null,
+        "workMode": "On-site"
+      },
+      "sectors": [
+        "Sustainability / ESG",
+        "Technology / IT"
+      ],
+      "deadline": null,
+      "postedDate": "2027-01-01",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "Über uns Wir bei VanSprint sind ein E-Commerce-Unternehmen, das sich auf E-Bikes spezialisiert hat. Wir verbinden unsere Leidenschaft für Fahrräder mit E-Commerce, sowohl in unserem Ladengeschäft in Darmstadt als auch deutschlandweit über unseren Onlineshop. U…",
+      "applicationUrl": "https://www.arbeitnow.com/jobs/companies/vansprint-gmbh/ai-automation-engineer-darmstadt-328488",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "e0ab1fa3df322640",
+      "title": "Senior DevOps Engineer (m/w/d)",
+      "company": "VanSprint GmbH",
+      "employmentType": "Internship",
+      "location": {
+        "city": "Darmstadt",
+        "region": null,
+        "country": null,
+        "workMode": "On-site"
+      },
+      "sectors": [
+        "Sustainability / ESG",
+        "Technology / IT"
+      ],
+      "deadline": null,
+      "postedDate": "2027-01-01",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "Über uns Wir bei VanSprint sind ein E-Commerce-Unternehmen, das sich auf E-Bikes spezialisiert hat. Wir verbinden unsere Leidenschaft für Fahrräder mit E-Commerce, sowohl in unserem Ladengeschäft in Darmstadt als auch deutschlandweit über unseren Onlineshop. D…",
+      "applicationUrl": "https://www.arbeitnow.com/jobs/companies/vansprint-gmbh/devops-engineer-darmstadt-43152",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "b8dbb2f94e873042",
+      "title": "Software-Entwickler (m/w/d) C++",
+      "company": "encontec GmbH",
+      "employmentType": "Internship",
+      "location": {
+        "city": "Aalen",
+        "region": null,
+        "country": "Deutschland",
+        "workMode": "On-site"
+      },
+      "sectors": [
+        "Technology / IT"
+      ],
+      "deadline": null,
+      "postedDate": "2027-01-01",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "Software-Entwickler (m/w/d) C++ Willkommen in der faszinierenden Welt der Optronics! Komm in unser Team und profitiere von unseren zahlreichen Benefits! Dein zukünftiger Tätigkeitsbereich Konzeption, Entwicklung und Pflege einer Softwarelösung mit kundenspezif…",
+      "applicationUrl": "https://www.arbeitnow.com/jobs/companies/encontec-gmbh/software-entwickler-c-aalen-376581",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "a9e242ebca05731b",
+      "title": "GTM (DACH)",
+      "company": "Heidi",
+      "employmentType": "Full-Time",
+      "location": {
+        "city": "Berlin",
+        "region": null,
+        "country": null,
+        "workMode": "On-site"
+      },
+      "sectors": [
+        "Consulting",
+        "Finance",
+        "Healthcare",
+        "Marketing & Communications",
+        "Operations",
+        "Sales / Business Development",
+        "Technology / IT"
+      ],
+      "deadline": null,
+      "postedDate": "2027-01-01",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "We’re Heidi. We're building the future of healthcare by giving every clinician the earth's finest AI Care Partner. Our platform has absorbed the administrative chaos of 175 million patient visits and supported 67 million clinical hours. Today, we support 2.8 m…",
+      "applicationUrl": "https://www.arbeitnow.com/jobs/companies/heidi/gtm-dach-berlin-223850",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "526a8de327224109",
+      "title": "Senior Embedded Software Engineer",
+      "company": "CesiumAstro",
+      "employmentType": "Full-Time",
+      "location": {
+        "city": "Munich",
+        "region": null,
+        "country": "Germany",
+        "workMode": "On-site"
+      },
+      "sectors": [
+        "Marketing & Communications",
+        "Technology / IT"
+      ],
+      "deadline": null,
+      "postedDate": "2027-01-01",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "At CesiumAstro , we are developers and pioneers of out-of-the-box communication systems for satellites, UAVs, launch vehicles, and other space and airborne platforms. We take pride in our dynamic and cross-functional work environment, which allows us to learn,…",
+      "applicationUrl": "https://www.arbeitnow.com/jobs/companies/cesiumastro/senior-embedded-software-engineer-munich-germany-359430",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "2170a88a8971465c",
+      "title": "Working Student Business Development / Pre-Sales Support (m/f/d)",
+      "company": "Netlight",
+      "employmentType": "Internship",
+      "location": {
+        "city": "Hamburg",
+        "region": null,
+        "country": null,
+        "workMode": "On-site"
+      },
+      "sectors": [
+        "Consulting",
+        "Marketing & Communications",
+        "Operations",
+        "Sales / Business Development",
+        "Technology / IT"
+      ],
+      "deadline": null,
+      "postedDate": "2027-01-01",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "About Netlight Netlight delivers premium IT consulting services across industries, standing out for our product- and technology-independent expertise. Our network of over 2000 role-models empowers aspiring digital leaders to excel in business-critical IT proje…",
+      "applicationUrl": "https://www.arbeitnow.com/jobs/companies/netlight/working-student-business-development-pre-sales-support-hamburg-364010",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "a997ceb37ba118b5",
+      "title": "Software Engineering /Data and AI Engineering/ IT-Management Consultant (2026/27 Graduate) (m/f/d)",
+      "company": "Netlight",
+      "employmentType": "Internship",
+      "location": {
+        "city": "Hamburg",
+        "region": null,
+        "country": null,
+        "workMode": "On-site"
+      },
+      "sectors": [
+        "Consulting",
+        "Sales / Business Development",
+        "Technology / IT"
+      ],
+      "deadline": null,
+      "postedDate": "2027-01-01",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "About us Netlight is an international digital consulting firm, helping leading companies to succeed in the digital landscape, from advice to implementation. Our service contains the collective intelligence of more than 2000 consultants offering a comprehensive…",
+      "applicationUrl": "https://www.arbeitnow.com/jobs/companies/netlight/software-engineering-data-and-ai-engineering-it-management-consultant-2026-27-graduate-hamburg-304537",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "7b2407c2a4e03584",
+      "title": "Data Engineer III - FMX",
+      "company": "Fanaticsfbg",
+      "employmentType": "Internship",
+      "location": {
+        "city": "London",
+        "region": null,
+        "country": null,
+        "workMode": "On-site"
+      },
+      "sectors": [
+        "Marketing & Communications",
+        "Policy / Government",
+        "Sales / Business Development",
+        "Sports",
+        "Supply Chain",
+        "Technology / IT"
+      ],
+      "deadline": null,
+      "postedDate": "2027-01-01",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "About Us Fanatics is a leading global sports platform redefining how fans connect with the teams, players and moments they love. Our businesses — Fanatics Commerce, Fanatics Collectibles, Fanatics Betting & Gaming, Fanatics Events, Fanatics Advertising, Fanati…",
+      "applicationUrl": "https://www.arbeitnow.co.uk/jobs/companies/fanaticsfbg/data-engineer-iii-fmx-london-46445",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "82a3ac897eaafc8a",
+      "title": "Staff Hardware System Test Engineer",
+      "company": "Graphcore",
+      "employmentType": "Internship",
+      "location": {
+        "city": "Bristol; Cambridge",
+        "region": null,
+        "country": null,
+        "workMode": "On-site"
+      },
+      "sectors": [
+        "Marketing & Communications",
+        "Technology / IT"
+      ],
+      "deadline": null,
+      "postedDate": "2027-01-01",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "About the job Build the test systems that help deliver AI hardware at production scale. As a Staff Hardware System Test Engineer, you'll develop manufacturing test solutions for complex compute systems. Your work will help ensure products reach customers with …",
+      "applicationUrl": "https://www.arbeitnow.co.uk/jobs/companies/graphcore/staff-hardware-system-test-engineer-bristol-cambridge-315165",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "501aaf5be9243a00",
+      "title": "Senior Board Test Engineer",
+      "company": "Graphcore",
+      "employmentType": "Internship",
+      "location": {
+        "city": "Bristol",
+        "region": null,
+        "country": null,
+        "workMode": "On-site"
+      },
+      "sectors": [
+        "Operations",
+        "Technology / IT"
+      ],
+      "deadline": null,
+      "postedDate": "2027-01-01",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "About the job Turn board design insight into reliable tests that detect manufacturing defects in Graphcore’s hardware. As a Senior Board Test Engineer in Bristol, you’ll develop manufacturing tests for Graphcore’s advanced electronic products. You’ll focus on …",
+      "applicationUrl": "https://www.arbeitnow.co.uk/jobs/companies/graphcore/senior-board-test-engineer-bristol-433291",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "4ae62f316b6f340d",
+      "title": "Senior Product Manager (Platform & Developer Experience)",
+      "company": "9Fin",
+      "employmentType": "Internship",
+      "location": {
+        "city": "London",
+        "region": null,
+        "country": null,
+        "workMode": "Hybrid"
+      },
+      "sectors": [
+        "Consulting",
+        "Data & Analytics",
+        "Finance",
+        "Operations",
+        "Policy / Government",
+        "Sales / Business Development",
+        "Technology / IT"
+      ],
+      "deadline": null,
+      "postedDate": "2027-01-01",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "About 9fin Debt is the world’s largest asset class, at $145 trillion, and it still runs on information scattered across PDFs, emails and data rooms. 9fin is fixing that with AI. More than 350 banks, asset managers, law firms and advisory firms rely on us. Our …",
+      "applicationUrl": "https://www.arbeitnow.co.uk/jobs/companies/9fin/senior-product-manager-platform-developer-experience-london-39906",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "8201e1136b17270a",
+      "title": "Salesforce Developer",
+      "company": "Nivoda",
+      "employmentType": "Internship",
+      "location": {
+        "city": "United Kingdom",
+        "region": null,
+        "country": null,
+        "workMode": "Remote"
+      },
+      "sectors": [
+        "Humanitarian / NGO",
+        "Marketing & Communications",
+        "Operations",
+        "Sales / Business Development",
+        "Technology / IT"
+      ],
+      "deadline": null,
+      "postedDate": "2027-01-01",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "About Us: Nivoda: Where Innovation and Gemstones Meet 💎 At Nivoda , we’re reimagining how the world buys and sells jewellery. Our global marketplace connects retailers and suppliers across diamonds, gemstones, and finished jewellery - already powering over $30…",
+      "applicationUrl": "https://www.arbeitnow.co.uk/jobs/companies/nivoda/salesforce-developer-united-kingdom-383470",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "d64178aa856577be",
+      "title": "Aerospace Inspector - Composites Level II",
+      "company": "SQA Services",
+      "employmentType": "Internship",
+      "location": {
+        "city": "Lincoln",
+        "region": null,
+        "country": "NE",
+        "workMode": "On-site"
+      },
+      "sectors": [
+        "Technology / IT"
+      ],
+      "deadline": null,
+      "postedDate": "2027-01-01",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "SQA Services is seeking an experienced Quality Inspector – Composites Level II to perform in-process, final, and First Article Inspections (FAI) of aerospace composite parts, assemblies, and related mechanical components. The ideal candidate will have strong h…",
+      "applicationUrl": "https://www.arbeitnow.co.uk/jobs/companies/sqa-services/aerospace-inspector-composites-level-ii-lincoln-ne-10051",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "15c8617e33c779c7",
+      "title": "Senior Data Insights Consultant",
+      "company": "Map",
+      "employmentType": "Full-Time",
+      "location": {
+        "city": "London",
+        "region": null,
+        "country": null,
+        "workMode": "On-site"
+      },
+      "sectors": [
+        "Consulting",
+        "Data & Analytics",
+        "Marketing & Communications",
+        "Operations",
+        "Policy / Government",
+        "Sales / Business Development",
+        "Technology / IT"
+      ],
+      "deadline": null,
+      "postedDate": "2027-01-01",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "Who We Are MAP | WPP Enterprise Solutions designs, builds, and operates the growth systems that competitive businesses rely on. In a world where Al is reshaping how companies drive growth, we lead clients in business transformation and marketing modernization,…",
+      "applicationUrl": "https://www.arbeitnow.co.uk/jobs/companies/map/senior-data-insights-consultant-london-318356",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "09c07bde75481406",
+      "title": "Software Engineer - Digital Assets",
+      "company": "Optiverus",
+      "employmentType": "Internship",
+      "location": {
+        "city": "London",
+        "region": null,
+        "country": null,
+        "workMode": "On-site"
+      },
+      "sectors": [
+        "Sales / Business Development",
+        "Technology / IT"
+      ],
+      "deadline": null,
+      "postedDate": "2027-01-01",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "Optiver is looking for a Software Engineer to join our Digital Assets Team in London. In this role, you’ll build and evolve trading systems for cryptocurrency markets, working closely with traders and researchers to deliver solutions in a fast-moving and const…",
+      "applicationUrl": "https://www.arbeitnow.co.uk/jobs/companies/optiverus/software-engineer-digital-assets-london-73282",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "0a6848cc03347966",
+      "title": "Product Manager - Field Service Management (SaaS)",
+      "company": "Joblogic",
+      "employmentType": "Internship",
+      "location": {
+        "city": null,
+        "region": null,
+        "country": null,
+        "workMode": "On-site"
+      },
+      "sectors": [
+        "Data & Analytics",
+        "Finance",
+        "Operations",
+        "Sales / Business Development",
+        "Technology / IT"
+      ],
+      "deadline": null,
+      "postedDate": "2027-01-01",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "The Joblogic Story Established in 1998, Joblogic is the UK’s #1 Field Service Management (FSM) software platform. We are a global business with offices in the UK , Pakistan , and Vietnam . Since our management buy-out in 2013, we have grown from ~£500K ARR to …",
+      "applicationUrl": "https://www.arbeitnow.co.uk/jobs/companies/joblogic/product-manager-field-service-management-saas-298192",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "7843882f0ee10e21",
+      "title": "Staff Android Engineer",
+      "company": "Alphasense",
+      "employmentType": "Internship",
+      "location": {
+        "city": "London",
+        "region": null,
+        "country": "Greater London",
+        "workMode": "On-site"
+      },
+      "sectors": [
+        "Finance",
+        "Marketing & Communications",
+        "Policy / Government",
+        "Technology / IT"
+      ],
+      "deadline": null,
+      "postedDate": "2027-01-01",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "About AlphaSense: AlphaSense is the AI platform redefining market intelligence and workflow orchestration, trusted by thousands of leading organizations to drive faster, more confident decisions in business and finance. The platform combines domain-specific AI…",
+      "applicationUrl": "https://www.arbeitnow.co.uk/jobs/companies/alphasense/staff-android-engineer-london-greater-london-44846",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "1233906912f8c285",
+      "title": "Application Specialist, Financial Data",
+      "company": "Alphasense",
+      "employmentType": "Internship",
+      "location": {
+        "city": "London",
+        "region": null,
+        "country": "Greater London",
+        "workMode": "On-site"
+      },
+      "sectors": [
+        "Consulting",
+        "Finance",
+        "Marketing & Communications",
+        "Policy / Government",
+        "Sales / Business Development",
+        "Supply Chain"
+      ],
+      "deadline": null,
+      "postedDate": "2027-01-01",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "About AlphaSense: AlphaSense is the AI platform redefining market intelligence and workflow orchestration, trusted by thousands of leading organizations to drive faster, more confident decisions in business and finance. The platform combines domain-specific AI…",
+      "applicationUrl": "https://www.arbeitnow.co.uk/jobs/companies/alphasense/application-specialist-financial-data-london-greater-london-365975",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "aa10b28a1438d8ef",
+      "title": "Strategic Account Manager",
+      "company": "Omnea",
+      "employmentType": "Internship",
+      "location": {
+        "city": "London",
+        "region": null,
+        "country": null,
+        "workMode": "On-site"
+      },
+      "sectors": [
+        "Consulting",
+        "Procurement",
+        "Sales / Business Development",
+        "Sports"
+      ],
+      "deadline": null,
+      "postedDate": "2027-01-01",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "Our Mission: Omnea is the agentic operating system for procurement. Procurement touches every pound a business spends, yet requests still stall for weeks and approvals get lost in inboxes. Our AI-first platform changes that: our agents capture requests, route …",
+      "applicationUrl": "https://www.arbeitnow.co.uk/jobs/companies/omnea/strategic-account-manager-london-366203",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "cc569532adad7d49",
+      "title": "SIPP Administrator (f/m/d)",
+      "company": "Upvest",
+      "employmentType": "Internship",
+      "location": {
+        "city": "London",
+        "region": null,
+        "country": null,
+        "workMode": "Remote"
+      },
+      "sectors": [
+        "Finance",
+        "Humanitarian / NGO",
+        "Operations",
+        "Policy / Government",
+        "Sales / Business Development",
+        "Sports",
+        "Technology / IT"
+      ],
+      "deadline": null,
+      "postedDate": "2027-01-01",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "At Upvest, we are on a mission to make investing as easy as spending money . Upvest empowers businesses to offer a wide range of investment products and the best experience in the field of capital market investment and retirement planning. Upvest’s Investment …",
+      "applicationUrl": "https://www.arbeitnow.co.uk/jobs/companies/upvest/sipp-administrator-london-31934",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "90a580aadc70b647",
+      "title": "Talent & People Ops",
+      "company": "Parallel",
+      "employmentType": "Internship",
+      "location": {
+        "city": "Paris",
+        "region": null,
+        "country": null,
+        "workMode": "Remote"
+      },
+      "sectors": [
+        "Healthcare",
+        "Operations",
+        "Sales / Business Development",
+        "Sports",
+        "Supply Chain",
+        "Technology / IT"
+      ],
+      "deadline": null,
+      "postedDate": "2027-01-01",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "At Parallel, we build AI agents that run hospitals' hardest workflows We build a platform of AI agents that take on the complex, repetitive workflows clogging hospitals, so doctors and staff can get back to patients. Our agents work directly on the systems hos…",
+      "applicationUrl": "https://www.arbeitnow.fr/jobs/companies/parallel/talent-people-ops-paris-298155",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "e31772ad51b3a193",
+      "title": "Game Developer - Junior profile (0-2 years experience)",
+      "company": "Voodoo",
+      "employmentType": "Internship",
+      "location": {
+        "city": "Paris",
+        "region": null,
+        "country": null,
+        "workMode": "On-site"
+      },
+      "sectors": [
+        "Data & Analytics",
+        "Healthcare",
+        "Technology / IT"
+      ],
+      "deadline": null,
+      "postedDate": "2027-01-01",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "About Voodoo Voodoo is a consumer tech company founded in Paris in 2013, with one mission: entertain the world. Today we are 1,000 people, generating $1b+ in annual revenue, profitably. Our games and apps have passed 7 billion downloads and reach 200 million+ …",
+      "applicationUrl": "https://www.arbeitnow.fr/jobs/companies/voodoo/game-developer-junior-profile-0-2-years-experience-paris-285066",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "9406fcb0234bb0c0",
+      "title": "RF Systems Engineer",
+      "company": "Loftorbital",
+      "employmentType": "Internship",
+      "location": {
+        "city": "Toulouse",
+        "region": null,
+        "country": "Occitanie",
+        "workMode": "On-site"
+      },
+      "sectors": [
+        "Marketing & Communications",
+        "Policy / Government",
+        "Supply Chain",
+        "Technology / IT"
+      ],
+      "deadline": null,
+      "postedDate": "2027-01-01",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "Wanna join the adventure? Loft Orbital is making space simple. We build and operate reliable, shareable satellites that give customers a faster, simpler path to orbit. By combining flight-proven spacecraft platforms with our own hardware and software, we make …",
+      "applicationUrl": "https://www.arbeitnow.fr/jobs/companies/loftorbital/rf-systems-engineer-toulouse-occitanie-406148",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "32a9d1ebf7b89d71",
+      "title": "Onboard Software Engineer - Peripheral Services",
+      "company": "Loftorbital",
+      "employmentType": "Internship",
+      "location": {
+        "city": "Toulouse",
+        "region": null,
+        "country": "Occitanie",
+        "workMode": "On-site"
+      },
+      "sectors": [
+        "Operations",
+        "Policy / Government",
+        "Supply Chain",
+        "Technology / IT"
+      ],
+      "deadline": null,
+      "postedDate": "2027-01-01",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "Wanna join the adventure? Loft’s Onboard Software group provides the on-orbit software that powers our satellite fleet — from the Linux services running on the Hub’s onboard computers, to the containerized workloads executing customer applications in low Earth…",
+      "applicationUrl": "https://www.arbeitnow.fr/jobs/companies/loftorbital/onboard-software-engineer-peripheral-services-toulouse-occitanie-226814",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "0da2539fc1c3d18a",
+      "title": "Customer Success Manager",
+      "company": "Doctrine",
+      "employmentType": "Internship",
+      "location": {
+        "city": "Paris",
+        "region": null,
+        "country": null,
+        "workMode": "On-site"
+      },
+      "sectors": [
+        "Sports"
+      ],
+      "deadline": null,
+      "postedDate": "2027-01-01",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "Notre mission ⚖️ Chez Doctrine, nous construisons le leader de l’IA juridique en Europe. Notre conviction ? Le droit ne doit pas être ralenti par des tâches répétitives. Il doit être augmenté par une IA spécialisée, conçue pour comprendre, analyser et produire…",
+      "applicationUrl": "https://www.arbeitnow.fr/jobs/companies/doctrine/customer-success-manager-paris-137070",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "b28a8045c31beb0d",
+      "title": "Software Frontend Engineer - Payment Lifecycle (Paris or Full Remote France)",
+      "company": "Alma",
+      "employmentType": "Internship",
+      "location": {
+        "city": "Paris",
+        "region": null,
+        "country": null,
+        "workMode": "Remote"
+      },
+      "sectors": [
+        "Finance",
+        "Sales / Business Development",
+        "Sports",
+        "Technology / IT"
+      ],
+      "deadline": null,
+      "postedDate": "2027-01-01",
+      "reportsTo": {
+        "name": null,
+        "title": "Timur Girgin , and work closely with a Product Manager, backend engineers and several partner teams,"
+      },
+      "summary": "🧡 About Alma At Alma, we believe sustainable commerce depends on fair, well‑balanced trade. Because finance plays a pivotal role in business, our mission is to put it back in its rightful place - serving merchants and consumers. Our installment and deferred pa…",
+      "applicationUrl": "https://www.arbeitnow.fr/jobs/companies/alma/software-frontend-engineer-payment-lifecycle-paris-or-full-remote-france-116480",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "becc86b5670958ad",
+      "title": "Responsable d'activité Sites et Sols Pollués F/H",
+      "company": "Groupe Fondasol",
+      "employmentType": "Internship",
+      "location": {
+        "city": "Marseille",
+        "region": null,
+        "country": "France",
+        "workMode": "On-site"
+      },
+      "sectors": [
+        "Operations"
+      ],
+      "deadline": null,
+      "postedDate": "2027-01-01",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "1958, Fondasol réalise avec succès sa première mission géotechnique. Aujourd'hui, avec plus de 10 domaines d'expertise, le Groupe Fondasol est la référence en études et ingénierie conseil de la construction. Géotechnique, hydrogéologie, géothermie, sites et so…",
+      "applicationUrl": "https://www.arbeitnow.fr/jobs/companies/groupe-fondasol/responsable-dactivite-sites-et-sols-pollues-f-h-marseille-103815",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "1200c4a1e5a041de",
+      "title": "Sales Development Representative (all genders) - Switzerland",
+      "company": "Wemolo",
+      "employmentType": "Internship",
+      "location": {
+        "city": "Zurich",
+        "region": null,
+        "country": "Switzerland",
+        "workMode": "Hybrid"
+      },
+      "sectors": [
+        "Marketing & Communications",
+        "Sales / Business Development",
+        "Sports"
+      ],
+      "deadline": null,
+      "postedDate": "2027-01-01",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "Wemolo ist Service- und Innovationsführer bei der Entwicklung der digitalen Infrastruktur für die nächste Generation von Parkraum und Immobilien. Mit mehr als 4.500 bewirtschafteten Parkflächen in Europa sind wir bereits international aktiv und seit 2022 auch …",
+      "applicationUrl": "https://www.arbeitnow.ch/jobs/companies/wemolo/sales-development-representative-all-genders-switzerland-zurich-189537",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "4269acb87876632c",
+      "title": "Atlassian Senior Consultant - Cloud Practice",
+      "company": "Valiantys",
+      "employmentType": "Internship",
+      "location": {
+        "city": "Rotterdam",
+        "region": null,
+        "country": "Netherlands",
+        "workMode": "Hybrid"
+      },
+      "sectors": [
+        "Consulting",
+        "Sales / Business Development",
+        "Technology / IT"
+      ],
+      "deadline": null,
+      "postedDate": "2027-01-01",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "About Valiantys Valiantys helps organizations transform how work gets done across the enterprise, leading with transformation consulting, enterprise service management (ESM), and engineering productivity. By combining deep process expertise with modern collabo…",
+      "applicationUrl": "https://www.arbeitnow.nl/jobs/companies/valiantys/atlassian-senior-consultant-cloud-practice-rotterdam-south-holland-netherlands-395299",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "a672ab667be920dc",
+      "title": "Software Engineer, Insurance Platform",
+      "company": "Insify",
+      "employmentType": "Internship",
+      "location": {
+        "city": "Amsterdam",
+        "region": null,
+        "country": null,
+        "workMode": "Hybrid"
+      },
+      "sectors": [
+        "Operations",
+        "Policy / Government",
+        "Sales / Business Development",
+        "Sports",
+        "Technology / IT"
+      ],
+      "deadline": null,
+      "postedDate": "2027-01-01",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "ABOUT INSIFY We sell a mix of insurance products to small businesses (SME's) in the Netherlands, Germany and France, and we are in the process of scaling into more markets. Insurance infrastructure is brutal to get right. Every carrier has its own spec, every …",
+      "applicationUrl": "https://www.arbeitnow.nl/jobs/companies/insify/software-engineer-insurance-platform-amsterdam-455",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "640bc9c023f6c995",
+      "title": "Solutions Engineer (CS)",
+      "company": "Cirrus",
+      "employmentType": "Internship",
+      "location": {
+        "city": "Edinburgh",
+        "region": null,
+        "country": "Scotland",
+        "workMode": "Hybrid"
+      },
+      "sectors": [
+        "Biology & Life Sciences",
+        "Marketing & Communications",
+        "Technology / IT"
+      ],
+      "deadline": null,
+      "postedDate": "2027-01-01",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "For over four decades, Cirrus Logic has been propelled by the top engineers in mixed-signal processing. Our rockstar team thrives on solving complex challenges with innovative end-user solutions for the world's top consumer brands. Cirrus Logic is also known f…",
+      "applicationUrl": "https://www.arbeitnow.co.uk/jobs/companies/cirrus/solutions-engineer-cs-edinburgh-scotland-376834",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "8eae0f41c197e051",
+      "title": "Forward Deployed Engineering - Senior Architect",
+      "company": "databricks",
+      "employmentType": "Internship",
+      "location": {
+        "city": "London",
+        "region": null,
+        "country": null,
+        "workMode": "On-site"
+      },
+      "sectors": [
+        "Data & Analytics",
+        "Policy / Government",
+        "Technology / IT"
+      ],
+      "deadline": null,
+      "postedDate": "2027-01-01",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "As a Forward Deployed Engineer (FDE) you will work with customers to build and productionize solutions to their data & AI challenges using the Databricks platform. You will own the architecture, lead design decisions, and implement end-to-end systems spanning …",
+      "applicationUrl": "https://www.arbeitnow.co.uk/jobs/companies/databricks/forward-deployed-engineering-senior-architect-london-86313",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "09551e4996aebd87",
+      "title": "Forward Deployed Engineer - Emerging Enterprise & DNB",
+      "company": "databricks",
+      "employmentType": "Internship",
+      "location": {
+        "city": "London",
+        "region": null,
+        "country": null,
+        "workMode": "On-site"
+      },
+      "sectors": [
+        "Data & Analytics",
+        "Policy / Government",
+        "Technology / IT"
+      ],
+      "deadline": null,
+      "postedDate": "2027-01-01",
+      "reportsTo": {
+        "name": null,
+        "title": null
+      },
+      "summary": "CSQ327R39 As a Forward Deployed Engineer (FDE) for the Emerging Enterprise & Digital Natives business in EMEA. you will work with customers to build and productionize solutions to their data & AI challenges using the Databricks platform. You will own the archi…",
+      "applicationUrl": "https://www.arbeitnow.co.uk/jobs/companies/databricks/forward-deployed-engineer-emerging-enterprise-dnb-london-19002",
+      "source": "Arbeitnow"
+    },
+    {
+      "id": "6bd3923dbfa28489",
+      "title": "Junior IT support analyst",
+      "company": "Seccl",
+      "employmentType": "Internship",
+      "location": {
+        "city": "Edinburgh",
+        "region": null,
+        "country": null,
+        "workMode": "Hybrid"
+      },
+      "sectors": [
+        "Finance",
+        "Marketing & Communications",
+        "Sales / Business Development",
+        "Technology / IT"
+      ],
+      "deadline": null,
+      "postedDate": "2027-01-01",
+      "reportsTo": {
+        "name": null,
+        "title": "Senior IT support analyst"
+      },
+      "summary": "Hybrid working with two/three days a week in our Edinburgh office, depending on ‘in-office’ support required that week. About us Seccl is the Octopus-owned embedded investment platform, on a mission to help more people invest, and invest well. We’re building t…",
+      "applicationUrl": "https://www.arbeitnow.co.uk/jobs/companies/seccl/junior-it-support-analyst-edinburgh-380454",
+      "source": "Arbeitnow"
+    },
     {
       "id": "e5ab749710911dd9",
       "title": "YouTube Projektmanager",
@@ -4213,56 +5122,6 @@
       },
       "summary": "Über uns Wir bei VanSprint sind ein E-Commerce-Unternehmen, das sich auf E-Bikes spezialisiert hat. Wir verbinden unsere Leidenschaft für Fahrräder mit E-Commerce, sowohl in unserem Ladengeschäft in Darmstadt als auch deutschlandweit über unseren Onlineshop. U…",
       "applicationUrl": "https://www.arbeitnow.com/jobs/companies/vansprint-gmbh/junior-ai-automation-engineer-vollzeit-oder-teilzeit-darmstadt-158249",
-      "source": "Arbeitnow"
-    },
-    {
-      "id": "7a64f592fcf73c0b",
-      "title": "AI Automation Engineer (m/w/d)",
-      "company": "VanSprint GmbH",
-      "employmentType": "Internship",
-      "location": {
-        "city": "Darmstadt",
-        "region": null,
-        "country": null,
-        "workMode": "On-site"
-      },
-      "sectors": [
-        "Sustainability / ESG",
-        "Technology / IT"
-      ],
-      "deadline": null,
-      "postedDate": "2026-12-31",
-      "reportsTo": {
-        "name": null,
-        "title": null
-      },
-      "summary": "Über uns Wir bei VanSprint sind ein Einzelhändler, der sich auf E-Bikes spezialisiert hat. Wir verbinden unsere Leidenschaft für Fahrräder mit E-Commerce, sowohl in unserem Ladengeschäft in Darmstadt als auch deutschlandweit über unseren Onlineshop. Um unsere …",
-      "applicationUrl": "https://www.arbeitnow.com/jobs/companies/vansprint-gmbh/ai-automation-engineer-darmstadt-328488",
-      "source": "Arbeitnow"
-    },
-    {
-      "id": "eb62fdecadca2560",
-      "title": "DevOps Engineer (m/w/d)",
-      "company": "VanSprint GmbH",
-      "employmentType": "Internship",
-      "location": {
-        "city": "Darmstadt",
-        "region": null,
-        "country": null,
-        "workMode": "On-site"
-      },
-      "sectors": [
-        "Sustainability / ESG",
-        "Technology / IT"
-      ],
-      "deadline": null,
-      "postedDate": "2026-12-31",
-      "reportsTo": {
-        "name": null,
-        "title": null
-      },
-      "summary": "Über uns Wir bei VanSprint sind ein Einzelhändler, der sich auf E-Bikes spezialisiert hat. Wir verbinden unsere Leidenschaft für Fahrräder mit E-Commerce, sowohl in unserem Ladengeschäft in Darmstadt als auch deutschlandweit über unseren Onlineshop. Damit neue…",
-      "applicationUrl": "https://www.arbeitnow.com/jobs/companies/vansprint-gmbh/devops-engineer-darmstadt-43152",
       "source": "Arbeitnow"
     },
     {
